@@ -1836,6 +1836,3 @@ msgstr "Activate"
 
 msgid "এই সাইট থেকে লাইসেন্স সরিয়ে দেবেন? পরে আবার একই কী দিয়ে চালু করা যাবে।"
 msgstr "Remove the license from this site? You can activate it again later with the same key."
-
-msgid "বাতিলকৃত"
-msgstr "Revoked"
