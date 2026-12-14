@@ -1749,3 +1749,93 @@ msgstr "Measurement & Design Details"
 #: templates/print-workslip.php:9
 msgid "ওয়ার্ক স্লিপ"
 msgstr "Work Slip"
+
+msgid "সপ্তাহে একবার"
+msgstr "Once weekly"
+
+msgid "মেয়াদ শেষ"
+msgstr "Expired"
+
+msgid "সঠিক নয়"
+msgstr "Invalid"
+
+msgid "সাইট সীমা পূর্ণ"
+msgstr "Site limit reached"
+
+msgid "যাচাই হয়নি"
+msgstr "Not checked yet"
+
+msgid "লাইসেন্স সার্ভারে পৌঁছানো যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।"
+msgstr "Could not reach the license server. Check the internet connection and try again."
+
+msgid "লাইসেন্স সার্ভার থেকে অপ্রত্যাশিত উত্তর এসেছে।"
+msgstr "Unexpected response from the license server."
+
+msgid "এই লাইসেন্স কী সঠিক নয়।"
+msgstr "This license key is not valid."
+
+msgid "এই লাইসেন্স কী বাতিল করা হয়েছে।"
+msgstr "This license key has been revoked."
+
+msgid "এই লাইসেন্স কী ইতিমধ্যে সর্বোচ্চ সংখ্যক সাইটে চালু আছে।"
+msgstr "This license key is already active on the maximum number of sites."
+
+msgid "এই লাইসেন্স কী-র মেয়াদ শেষ হয়ে গেছে।"
+msgstr "This license key has expired."
+
+msgid "লাইসেন্স কী অ্যাক্টিভেট করা যায়নি।"
+msgstr "Could not activate this license key."
+
+msgid "অনুগ্রহ করে একটি লাইসেন্স কী দিন।"
+msgstr "Please enter a license key."
+
+msgid "টেইলর ম্যানেজার লাইসেন্স: %s আপডেট আর সাপোর্ট পেতে রিনিউ করুন।"
+msgstr "Tailor Manager license: %s Renew to keep getting updates and support."
+
+msgid "টেইলর ম্যানেজার: অনেক দিন লাইসেন্স যাচাই করা যায়নি। সাইটটি কিছুক্ষণের জন্য ইন্টারনেটে যুক্ত করুন, যাতে লাইসেন্স যাচাই হতে পারে।"
+msgstr "Tailor Manager: the license has not been checked for a long time. Connect this site to the internet for a while so it can check in."
+
+msgid "লাইসেন্স রিনিউ করুন"
+msgstr "Renew license"
+
+msgid "লাইসেন্স অ্যাক্টিভেট হয়েছে।"
+msgstr "License activated."
+
+msgid "লাইসেন্স ডিঅ্যাক্টিভেট হয়েছে।"
+msgstr "License deactivated."
+
+msgid "লাইসেন্স স্ট্যাটাস হালনাগাদ হয়েছে।"
+msgstr "License status updated."
+
+msgid "লাইসেন্স"
+msgstr "License"
+
+msgid "লাইসেন্স কী"
+msgstr "License key"
+
+msgid "আজীবন লাইসেন্স"
+msgstr "Lifetime license"
+
+msgid "মেয়াদ: %s পর্যন্ত"
+msgstr "Valid until %s"
+
+msgid "স্ট্যাটাস রিফ্রেশ"
+msgstr "Refresh status"
+
+msgid "ডিঅ্যাক্টিভেট"
+msgstr "Deactivate"
+
+msgid "যেমন: A1B2C3D4-E5F6A7B8-C9D0E1F2-A3B4C5D6"
+msgstr "e.g. A1B2C3D4-E5F6A7B8-C9D0E1F2-A3B4C5D6"
+
+msgid "lieusoft.com থেকে কেনার পর ইমেইলে যে লাইসেন্স কী পেয়েছেন, সেটি দিন। লাইসেন্স চালু থাকলে আপডেট আর সাপোর্ট পাবেন।"
+msgstr "Enter the license key you received by email after buying from lieusoft.com. An active license keeps updates and support coming."
+
+msgid "অ্যাক্টিভেট করুন"
+msgstr "Activate"
+
+msgid "এই সাইট থেকে লাইসেন্স সরিয়ে দেবেন? পরে আবার একই কী দিয়ে চালু করা যাবে।"
+msgstr "Remove the license from this site? You can activate it again later with the same key."
+
+msgid "বাতিলকৃত"
+msgstr "Revoked"

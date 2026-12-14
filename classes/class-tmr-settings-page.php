@@ -106,6 +106,8 @@ class TMR_Settings_Page
                     </div>
                 </form>
             </div>
+
+            <?php TMR_Licensing::render_card(); ?>
         </div>
 
         <p style="color:#94a3b8;font-size:13px;">

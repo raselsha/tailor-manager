@@ -3,7 +3,7 @@
  * Plugin Name: Tailor Manager – Measurement, Orders & Delivery
  * Plugin URI: https://lieusoft.com/plugins/tailor-manager/
  * Description: Complete tailor shop management solution for WordPress. Manage customers, measurements, dress orders, payments, invoices, trials, and deliveries from one dashboard.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Stable Tag: trunk
  * Requires at least: 6.0
  * Requires PHP: 7.4
@@ -55,7 +55,7 @@ if (!class_exists('TMR_Tailor_Manager')) {
         {
             define('TMR_PLUGIN_PATH', plugin_dir_path(__FILE__));
             define('TMR_PLUGIN_URL', plugin_dir_url(__FILE__));
-            define('TMR_VERSION', '1.0.0');
+            define('TMR_VERSION', '1.1.0');
         }
 
         public static function include_plugin_files()
@@ -90,6 +90,7 @@ if (!class_exists('TMR_Tailor_Manager')) {
             new TMR_Profile_Panel();
             new TMR_My_Orders_Panel();
             new TMR_Print_Slips();
+            new TMR_Licensing();
         }
 
         public static function autoload($class)
@@ -132,6 +133,7 @@ if (!class_exists('TMR_Tailor_Manager')) {
 
         public static function deactivate()
         {
+            TMR_Licensing::clear_scheduled_check();
             flush_rewrite_rules();
         }
 
