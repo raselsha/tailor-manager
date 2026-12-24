@@ -1836,3 +1836,189 @@ msgstr "Activate"
 
 msgid "এই সাইট থেকে লাইসেন্স সরিয়ে দেবেন? পরে আবার একই কী দিয়ে চালু করা যাবে।"
 msgstr "Remove the license from this site? You can activate it again later with the same key."
+
+msgid "অর্ডার নেওয়া হলে"
+msgstr "When an order is taken"
+
+msgid "নতুন অর্ডার সেভ করার সাথে সাথে কাস্টমারকে যায়।"
+msgstr "Sent to the customer as soon as a new order is saved."
+
+msgid "{customer_name}, আপনার অর্ডার #{order_no} নেওয়া হয়েছে। ডেলিভারি: {delivery_date}। মোট ৳{total}, অগ্রিম ৳{advance}, বাকি ৳{due}। - {shop_name}"
+msgstr "{customer_name}, your order #{order_no} is confirmed. Delivery: {delivery_date}. Total Tk {total}, advance Tk {advance}, due Tk {due}. - {shop_name}"
+
+msgid "অর্ডার রেডি হলে"
+msgstr "When an order is ready"
+
+msgid "অর্ডারের স্ট্যাটাস \"রেডি\" করলে কাস্টমারকে যায়।"
+msgstr "Sent to the customer when the order status is set to \"Ready\"."
+
+msgid "{customer_name}, আপনার অর্ডার #{order_no} রেডি। বাকি ৳{due}। দোকানে এসে নিয়ে যান। - {shop_name}"
+msgstr "{customer_name}, your order #{order_no} is ready. Due Tk {due}. Please collect it from the shop. - {shop_name}"
+
+msgid "ডেলিভারির পর ধন্যবাদ"
+msgstr "Thank-you after delivery"
+
+msgid "অর্ডার \"ডেলিভারি হয়েছে\" করলে কাস্টমারকে যায়।"
+msgstr "Sent to the customer when the order is marked \"Delivered\"."
+
+msgid "ধন্যবাদ {customer_name}! আপনার অর্ডার #{order_no} বুঝে পেয়েছেন। আবার আসবেন। - {shop_name}"
+msgstr "Thank you {customer_name}! You have received order #{order_no}. Please visit again. - {shop_name}"
+
+msgid "আজকের ডেলিভারির খবর (দোকানে)"
+msgstr "Today's deliveries (to the shop)"
+
+msgid "প্রতিদিন নির্দিষ্ট সময়ে দোকানের নম্বরে আজকের ডেলিভারির সংখ্যা যায়। দোকানের ফোন নম্বর \"দোকানের তথ্য\"-তে দিতে হবে।"
+msgstr "Every day at the set time, the number of today's deliveries is sent to the shop's phone. Add the shop phone number under \"Shop information\"."
+
+msgid "আজ ডেলিভারি {count}টি অর্ডার, এখনও রেডি হয়নি {not_ready}টি। - {shop_name}"
+msgstr "Today: {count} orders due for delivery, {not_ready} not ready yet. - {shop_name}"
+
+msgid "রিকোয়েস্টে কোনো তথ্য নেই বা ভুল আছে।"
+msgstr "The request is missing information or has a wrong value."
+
+msgid "এই রিকোয়েস্টের অনুমতি নেই।"
+msgstr "This request is not allowed."
+
+msgid "API key ঠিক নেই।"
+msgstr "The API key is not valid."
+
+msgid "SMS গেটওয়েতে অজানা সমস্যা।"
+msgstr "Unknown problem at the SMS gateway."
+
+msgid "SMS অ্যাকাউন্টের মেয়াদ শেষ।"
+msgstr "The SMS account has expired."
+
+msgid "Sender ID ঠিক নেই — গেটওয়ে থেকে আগে অনুমোদন নিতে হয়।"
+msgstr "Invalid Sender ID — it must be approved by the gateway first."
+
+msgid "মেসেজ খালি।"
+msgstr "The message is empty."
+
+msgid "মেসেজ অনেক বড়।"
+msgstr "The message is too long."
+
+msgid "মোবাইল নম্বর ঠিক নেই।"
+msgstr "The mobile number is not valid."
+
+msgid "SMS ব্যালেন্স নেই।"
+msgstr "Not enough SMS balance."
+
+msgid "গেটওয়ে এই লেখা আটকে দিয়েছে।"
+msgstr "The gateway blocked this text."
+
+msgid "গেটওয়ে সমস্যা %1$d: %2$s"
+msgstr "Gateway error %1$d: %2$s"
+
+msgid "গেটওয়ে সমস্যা %d।"
+msgstr "Gateway error %d."
+
+msgid "SMS গেটওয়ের উত্তর বোঝা যায়নি।"
+msgstr "Could not read the SMS gateway's reply."
+
+msgid "SMS বন্ধ আছে, বা API key দেওয়া হয়নি।"
+msgstr "SMS is turned off, or no API key is set."
+
+msgid "API key দেওয়া হয়নি।"
+msgstr "No API key set."
+
+msgid "মোবাইল নম্বর ঠিক নেই। যেমন: 01700000000"
+msgstr "The mobile number is not valid. Example: 01700000000"
+
+msgid "মেসেজ লিখুন।"
+msgstr "Write a message."
+
+msgid "SMS পাঠানো হয়েছে।"
+msgstr "SMS sent."
+
+msgid "SMS বন্ধ আছে। সেটিংস থেকে চালু করুন।"
+msgstr "SMS is turned off. Turn it on in Settings."
+
+msgid "কাস্টমারের মোবাইল নম্বর ঠিক নেই।"
+msgstr "The customer's mobile number is not valid."
+
+msgid "SMS পাঠানো যায়নি।"
+msgstr "The SMS could not be sent."
+
+msgid "কাস্টমারকে SMS পাঠানো হয়েছে।"
+msgstr "SMS sent to the customer."
+
+msgid "হাতে পাঠানো"
+msgstr "Sent by hand"
+
+msgid "টেস্ট"
+msgstr "Test"
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid "চালু"
+msgstr "On"
+
+msgid "বন্ধ"
+msgstr "Off"
+
+msgid "অর্ডার নেওয়া হলে আর জামা রেডি হলে কাস্টমারের মোবাইলে নিজে থেকেই SMS যাবে। Alpha SMS (sms.net.bd)-এর অ্যাকাউন্ট থেকে API key নিয়ে এখানে দিন।"
+msgstr "Customers get an SMS automatically when their order is taken and when it's ready. Get an API key from your Alpha SMS (sms.net.bd) account and enter it here."
+
+msgid "SMS চালু"
+msgstr "SMS on"
+
+msgid "API key"
+msgstr "API key"
+
+msgid "sms.net.bd থেকে পাওয়া key"
+msgstr "Key from sms.net.bd"
+
+msgid "Sender ID (ঐচ্ছিক)"
+msgstr "Sender ID (optional)"
+
+msgid "ব্যালেন্স:"
+msgstr "Balance:"
+
+msgid "রিচার্জ"
+msgstr "Recharge"
+
+msgid "আজকের ডেলিভারির খবর পাঠানোর সময়"
+msgstr "Time to send today's deliveries"
+
+msgid "লেখায় এগুলো বসালে আসল তথ্য দিয়ে বদলে যাবে:"
+msgstr "These words are replaced with the real details:"
+
+msgid "টেস্ট SMS"
+msgstr "Test SMS"
+
+msgid "টেস্ট SMS - {shop_name}"
+msgstr "Test SMS - {shop_name}"
+
+msgid "পাঠান"
+msgstr "Send"
+
+msgid "সাম্প্রতিক SMS"
+msgstr "Recent SMS"
+
+msgid "গেছে · %dটি SMS"
+msgstr "Sent · %d SMS"
+
+msgid "যায়নি"
+msgstr "Failed"
+
+msgid "প্রায় %1$d অক্ষর · %2$dটি SMS"
+msgstr "About %1$d characters · %2$d SMS"
+
+msgid "বাংলা লেখায় ৭০ অক্ষরে ১টি SMS"
+msgstr "Bangla text: 70 characters per SMS"
+
+msgid "SMS পাঠান"
+msgstr "Send SMS"
+
+msgid "কাস্টমারকে SMS পাঠানো হয়েছে"
+msgstr "SMS sent to the customer"
+
+msgid "SMS যায়নি — সেটিংসে SMS লগ দেখুন"
+msgstr "SMS failed — see the SMS log in Settings"
+
+msgid "আসন্ন ডেলিভারি"
+msgstr "Upcoming deliveries"
+
+msgid "আসন্ন কোনো ডেলিভারি নেই।"
+msgstr "No upcoming deliveries."

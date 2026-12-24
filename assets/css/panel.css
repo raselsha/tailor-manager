@@ -2050,3 +2050,43 @@ tr.tmr-order-acc-row:last-child td:last-child { border-bottom-right-radius: 20px
 .tmr-order-view .tmr-cat-collapse-header { padding: 12px 18px; }
 .tmr-order-view .tmr-cat-collapse-block { margin-bottom: 12px; }
 .tmr-order-view .tmr-cat-collapse-body { max-height: none; }
+
+/* ---------- SMS (class-tmr-sms.php) ---------- */
+.tmr-sms-card__head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.tmr-sms-card__title { margin: 0; font-size: 15px; }
+.tmr-sms-card__intro { margin: 0 0 16px; }
+.tmr-sms-card__keys { display: grid; grid-template-columns: 1fr; gap: 0 16px; }
+@media (min-width: 640px) { .tmr-sms-card__keys { grid-template-columns: 2fr 1fr; } }
+.tmr-sms-card__keys input { width: 100%; }
+.tmr-sms-card__balance { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: -4px 0 16px; font-size: 13px; color: #334155; }
+.tmr-sms-card__balance a { color: #0061d5; font-weight: 600; text-decoration: none; }
+.tmr-sms-events { border-top: 1px solid #e2e8f0; padding-top: 14px; margin-bottom: 14px; }
+.tmr-sms-event { padding: 12px 14px; border: 1px solid #e2e8f0; border-radius: 12px; margin-bottom: 10px; background: #f8fafc; }
+.tmr-sms-event__label { font-size: 14px; font-weight: 700; color: #0f172a; }
+.tmr-sms-event .tmr-form-hint { margin: 6px 0 8px; }
+.tmr-sms-template { width: 100%; font-size: 13px; line-height: 1.5; border-radius: 8px; }
+.tmr-sms-count { margin-top: 4px; font-size: 12px; color: #64748b; }
+.tmr-sms-count.is-many { color: #b45309; font-weight: 600; }
+.tmr-sms-daily-hour select { max-width: 140px; }
+.tmr-sms-test { border-top: 1px solid #e2e8f0; padding-top: 14px; margin-top: 14px; }
+.tmr-sms-test__title { margin: 0 0 10px; font-size: 13px; color: #0f172a; }
+.tmr-sms-test__row { display: flex; gap: 8px; flex-wrap: wrap; }
+.tmr-sms-test__row input:first-child { flex: 0 1 160px; }
+.tmr-sms-test__row input:nth-child(2) { flex: 1 1 220px; }
+.tmr-sms-test__result { margin-top: 8px; font-size: 13px; font-weight: 600; color: #16a34a; }
+.tmr-sms-test__result.is-error { color: #dc2626; }
+.tmr-sms-log { border-top: 1px solid #e2e8f0; padding-top: 14px; margin-top: 14px; }
+.tmr-sms-log__row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 7px 0; border-bottom: 1px dashed #e2e8f0; font-size: 12px; color: #334155; }
+.tmr-sms-log__row:last-child { border-bottom: 0; }
+.tmr-sms-log__time { color: #94a3b8; min-width: 110px; }
+.tmr-sms-log__to { font-weight: 600; min-width: 110px; }
+.tmr-sms-log__event { flex: 1 1 auto; }
+
+.tmr-conf-customer-action--sms { width: auto; padding: 0 7px; }
+.tmr-conf-sms-label { font: 800 10px/1 Inter, system-ui, sans-serif; letter-spacing: 0.3px; }
+.tmr-conf-sms-note { display: inline-flex; align-items: center; margin-top: 4px; padding: 3px 9px; border-radius: 999px; background: #dcfce7; color: #15803d; font-size: 12px; font-weight: 700; }
+.tmr-conf-sms-note.is-failed { background: #fee2e2; color: #b91c1c; }
+
+.tmr-toast { position: fixed; left: 50%; bottom: 24px; z-index: 100000; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; max-width: calc(100vw - 32px); padding: 11px 18px; border-radius: 12px; background: #0f172a; color: #fff; font-size: 14px; font-weight: 600; box-shadow: 0 12px 30px rgba(15, 23, 42, 0.25); transition: opacity 0.2s ease, transform 0.2s ease; }
+.tmr-toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+.tmr-toast.is-error { background: #b91c1c; }

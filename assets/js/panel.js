@@ -62,6 +62,25 @@
         },
 
         /**
+         * Small self-dismissing notice at the bottom of the screen (e.g. "SMS
+         * sent") — a quiet confirmation, not a window.alert() the user must click.
+         */
+        toast: function (message, isError) {
+            var $t = $('#tmr-toast');
+            if (!$t.length) {
+                $t = $('<div id="tmr-toast" class="tmr-toast" role="status" aria-live="polite"></div>').appendTo('body');
+            }
+            $t.text(message).toggleClass('is-error', !!isError).addClass('is-visible');
+            clearTimeout($t.data('timer'));
+            $t.data('timer', setTimeout(function () { $t.removeClass('is-visible'); }, 3200));
+        },
+
+        /** Same toast, shown after the window.location.reload() that many actions end with. */
+        toastAfterReload: function (message) {
+            try { window.sessionStorage.setItem('tmrToast', message); } catch (e) { /* private mode */ }
+        },
+
+        /**
          * Skeleton loading placeholders (see panel.css) — a few ready-made shapes
          * built from the same shimmering .tmr-skeleton block, one generator per
          * call site shape rather than a single generic one, since a form's field
@@ -249,6 +268,12 @@
         if (e.key === 'Escape') {
             $('.tmr-admin-wrapper').removeClass('tmr-sidebar-open');
         }
+    });
+
+    $(function () {
+        var pending = null;
+        try { pending = window.sessionStorage.getItem('tmrToast'); window.sessionStorage.removeItem('tmrToast'); } catch (e) { /* private mode */ }
+        if (pending) { TMRPanel.toast(pending); }
     });
 
 }(jQuery));

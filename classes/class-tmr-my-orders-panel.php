@@ -318,7 +318,8 @@ class TMR_My_Orders_Panel
 
             $(document).on('click', '.tmr-toggle-ready', function () {
                 var $row = $(this).closest('tr');
-                TMRPanel.call('tmr_toggle_ready', { id: $(this).data('id') }, function () {
+                TMRPanel.call('tmr_toggle_ready', { id: $(this).data('id') }, function (res) {
+                    if (res && 'sent' === res.sms) { TMRPanel.toastAfterReload('<?php echo esc_js(__('কাস্টমারকে SMS পাঠানো হয়েছে।', 'tailor-manager')); ?>'); }
                     window.location.reload();
                 });
             });

@@ -334,6 +334,7 @@ class TMR_Orders_Panel
                                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
                                         <span id="tmr-conf-customer-phone"></span>
                                     </span>
+                                    <span class="tmr-conf-sms-note" id="tmr-conf-sms-note" style="display:none;"></span>
                                 </div>
                                 <div class="tmr-confirmation-header-actions" id="tmr-conf-customer-actions">
                                     <button type="button" class="tmr-conf-customer-action" data-action="print" title="<?php echo esc_attr(__('প্রিন্ট', 'tailor-manager')); ?>">
@@ -341,6 +342,9 @@ class TMR_Orders_Panel
                                     </button>
                                     <button type="button" class="tmr-conf-customer-action" data-action="download" title="<?php echo esc_attr(__('ছবি ক্যাপচার', 'tailor-manager')); ?>">
                                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                                    </button>
+                                    <button type="button" class="tmr-conf-customer-action tmr-conf-customer-action--sms" data-action="sms" id="tmr-conf-customer-sms" title="<?php echo esc_attr(__('SMS পাঠান', 'tailor-manager')); ?>">
+                                        <span class="tmr-conf-sms-label">SMS</span>
                                     </button>
                                     <button type="button" class="tmr-conf-customer-action" data-action="whatsapp" id="tmr-conf-customer-message" title="<?php echo esc_attr(__('মেসেজ', 'tailor-manager')); ?>">
                                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
@@ -1625,6 +1629,16 @@ class TMR_Orders_Panel
                 $('#tmr-conf-customer-phone').text(data.customer_phone);
                 $('#tmr-conf-customer-phone-row').toggle(!!data.customer_phone);
                 $('#tmr-conf-customer-message').toggle(!!data.customer_phone);
+                $('#tmr-conf-customer-sms').toggle(!!data.customer_phone);
+                // Only a fresh save reports an automatic SMS; view mode leaves it hidden.
+                var $smsNote = $('#tmr-conf-sms-note').removeClass('is-failed');
+                if ('sent' === data.sms) {
+                    $smsNote.text('✓ <?php echo esc_js(__('কাস্টমারকে SMS পাঠানো হয়েছে', 'tailor-manager')); ?>').show();
+                } else if ('failed' === data.sms) {
+                    $smsNote.addClass('is-failed').text('<?php echo esc_js(__('SMS যায়নি — সেটিংসে SMS লগ দেখুন', 'tailor-manager')); ?>').show();
+                } else {
+                    $smsNote.hide();
+                }
                 $('#tmr-conf-order-date').text(data.order_date);
                 $('#tmr-conf-delivery').text(data.delivery_date);
                 $('#tmr-conf-total').text(formatMoney(data.total));
@@ -1822,7 +1836,8 @@ class TMR_Orders_Panel
                 if ('delivered' === newStatus && !TMRPanel.confirmDelete('<?php echo esc_js(__('এই অর্ডারটির ডেলিভারি স্ট্যাটাস পরিবর্তন করবেন?', 'tailor-manager')); ?>')) {
                     return;
                 }
-                TMRPanel.call('tmr_set_order_status', { id: currentOrderConfirmation.id, status: newStatus }, function () {
+                TMRPanel.call('tmr_set_order_status', { id: currentOrderConfirmation.id, status: newStatus }, function (res) {
+                    if (res && 'sent' === res.sms) { TMRPanel.toast('<?php echo esc_js(__('কাস্টমারকে SMS পাঠানো হয়েছে।', 'tailor-manager')); ?>'); }
                     viewOrderSummary(currentOrderConfirmation.id);
                 });
             });
@@ -2070,6 +2085,15 @@ class TMR_Orders_Panel
                         '#tmr-conf-customer-actions button',
                         function () { window.alert('<?php echo esc_js(__('স্ক্রিনশট নেওয়া যায়নি।', 'tailor-manager')); ?>'); }
                     );
+                } else if (action === 'sms') {
+                    var $btn = $(this).prop('disabled', true);
+                    TMRPanel.call('tmr_sms_send_order', { id: currentOrderConfirmation.id }, function (res) {
+                        $btn.prop('disabled', false);
+                        TMRPanel.toast(res.message);
+                    }, function (msg) {
+                        $btn.prop('disabled', false);
+                        TMRPanel.toast(msg, true);
+                    });
                 } else if (action === 'whatsapp') {
                     if (!currentOrderConfirmation.customer_phone) { return; }
                     // wa.me needs digits only, country-code-first — local numbers are
@@ -2375,7 +2399,8 @@ class TMR_Orders_Panel
                 if ('delivered' === newStatus && !TMRPanel.confirmDelete('<?php echo esc_js(__('এই অর্ডারটির ডেলিভারি স্ট্যাটাস পরিবর্তন করবেন?', 'tailor-manager')); ?>')) {
                     return;
                 }
-                TMRPanel.call('tmr_set_order_status', { id: $dropdown.data('id'), status: newStatus }, function () {
+                TMRPanel.call('tmr_set_order_status', { id: $dropdown.data('id'), status: newStatus }, function (res) {
+                    if (res && 'sent' === res.sms) { TMRPanel.toastAfterReload('<?php echo esc_js(__('কাস্টমারকে SMS পাঠানো হয়েছে।', 'tailor-manager')); ?>'); }
                     window.location.reload();
                 });
             });
@@ -2832,7 +2857,15 @@ class TMR_Orders_Panel
             update_post_meta($item_id, '_tmr_part_selections', $part_selections);
         }
 
+        // Fired after the items exist, so anything listening (the order SMS)
+        // sees a complete order.
+        TMR_SMS::$last_state = '';
+        if ($is_new_order) {
+            do_action('tmr_order_created', $order_id);
+        }
+
         wp_send_json_success(array_merge(array(
+            'sms'            => TMR_SMS::$last_state,
             'id'             => $order_id,
             'order_number'   => self::get_order_number($order_id),
             'customer_name'  => $customer ? $customer->post_title : '',

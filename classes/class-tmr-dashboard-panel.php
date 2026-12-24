@@ -274,10 +274,12 @@ class TMR_Dashboard_Panel
             wp_send_json_error(array('message' => __('অনুমতি নেই।', 'tailor-manager')));
         }
 
+        $old_status = TMR_Order_Post_Type::status_label($id);
         $new = TMR_Order_Post_Type::is_ready($id) ? '0' : '1';
         update_post_meta($id, '_tmr_ready', $new);
+        $sms = self::announce_status_change($id, $old_status);
 
-        wp_send_json_success(array('ready' => '1' === $new));
+        wp_send_json_success(array('ready' => '1' === $new, 'sms' => $sms));
     }
 
     public function ajax_toggle_delivered()
@@ -290,10 +292,12 @@ class TMR_Dashboard_Panel
             wp_send_json_error(array('message' => __('অনুমতি নেই।', 'tailor-manager')));
         }
 
+        $old_status = TMR_Order_Post_Type::status_label($id);
         $new = TMR_Order_Post_Type::is_delivered($id) ? '0' : '1';
         update_post_meta($id, '_tmr_delivered', $new);
+        $sms = self::announce_status_change($id, $old_status);
 
-        wp_send_json_success(array('delivered' => '1' === $new));
+        wp_send_json_success(array('delivered' => '1' === $new, 'sms' => $sms));
     }
 
     /**
@@ -318,6 +322,8 @@ class TMR_Dashboard_Panel
             wp_send_json_error(array('message' => __('অজানা স্ট্যাটাস।', 'tailor-manager')));
         }
 
+        $old_status = TMR_Order_Post_Type::status_label($id);
+
         switch ($status) {
             case 'pending':
                 update_post_meta($id, '_tmr_ready', '0');
@@ -341,6 +347,26 @@ class TMR_Dashboard_Panel
                 break;
         }
 
-        wp_send_json_success(array('status_key' => TMR_Order_Post_Type::status_label($id)));
+        $sms = self::announce_status_change($id, $old_status);
+
+        wp_send_json_success(array('status_key' => TMR_Order_Post_Type::status_label($id), 'sms' => $sms));
+    }
+
+    /**
+     * Single place every status writer above reports through, so listeners
+     * (TMR_SMS today) see one consistent old -> new event no matter which
+     * control changed it. Returns 'sent' when that change texted the customer,
+     * so the UI can say so.
+     */
+    private static function announce_status_change($order_id, $old_status)
+    {
+        $new_status = TMR_Order_Post_Type::status_label($order_id);
+        if ($new_status === $old_status) {
+            return '';
+        }
+
+        TMR_SMS::$last_state = '';
+        do_action('tmr_order_status_changed', $order_id, $old_status, $new_status);
+        return TMR_SMS::$last_state;
     }
 }

@@ -90,6 +90,7 @@ if (!class_exists('TMR_Tailor_Manager')) {
             new TMR_Profile_Panel();
             new TMR_My_Orders_Panel();
             new TMR_Print_Slips();
+            new TMR_SMS();
             new TMR_Licensing();
         }
 
@@ -134,6 +135,7 @@ if (!class_exists('TMR_Tailor_Manager')) {
         public static function deactivate()
         {
             TMR_Licensing::clear_scheduled_check();
+            TMR_SMS::clear_scheduled();
             flush_rewrite_rules();
         }
 

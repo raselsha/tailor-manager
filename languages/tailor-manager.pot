@@ -1993,3 +1993,183 @@ msgstr ""
 #: templates/print-workslip.php:9
 msgid "ওয়ার্ক স্লিপ"
 msgstr ""
+
+msgid "অর্ডার নেওয়া হলে"
+msgstr ""
+
+msgid "নতুন অর্ডার সেভ করার সাথে সাথে কাস্টমারকে যায়।"
+msgstr ""
+
+msgid "{customer_name}, আপনার অর্ডার #{order_no} নেওয়া হয়েছে। ডেলিভারি: {delivery_date}। মোট ৳{total}, অগ্রিম ৳{advance}, বাকি ৳{due}। - {shop_name}"
+msgstr ""
+
+msgid "অর্ডার রেডি হলে"
+msgstr ""
+
+msgid "অর্ডারের স্ট্যাটাস \"রেডি\" করলে কাস্টমারকে যায়।"
+msgstr ""
+
+msgid "{customer_name}, আপনার অর্ডার #{order_no} রেডি। বাকি ৳{due}। দোকানে এসে নিয়ে যান। - {shop_name}"
+msgstr ""
+
+msgid "ডেলিভারির পর ধন্যবাদ"
+msgstr ""
+
+msgid "অর্ডার \"ডেলিভারি হয়েছে\" করলে কাস্টমারকে যায়।"
+msgstr ""
+
+msgid "ধন্যবাদ {customer_name}! আপনার অর্ডার #{order_no} বুঝে পেয়েছেন। আবার আসবেন। - {shop_name}"
+msgstr ""
+
+msgid "আজকের ডেলিভারির খবর (দোকানে)"
+msgstr ""
+
+msgid "প্রতিদিন নির্দিষ্ট সময়ে দোকানের নম্বরে আজকের ডেলিভারির সংখ্যা যায়। দোকানের ফোন নম্বর \"দোকানের তথ্য\"-তে দিতে হবে।"
+msgstr ""
+
+msgid "আজ ডেলিভারি {count}টি অর্ডার, এখনও রেডি হয়নি {not_ready}টি। - {shop_name}"
+msgstr ""
+
+msgid "রিকোয়েস্টে কোনো তথ্য নেই বা ভুল আছে।"
+msgstr ""
+
+msgid "এই রিকোয়েস্টের অনুমতি নেই।"
+msgstr ""
+
+msgid "API key ঠিক নেই।"
+msgstr ""
+
+msgid "SMS গেটওয়েতে অজানা সমস্যা।"
+msgstr ""
+
+msgid "SMS অ্যাকাউন্টের মেয়াদ শেষ।"
+msgstr ""
+
+msgid "Sender ID ঠিক নেই — গেটওয়ে থেকে আগে অনুমোদন নিতে হয়।"
+msgstr ""
+
+msgid "মেসেজ খালি।"
+msgstr ""
+
+msgid "মেসেজ অনেক বড়।"
+msgstr ""
+
+msgid "মোবাইল নম্বর ঠিক নেই।"
+msgstr ""
+
+msgid "SMS ব্যালেন্স নেই।"
+msgstr ""
+
+msgid "গেটওয়ে এই লেখা আটকে দিয়েছে।"
+msgstr ""
+
+msgid "গেটওয়ে সমস্যা %1$d: %2$s"
+msgstr ""
+
+msgid "গেটওয়ে সমস্যা %d।"
+msgstr ""
+
+msgid "SMS গেটওয়ের উত্তর বোঝা যায়নি।"
+msgstr ""
+
+msgid "SMS বন্ধ আছে, বা API key দেওয়া হয়নি।"
+msgstr ""
+
+msgid "API key দেওয়া হয়নি।"
+msgstr ""
+
+msgid "মোবাইল নম্বর ঠিক নেই। যেমন: 01700000000"
+msgstr ""
+
+msgid "মেসেজ লিখুন।"
+msgstr ""
+
+msgid "SMS পাঠানো হয়েছে।"
+msgstr ""
+
+msgid "SMS বন্ধ আছে। সেটিংস থেকে চালু করুন।"
+msgstr ""
+
+msgid "কাস্টমারের মোবাইল নম্বর ঠিক নেই।"
+msgstr ""
+
+msgid "SMS পাঠানো যায়নি।"
+msgstr ""
+
+msgid "কাস্টমারকে SMS পাঠানো হয়েছে।"
+msgstr ""
+
+msgid "হাতে পাঠানো"
+msgstr ""
+
+msgid "টেস্ট"
+msgstr ""
+
+msgid "SMS"
+msgstr ""
+
+msgid "চালু"
+msgstr ""
+
+msgid "বন্ধ"
+msgstr ""
+
+msgid "অর্ডার নেওয়া হলে আর জামা রেডি হলে কাস্টমারের মোবাইলে নিজে থেকেই SMS যাবে। Alpha SMS (sms.net.bd)-এর অ্যাকাউন্ট থেকে API key নিয়ে এখানে দিন।"
+msgstr ""
+
+msgid "SMS চালু"
+msgstr ""
+
+msgid "API key"
+msgstr ""
+
+msgid "sms.net.bd থেকে পাওয়া key"
+msgstr ""
+
+msgid "Sender ID (ঐচ্ছিক)"
+msgstr ""
+
+msgid "ব্যালেন্স:"
+msgstr ""
+
+msgid "রিচার্জ"
+msgstr ""
+
+msgid "আজকের ডেলিভারির খবর পাঠানোর সময়"
+msgstr ""
+
+msgid "লেখায় এগুলো বসালে আসল তথ্য দিয়ে বদলে যাবে:"
+msgstr ""
+
+msgid "টেস্ট SMS"
+msgstr ""
+
+msgid "টেস্ট SMS - {shop_name}"
+msgstr ""
+
+msgid "পাঠান"
+msgstr ""
+
+msgid "সাম্প্রতিক SMS"
+msgstr ""
+
+msgid "গেছে · %dটি SMS"
+msgstr ""
+
+msgid "যায়নি"
+msgstr ""
+
+msgid "প্রায় %1$d অক্ষর · %2$dটি SMS"
+msgstr ""
+
+msgid "বাংলা লেখায় ৭০ অক্ষরে ১টি SMS"
+msgstr ""
+
+msgid "SMS পাঠান"
+msgstr ""
+
+msgid "কাস্টমারকে SMS পাঠানো হয়েছে"
+msgstr ""
+
+msgid "SMS যায়নি — সেটিংসে SMS লগ দেখুন"
+msgstr ""

@@ -107,6 +107,8 @@ class TMR_Settings_Page
                 </form>
             </div>
 
+            <?php TMR_SMS::render_card(); ?>
+
             <?php TMR_Licensing::render_card(); ?>
         </div>
 
