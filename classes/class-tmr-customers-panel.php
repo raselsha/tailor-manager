@@ -138,7 +138,8 @@ class TMR_Customers_Panel
 
         $query = self::build_query($search, $paged, $per_page);
 
-        $header_right = '<a href="#" class="tmr-btn-add" id="tmr-add-customer">' . esc_html__('+ কাস্টমার যোগ করুন', 'tailor-manager') . '</a>';
+        $header_right = TMR_Export::button('customers')
+            . '<a href="#" class="tmr-btn-add" id="tmr-add-customer">' . esc_html__('+ কাস্টমার যোগ করুন', 'tailor-manager') . '</a>';
 
         // Its own row (below the title, not crammed into the header next to it —
         // same split the Orders panel already uses) rendered as $sticky_content so

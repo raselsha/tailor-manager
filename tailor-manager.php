@@ -71,6 +71,8 @@ if (!class_exists('TMR_Tailor_Manager')) {
             new TMR_Staff_Post_Type();
             new TMR_Order_Post_Type();
             new TMR_Order_Item_Post_Type();
+            new TMR_Txn_Post_Type();
+            new TMR_Product_Post_Type();
             $staff_role = new TMR_Staff_Role();
             $staff_role->register();
             $manager_role = new TMR_Manager_Role();
@@ -86,6 +88,11 @@ if (!class_exists('TMR_Tailor_Manager')) {
             new TMR_Measurement_Fields_Panel();
             new TMR_Staff_Panel();
             new TMR_Accounts_Report();
+            new TMR_Order_Payments();
+            new TMR_Staff_Pay();
+            new TMR_Readymade_Panel();
+            new TMR_Export();
+            new TMR_PortPOS();
             new TMR_Settings_Page();
             new TMR_Profile_Panel();
             new TMR_My_Orders_Panel();
@@ -117,6 +124,8 @@ if (!class_exists('TMR_Tailor_Manager')) {
             $staff       = new TMR_Staff_Post_Type();
             $order       = new TMR_Order_Post_Type();
             $order_item  = new TMR_Order_Item_Post_Type();
+            $txn         = new TMR_Txn_Post_Type();
+            $product     = new TMR_Product_Post_Type();
 
             $taxonomy->register();
             $dress->register();
@@ -126,6 +135,8 @@ if (!class_exists('TMR_Tailor_Manager')) {
             $staff->register();
             $order->register();
             $order_item->register();
+            $txn->register();
+            $product->register();
 
             TMR_Demo_Data::maybe_seed();
 

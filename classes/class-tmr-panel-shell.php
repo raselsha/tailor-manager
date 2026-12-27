@@ -54,6 +54,8 @@ class TMR_Panel_Shell
             'orders'      => array('slug' => 'tmr-orders', 'title' => __('অর্ডার', 'tailor-manager'), 'icon' => self::icon('calendar')),
             'my-orders'   => array('slug' => 'tmr-my-orders', 'title' => __('আমার অর্ডার', 'tailor-manager'), 'icon' => self::icon('calendar')),
             'customers'   => array('slug' => 'tmr-customers', 'title' => __('কাস্টমার', 'tailor-manager'), 'icon' => self::icon('users')),
+            // Readymade jubba/panjabi stock and over-the-counter sales (TMR_Readymade_Panel).
+            'readymade'   => array('slug' => 'tmr-readymade', 'title' => __('রেডিমেড', 'tailor-manager'), 'icon' => self::icon('bag')),
             // URL slugs now match each array key/underlying class — ?page=tmr-categories
             // is the "পোশাক টাইপ" (broad category, TMR_Categories_Panel) screen and
             // ?page=tmr-dress is the "পোশাক" (individual garment, TMR_Dress_Panel)
@@ -234,6 +236,7 @@ class TMR_Panel_Shell
         add_submenu_page($n['dashboard']['slug'], $n['design-type']['title'], __('প্রোডাক্ট ইনপুট: ডিজাইন', 'tailor-manager'), self::CAPABILITY, $n['design-type']['slug'], array('TMR_Design_Type_Panel', 'render'));
         add_submenu_page($n['dashboard']['slug'], $n['measurement-fields']['title'], __('প্রোডাক্ট ইনপুট: পরিমাপ', 'tailor-manager'), self::CAPABILITY, $n['measurement-fields']['slug'], array('TMR_Measurement_Fields_Panel', 'render'));
         add_submenu_page($n['dashboard']['slug'], $n['categories']['title'], $n['categories']['title'], self::CAPABILITY, $n['categories']['slug'], array('TMR_Categories_Panel', 'render'));
+        add_submenu_page($n['dashboard']['slug'], $n['readymade']['title'], $n['readymade']['title'], self::CAPABILITY, $n['readymade']['slug'], array('TMR_Readymade_Panel', 'render'));
         add_submenu_page($n['dashboard']['slug'], $n['staff']['title'], $n['staff']['title'], self::CAPABILITY, $n['staff']['slug'], array('TMR_Staff_Panel', 'render'));
         add_submenu_page($n['dashboard']['slug'], $n['accounts']['title'], $n['accounts']['title'], self::CAPABILITY, $n['accounts']['slug'], array('TMR_Accounts_Report', 'render'));
         add_submenu_page($n['dashboard']['slug'], $n['settings']['title'], $n['settings']['title'], self::CAPABILITY, $n['settings']['slug'], array('TMR_Settings_Page', 'render'));
@@ -383,6 +386,111 @@ class TMR_Panel_Shell
             // across page loads can turn the whole thing off from one place.
             'orderDraftEnabled' => (bool) get_option('tmr_order_draft_enabled', '1'),
         ));
+
+        // Money book, staff pay, readymade, export and PortPOS screens share one
+        // script/stylesheet pair that sits on top of panel.js (TMRPanel helpers).
+        $fin_css = TMR_PLUGIN_PATH . 'assets/css/finance.css';
+        $fin_js  = TMR_PLUGIN_PATH . 'assets/js/finance.js';
+        wp_enqueue_style('tmr-finance', TMR_PLUGIN_URL . 'assets/css/finance.css', array('tmr-panel'), file_exists($fin_css) ? filemtime($fin_css) : TMR_VERSION);
+        wp_enqueue_script('tmr-finance', TMR_PLUGIN_URL . 'assets/js/finance.js', array('jquery', 'tmr-panel'), file_exists($fin_js) ? filemtime($fin_js) : TMR_VERSION, true);
+        wp_localize_script('tmr-finance', 'TMRFin', self::finance_script_data());
+    }
+
+    /**
+     * Data finance.js needs: payment methods, Bangla calendar labels, the
+     * readymade sale catalog (only on that screen) and UI strings.
+     */
+    private static function finance_script_data()
+    {
+        $months = TMR_Staff_Pay::month_names();
+        $days = array(
+            __('রবি', 'tailor-manager'), __('সোম', 'tailor-manager'), __('মঙ্গল', 'tailor-manager'),
+            __('বুধ', 'tailor-manager'), __('বৃহঃ', 'tailor-manager'), __('শুক্র', 'tailor-manager'), __('শনি', 'tailor-manager'),
+        );
+
+        $catalog = array();
+        if (self::current_page_slug() === 'tmr-readymade' && class_exists('TMR_Readymade_Panel')) {
+            $catalog = TMR_Readymade_Panel::sale_catalog();
+        }
+
+        return array(
+            'methods'        => TMR_Txn_Post_Type::methods(),
+            'manualMethods'  => TMR_Txn_Post_Type::manual_methods(),
+            'months'         => $months,
+            'days'           => $days,
+            'today'          => current_time('Y-m-d'),
+            'currency'       => '৳',
+            'catalog'        => $catalog,
+            'portposEnabled' => TMR_PortPOS::is_enabled(),
+            'i18n'           => array(
+                'saved'          => __('সংরক্ষণ হয়েছে', 'tailor-manager'),
+                'deleted'        => __('মুছে ফেলা হয়েছে', 'tailor-manager'),
+                'error'          => __('কিছু একটা ভুল হয়েছে, আবার চেষ্টা করুন', 'tailor-manager'),
+                'confirmDelete'  => __('এই লেনদেনটি মুছে ফেলবেন?', 'tailor-manager'),
+                'confirmProduct' => __('এই প্রোডাক্টটি মুছে ফেলবেন?', 'tailor-manager'),
+                'payments'       => __('টাকা জমার হিসাব', 'tailor-manager'),
+                'advance'        => __('অগ্রিম', 'tailor-manager'),
+                'addPayment'     => __('টাকা জমা নিন', 'tailor-manager'),
+                'noPayments'     => __('অগ্রিমের পরে এখনো কোনো টাকা জমা হয়নি', 'tailor-manager'),
+                'fullyPaid'      => __('সম্পূর্ণ পরিশোধিত', 'tailor-manager'),
+                'due'            => __('বাকি', 'tailor-manager'),
+                'payLink'        => __('অনলাইন পেমেন্ট লিংক', 'tailor-manager'),
+                'copy'           => __('কপি', 'tailor-manager'),
+                'copied'         => __('লিংক কপি হয়েছে', 'tailor-manager'),
+                'sendWhatsApp'   => __('WhatsApp-এ পাঠান', 'tailor-manager'),
+                'payMessage'     => __('আপনার অর্ডারের বাকি টাকা অনলাইনে পরিশোধ করতে এই লিংকে যান:', 'tailor-manager'),
+                'remove'         => __('মুছুন', 'tailor-manager'),
+                'size'           => __('সাইজ', 'tailor-manager'),
+                'qty'            => __('সংখ্যা', 'tailor-manager'),
+                'price'          => __('দাম', 'tailor-manager'),
+                'inStock'        => __('স্টকে', 'tailor-manager'),
+                'pickProduct'    => __('প্রোডাক্ট বাছুন', 'tailor-manager'),
+                'search'         => __('খুঁজুন…', 'tailor-manager'),
+                'noProducts'     => __('কোনো প্রোডাক্ট পাওয়া যায়নি', 'tailor-manager'),
+                'outOfStock'     => __('স্টক নেই', 'tailor-manager'),
+                'sizePlaceholder'=> __('যেমন 40', 'tailor-manager'),
+                'paid'           => __('দেওয়া হয়েছে', 'tailor-manager'),
+                'earned'         => __('পাওনা', 'tailor-manager'),
+                'noLines'        => __('এই মাসে কোনো কাজ নেই', 'tailor-manager'),
+                'noStaffPay'     => __('এই মাসে কোনো টাকা দেওয়া হয়নি', 'tailor-manager'),
+                'order'          => __('অর্ডার', 'tailor-manager'),
+                'pieces'         => __('পিস', 'tailor-manager'),
+                'role_tailor'    => __('সেলাই', 'tailor-manager'),
+                'role_cutter'    => __('কাটিং', 'tailor-manager'),
+                'today'          => __('আজ', 'tailor-manager'),
+                'amount'         => __('টাকা', 'tailor-manager'),
+                'date'           => __('তারিখ', 'tailor-manager'),
+                'receivedIn'     => __('টাকা কোথায় নিলেন', 'tailor-manager'),
+                'note'           => __('নোট', 'tailor-manager'),
+                'save'           => __('সেভ করুন', 'tailor-manager'),
+                'paymentSaved'   => __('টাকা জমা হয়েছে', 'tailor-manager'),
+                'orderPayTitle'  => __('অর্ডার #%s — টাকা জমা নিন', 'tailor-manager'),
+                'dueNow'         => __('এখন বাকি', 'tailor-manager'),
+                'titleExpense'   => __('খরচ লিখুন', 'tailor-manager'),
+                'titleIncome'    => __('অন্য আয় লিখুন', 'tailor-manager'),
+                'titleTransfer'  => __('এক মাধ্যম থেকে আরেক মাধ্যমে টাকা সরান', 'tailor-manager'),
+                'newProduct'     => __('নতুন প্রোডাক্ট', 'tailor-manager'),
+                'editProduct'    => __('প্রোডাক্ট এডিট', 'tailor-manager'),
+                'saleSaved'      => __('বিক্রি #%s সেভ হয়েছে', 'tailor-manager'),
+                'printReceipt'   => __('রসিদ প্রিন্ট করুন', 'tailor-manager'),
+                'newSale'        => __('আরেকটি বিক্রি', 'tailor-manager'),
+                'done'           => __('শেষ', 'tailor-manager'),
+                'pickAll'        => __('প্রতিটি আইটেমে প্রোডাক্ট আর সাইজ বাছুন।', 'tailor-manager'),
+                'staffPaySaved'  => __('টাকা দেওয়া লেখা হয়েছে', 'tailor-manager'),
+                'workDone'       => __('যে কাজের মজুরি', 'tailor-manager'),
+                'rate'           => __('রেট', 'tailor-manager'),
+                'dress'          => __('পোশাক', 'tailor-manager'),
+                'work'           => __('কাজ', 'tailor-manager'),
+                'salary'         => __('বেতন', 'tailor-manager'),
+                'wage'           => __('মজুরি', 'tailor-manager'),
+                'remaining'      => __('বাকি', 'tailor-manager'),
+                'totalDue'       => __('সব মাস মিলিয়ে বাকি', 'tailor-manager'),
+                'paymentsMade'   => __('যে টাকা দেওয়া হয়েছে', 'tailor-manager'),
+                'loading'        => __('লোড হচ্ছে…', 'tailor-manager'),
+                'on'             => __('চালু', 'tailor-manager'),
+                'off'            => __('বন্ধ', 'tailor-manager'),
+            ),
+        );
     }
 
     public function filter_body_class($classes)
@@ -600,6 +708,7 @@ class TMR_Panel_Shell
             'ruler'    => '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0z"></path><path d="M14.5 6.5l3 3"></path><path d="M11.5 9.5l1.5 1.5"></path><path d="M8.5 12.5l1.5 1.5"></path></svg>',
             'user'     => '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>',
             'settings' => '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>',
+            'bag'      => '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>',
             'lock'     => '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>',
         );
 

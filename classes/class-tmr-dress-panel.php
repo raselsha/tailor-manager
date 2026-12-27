@@ -98,6 +98,17 @@ class TMR_Dress_Panel
                                 </select>
                             </div>
                         </div>
+                        <div class="tmr-form-row tmr-form-row-duo">
+                            <div>
+                                <label class="tmr-form-label" for="tmr-dress-rate-tailor"><?php esc_html_e('সেলাইয়ের মজুরি (প্রতি পিস)', 'tailor-manager'); ?></label>
+                                <div class="tmr-money-field"><input type="number" step="0.01" min="0" name="rate_tailor" id="tmr-dress-rate-tailor" /></div>
+                            </div>
+                            <div>
+                                <label class="tmr-form-label" for="tmr-dress-rate-cutter"><?php esc_html_e('কাটিংয়ের মজুরি (প্রতি পিস)', 'tailor-manager'); ?></label>
+                                <div class="tmr-money-field"><input type="number" step="0.01" min="0" name="rate_cutter" id="tmr-dress-rate-cutter" /></div>
+                            </div>
+                        </div>
+                        <p class="tmr-form-hint" style="margin-top:-8px;"><?php esc_html_e('অর্ডার রেডি হলে পিস রেটের কারিগর ও কাটিং মাস্টারের নামে এই হারে মজুরি জমা হবে। খালি রাখলে মজুরি জমা হবে না।', 'tailor-manager'); ?></p>
                     </div>
                     <div class="tmr-modal-foot" style="justify-content:space-between;">
                         <label class="tmr-toggle">
@@ -188,6 +199,8 @@ class TMR_Dress_Panel
                     $form.find('[name="status"]').prop('checked', data.status === 'publish');
                     TMRPanel.syncStatusToggle($form.find('[name="status"]'));
                     $form.find('[name="image_id"]').val(data.image_id);
+                    $form.find('[name="rate_tailor"]').val(data.rate_tailor || '');
+                    $form.find('[name="rate_cutter"]').val(data.rate_cutter || '');
                     setDressPreview(data.image_url);
                     TMRPanel.hideSkeletonModal($modal);
                 }, function (message) {
@@ -357,6 +370,8 @@ class TMR_Dress_Panel
             'status'      => $post->post_status,
             'image_id'    => $image_id ? $image_id : 0,
             'image_url'   => $image_id ? wp_get_attachment_image_url($image_id, 'thumbnail') : '',
+            'rate_tailor' => (float) get_post_meta($post->ID, '_tmr_rate_tailor', true),
+            'rate_cutter' => (float) get_post_meta($post->ID, '_tmr_rate_cutter', true),
         ));
     }
 
@@ -397,6 +412,9 @@ class TMR_Dress_Panel
         }
 
         wp_set_object_terms($result, array($category_id), TMR_Category_Taxonomy::TAXONOMY, false);
+
+        update_post_meta($result, '_tmr_rate_tailor', isset($_POST['rate_tailor']) ? max(0, round((float) $_POST['rate_tailor'], 2)) : 0);
+        update_post_meta($result, '_tmr_rate_cutter', isset($_POST['rate_cutter']) ? max(0, round((float) $_POST['rate_cutter'], 2)) : 0);
 
         if ($image_id > 0) {
             set_post_thumbnail($result, $image_id);

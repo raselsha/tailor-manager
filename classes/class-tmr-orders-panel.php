@@ -217,7 +217,8 @@ class TMR_Orders_Panel
 
         $query = self::build_query($search, $status, $paged);
 
-        $header_right = '<button type="button" class="tmr-btn-add" id="tmr-open-order-modal">' . esc_html__('+ অর্ডার নিন', 'tailor-manager') . '</button>';
+        $header_right = TMR_Export::button('orders', array(), __('Excel', 'tailor-manager'))
+            . '<button type="button" class="tmr-btn-add" id="tmr-open-order-modal">' . esc_html__('+ অর্ডার নিন', 'tailor-manager') . '</button>';
 
         // Rendered as $sticky_content (not inline below) so it renders *outside*
         // TMR_Panel_Shell's .tmr-scroll-wrap, alongside the pinned title — only the
@@ -400,6 +401,7 @@ class TMR_Orders_Panel
                                     </span>
                                 </div>
                             </div>
+                            <div class="tmr-fin-order-pay" id="tmr-conf-payments"></div>
                         </div>
                         <div id="tmr-conf-items" class="tmr-confirmation-items"></div>
                     </div>
@@ -616,6 +618,11 @@ class TMR_Orders_Panel
         $advance = $is_edit ? get_post_meta($order_id, '_tmr_advance', true) : '';
         $due = $is_edit ? get_post_meta($order_id, '_tmr_due', true) : '';
         $image_id = $is_edit ? (int) get_post_meta($order_id, '_tmr_reference_image_id', true) : 0;
+        // Later payments ("টাকা জমা নিন") already taken on this order — the live
+        // due in the price card must subtract them too, or editing an order that
+        // was part-paid would show (and save) the old, larger due.
+        $paid = $is_edit ? (float) get_post_meta($order_id, '_tmr_paid', true) : 0;
+        $advance_method = $is_edit ? get_post_meta($order_id, '_tmr_advance_method', true) : '';
 
         $existing_items = array();
         if ($is_edit) {
@@ -625,7 +632,7 @@ class TMR_Orders_Panel
         }
 
         ?>
-        <form id="tmr-order-form">
+        <form id="tmr-order-form" data-paid="<?php echo esc_attr($paid); ?>">
             <input type="hidden" name="order_id" value="<?php echo esc_attr($order_id); ?>" />
             <input type="hidden" name="customer_id" id="tmr-customer-id" value="<?php echo esc_attr($customer_id); ?>" />
             <input type="hidden" name="image_id" id="tmr-order-image-id" value="<?php echo esc_attr($image_id); ?>" />
@@ -701,6 +708,10 @@ class TMR_Orders_Panel
                             <label class="tmr-form-label" for="tmr-advance"><?php esc_html_e('অগ্রিম', 'tailor-manager'); ?></label>
                             <div class="tmr-money-field"><input type="number" step="0.01" name="advance" id="tmr-advance" class="tmr-price-input" value="<?php echo esc_attr($advance); ?>" /></div>
                         </div>
+                        <div class="tmr-form-row">
+                            <span class="tmr-form-label"><?php esc_html_e('অগ্রিম কোথায় নিলেন', 'tailor-manager'); ?></span>
+                            <?php TMR_Order_Payments::render_method_chips('advance_method', $advance_method ? $advance_method : 'cash', 'tmr-adv-method'); ?>
+                        </div>
                     </div>
                     <div class="tmr-price-summary">
                         <div class="tmr-price-summary-row">
@@ -711,6 +722,12 @@ class TMR_Orders_Panel
                             <span><?php esc_html_e('অগ্রিম', 'tailor-manager'); ?></span>
                             <span id="tmr-advance-display">৳ 0</span>
                         </div>
+                        <?php if ($paid > 0) : ?>
+                        <div class="tmr-price-summary-row">
+                            <span><?php esc_html_e('পরে জমা', 'tailor-manager'); ?></span>
+                            <span><?php echo esc_html(TMR_Panel_Shell::format_money($paid)); ?></span>
+                        </div>
+                        <?php endif; ?>
                         <div class="tmr-price-summary-row tmr-price-summary-due">
                             <span><?php esc_html_e('বাকি', 'tailor-manager'); ?></span>
                             <span id="tmr-due-display">৳ 0</span>
@@ -1289,8 +1306,9 @@ class TMR_Orders_Panel
                 var wage = parseFloat($('#tmr-wage').val()) || 0;
                 var clothPrice = parseFloat($('#tmr-cloth-price').val()) || 0;
                 var advance = parseFloat($('#tmr-advance').val()) || 0;
+                var paid = parseFloat($('#tmr-order-form').data('paid')) || 0;
                 var total = wage + clothPrice;
-                var due = total - advance;
+                var due = total - advance - paid;
 
                 $('#tmr-total').val(total);
                 $('#tmr-due').val(due);
@@ -1780,6 +1798,10 @@ class TMR_Orders_Panel
                 $orderModalTitle.text(modalTitle || '<?php echo esc_js(__('অর্ডার সম্পন্ন হয়েছে', 'tailor-manager')); ?>');
                 $orderModalBody.hide();
                 $orderConfirmationBody.show();
+
+                // finance.js fills #tmr-conf-payments (later payments, "টাকা জমা নিন",
+                // PortPOS payment link) from data.payment.
+                $(document).trigger('tmr:order-confirmation', [data]);
             }
 
             // Reuses the exact same read-only summary the post-save flow shows — lets
@@ -2276,11 +2298,19 @@ class TMR_Orders_Panel
                         <span class="tmr-vp-info-label"><?php esc_html_e('অগ্রিম', 'tailor-manager'); ?></span>
                         <strong><?php echo esc_html(TMR_Panel_Shell::format_money(get_post_meta($order_id, '_tmr_advance', true))); ?></strong>
                     </div>
+                    <?php $paid = (float) get_post_meta($order_id, '_tmr_paid', true); ?>
+                    <?php if ($paid > 0) : ?>
+                    <div class="tmr-vp-pay-cell">
+                        <span class="tmr-vp-info-label"><?php esc_html_e('পরে জমা', 'tailor-manager'); ?></span>
+                        <strong><?php echo esc_html(TMR_Panel_Shell::format_money($paid)); ?></strong>
+                    </div>
+                    <?php endif; ?>
                     <div class="tmr-vp-pay-cell tmr-vp-pay-due<?php echo $due > 0 ? ' tmr-vp-pay-due-outstanding' : ''; ?>">
                         <span class="tmr-vp-info-label"><?php esc_html_e('বাকি', 'tailor-manager'); ?></span>
                         <strong><?php echo esc_html(TMR_Panel_Shell::format_money(get_post_meta($order_id, '_tmr_due', true))); ?></strong>
                     </div>
                 </div>
+                <div class="tmr-fin-order-pay" data-tmr-order-pay="<?php echo esc_attr($order_id); ?>" data-reload="1"></div>
             </div>
         </div>
 
@@ -2637,6 +2667,7 @@ class TMR_Orders_Panel
             'total'          => get_post_meta($order_id, '_tmr_total', true),
             'advance'        => get_post_meta($order_id, '_tmr_advance', true),
             'due'            => get_post_meta($order_id, '_tmr_due', true),
+            'payment'        => TMR_Order_Payments::info($order_id),
             'view_url'       => admin_url('admin.php?page=tmr-orders&action=view&id=' . $order_id),
         ), self::build_order_action_meta($order_id)));
     }
@@ -2775,6 +2806,7 @@ class TMR_Orders_Panel
         update_post_meta($order_id, '_tmr_total', $total);
         update_post_meta($order_id, '_tmr_advance', $advance);
         update_post_meta($order_id, '_tmr_due', $due);
+        update_post_meta($order_id, '_tmr_advance_method', TMR_Txn_Post_Type::sanitize_method(isset($_POST['advance_method']) ? wp_unslash($_POST['advance_method']) : 'cash'));
 
         if ($image_id > 0) {
             set_post_thumbnail($order_id, $image_id);
@@ -2857,6 +2889,13 @@ class TMR_Orders_Panel
             update_post_meta($item_id, '_tmr_part_selections', $part_selections);
         }
 
+        // Cash book, due and staff wages follow the saved order (TMR_Order_Payments,
+        // TMR_Staff_Pay) — fired before tmr_order_created so the order SMS already
+        // quotes the recomputed due.
+        do_action('tmr_order_saved', $order_id, $is_new_order);
+        $advance = (float) get_post_meta($order_id, '_tmr_advance', true);
+        $due     = (float) get_post_meta($order_id, '_tmr_due', true);
+
         // Fired after the items exist, so anything listening (the order SMS)
         // sees a complete order.
         TMR_SMS::$last_state = '';
@@ -2877,6 +2916,7 @@ class TMR_Orders_Panel
             'total'          => $total,
             'advance'        => $advance,
             'due'            => $due,
+            'payment'        => TMR_Order_Payments::info($order_id),
             'view_url'       => admin_url('admin.php?page=tmr-orders&action=view&id=' . $order_id),
         ), self::build_order_action_meta($order_id)));
     }

@@ -65,6 +65,8 @@ class TMR_Dashboard_Panel
             </div>
         </div>
 
+        <?php self::render_money_strip(); ?>
+
         <div class="tmr-dashboard-grid-container tmr-card-plain">
             <div class="tmr-section-header">
                 <h3><?php esc_html_e('আসন্ন ডেলিভারি', 'tailor-manager'); ?></h3>
@@ -128,6 +130,45 @@ class TMR_Dashboard_Panel
         </div>
         <?php
         TMR_Panel_Shell::footer();
+    }
+
+    /**
+     * Today's money in/out and readymade sizes running low — owner/manager only,
+     * each card linking to the screen where it can be acted on.
+     */
+    private static function render_money_strip()
+    {
+        if (!current_user_can(TMR_Panel_Shell::CAPABILITY)) {
+            return;
+        }
+
+        $today = TMR_Ledger::today();
+        $low   = TMR_Product_Post_Type::low_stock_list();
+        ?>
+        <div class="tmr-fin-dash">
+            <a class="tmr-fin-dash__card" href="<?php echo esc_url(admin_url('admin.php?page=tmr-accounts&tab=ledger&period=today')); ?>">
+                <span class="tmr-fin-dash__title"><?php esc_html_e('আজকের টাকা', 'tailor-manager'); ?></span>
+                <span><?php esc_html_e('আসা', 'tailor-manager'); ?> <strong class="tmr-fin-in"><?php echo esc_html(TMR_Panel_Shell::format_money($today['in'])); ?></strong></span>
+                <span><?php esc_html_e('যাওয়া', 'tailor-manager'); ?> <strong class="tmr-fin-out"><?php echo esc_html(TMR_Panel_Shell::format_money($today['out'])); ?></strong></span>
+                <span class="tmr-fin-dash__link"><?php esc_html_e('খাতা', 'tailor-manager'); ?> &rarr;</span>
+            </a>
+            <?php if (!empty($low)) : ?>
+                <a class="tmr-fin-dash__card tmr-fin-dash__card--warn" href="<?php echo esc_url(admin_url('admin.php?page=tmr-readymade')); ?>">
+                    <span class="tmr-fin-dash__title"><?php echo esc_html(sprintf(
+                        /* translators: %d: number of product sizes running low */
+                        _n('রেডিমেডের %d সাইজের স্টক কম', 'রেডিমেডের %d সাইজের স্টক কম', count($low), 'tailor-manager'),
+                        count($low)
+                    )); ?></span>
+                    <span class="tmr-fin-sizes">
+                        <?php foreach (array_slice($low, 0, 6) as $item) : ?>
+                            <span class="tmr-fin-size is-low"><?php echo esc_html($item['name'] . ' · ' . $item['size']); ?> <b><?php echo esc_html($item['qty']); ?></b></span>
+                        <?php endforeach; ?>
+                    </span>
+                    <span class="tmr-fin-dash__link"><?php esc_html_e('স্টক', 'tailor-manager'); ?> &rarr;</span>
+                </a>
+            <?php endif; ?>
+        </div>
+        <?php
     }
 
     /**

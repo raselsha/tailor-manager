@@ -110,6 +110,19 @@ class TMR_Categories_Panel
                                 ?>
                             </p>
                         </div>
+                        <div class="tmr-modal-section">
+                            <div class="tmr-form-row-duo">
+                                <div>
+                                    <label class="tmr-form-label" for="tmr-category-rate-tailor"><?php esc_html_e('সেলাইয়ের মজুরি (প্রতি পিস)', 'tailor-manager'); ?></label>
+                                    <div class="tmr-money-field"><input type="number" step="0.01" min="0" name="rate_tailor" id="tmr-category-rate-tailor" /></div>
+                                </div>
+                                <div>
+                                    <label class="tmr-form-label" for="tmr-category-rate-cutter"><?php esc_html_e('কাটিংয়ের মজুরি (প্রতি পিস)', 'tailor-manager'); ?></label>
+                                    <div class="tmr-money-field"><input type="number" step="0.01" min="0" name="rate_cutter" id="tmr-category-rate-cutter" /></div>
+                                </div>
+                            </div>
+                            <p class="tmr-form-hint"><?php esc_html_e('শুধু সেই অর্ডারে কাজে লাগে যেখানে এই টাইপের নিচে আলাদা কোনো পোশাক নেই — পোশাক থাকলে সেই পোশাকের রেট ধরা হয়।', 'tailor-manager'); ?></p>
+                        </div>
                     </div>
                     <div class="tmr-modal-foot" style="justify-content:space-between;">
                         <label class="tmr-toggle">
@@ -176,6 +189,8 @@ class TMR_Categories_Panel
                     });
                     $form.find('[name="active"]').prop('checked', data.active);
                     TMRPanel.syncStatusToggle($form.find('[name="active"]'));
+                    $form.find('[name="rate_tailor"]').val(data.rate_tailor || '');
+                    $form.find('[name="rate_cutter"]').val(data.rate_cutter || '');
                     TMRPanel.hideSkeletonModal($modal);
                 }, function (message) {
                     TMRPanel.closeModal($modal);
@@ -292,6 +307,8 @@ class TMR_Categories_Panel
             'image_url'   => $image_url,
             'field_slugs' => TMR_Measurement_Fields::get_assigned_slugs($term->slug),
             'active'      => TMR_Category_Taxonomy::is_active($term->term_id),
+            'rate_tailor' => (float) get_term_meta($term->term_id, '_tmr_rate_tailor', true),
+            'rate_cutter' => (float) get_term_meta($term->term_id, '_tmr_rate_cutter', true),
         ));
     }
 
@@ -330,6 +347,9 @@ class TMR_Categories_Panel
         }
 
         TMR_Category_Taxonomy::set_active($term_id, $active);
+
+        update_term_meta($term_id, '_tmr_rate_tailor', isset($_POST['rate_tailor']) ? max(0, round((float) $_POST['rate_tailor'], 2)) : 0);
+        update_term_meta($term_id, '_tmr_rate_cutter', isset($_POST['rate_cutter']) ? max(0, round((float) $_POST['rate_cutter'], 2)) : 0);
 
         $term = get_term($term_id, TMR_Category_Taxonomy::TAXONOMY);
         if ($term && !is_wp_error($term)) {

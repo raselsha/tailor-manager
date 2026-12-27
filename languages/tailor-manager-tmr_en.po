@@ -1,16 +1,17 @@
-# Copyright (C) 2026 Shahadat Hossain
-# This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
 "Project-Id-Version: Tailor Manager 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tailor-manager\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-27T10:51:53+00:00\n"
+"PO-Revision-Date: 2026-12-27T10:51:53+00:00\n"
 "Language: en_US\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: tailor-manager\n"
-
 
 #. Plugin Name of the plugin
 #: tailor-manager.php
@@ -37,432 +38,524 @@ msgstr ""
 msgid "https://lieusoft.com"
 msgstr ""
 
-#: classes/class-tmr-accounts-report.php:20
-#: classes/class-tmr-categories-panel.php:24
-#: classes/class-tmr-customers-panel.php:24
+#: classes/class-tmr-accounts-report.php:82
+#: classes/class-tmr-categories-panel.php:25
+#: classes/class-tmr-customers-panel.php:126
 #: classes/class-tmr-dashboard-panel.php:16
-#: classes/class-tmr-design-type-panel.php:19
-#: classes/class-tmr-dress-panel.php:19
-#: classes/class-tmr-dress-part-panel.php:19
-#: classes/class-tmr-measurement-fields-panel.php:23
+#: classes/class-tmr-design-type-panel.php:20
+#: classes/class-tmr-dress-panel.php:20
+#: classes/class-tmr-dress-part-panel.php:20
+#: classes/class-tmr-export.php:38
+#: classes/class-tmr-measurement-fields-panel.php:24
 #: classes/class-tmr-my-orders-panel.php:22
 #: classes/class-tmr-orders-panel.php:28
 #: classes/class-tmr-profile-panel.php:61
 #: classes/class-tmr-profile-panel.php:195
+#: classes/class-tmr-readymade-panel.php:33
+#: classes/class-tmr-readymade-panel.php:690
 #: classes/class-tmr-settings-page.php:20
 #: classes/class-tmr-staff-panel.php:35
 msgid "এই পেজ দেখার অনুমতি আপনার নেই।"
 msgstr "You don't have permission to view this page."
 
-#: classes/class-tmr-accounts-report.php:63
-msgid "হিসাব রিপোর্ট"
-msgstr "Accounts Report"
-
-#: classes/class-tmr-accounts-report.php:63
-msgid "তারিখ অনুযায়ী আয়, অগ্রিম ও বাকির হিসাব।"
-msgstr "Income, advance, and due summary by date."
-
-#: classes/class-tmr-accounts-report.php:68
-msgid "শুরু"
-msgstr "Start"
-
-#: classes/class-tmr-accounts-report.php:70
+#: classes/class-tmr-panel-shell.php:477
 msgid "শেষ"
 msgstr "End"
 
-#: classes/class-tmr-accounts-report.php:72
+#: classes/class-tmr-customers-panel.php:722
 msgid "যান"
 msgstr "Go"
 
-#: classes/class-tmr-accounts-report.php:75
+#: classes/class-tmr-accounts-report.php:55
 msgid "এই মাস"
 msgstr "This month"
 
-#: classes/class-tmr-accounts-report.php:76
+#: classes/class-tmr-accounts-report.php:56
 msgid "গত মাস"
 msgstr "Last month"
 
-#: classes/class-tmr-accounts-report.php:77
 #: classes/class-tmr-dashboard-panel.php:58
 msgid "সর্বমোট"
 msgstr "Grand total"
 
-#: classes/class-tmr-accounts-report.php:84
-#: classes/class-tmr-my-orders-panel.php:105
+#: classes/class-tmr-accounts-report.php:289
+#: classes/class-tmr-accounts-report.php:308
+#: classes/class-tmr-accounts-report.php:398
+#: classes/class-tmr-accounts-report.php:413
+#: classes/class-tmr-accounts-report.php:465
+#: classes/class-tmr-export.php:226
+#: classes/class-tmr-export.php:298
+#: classes/class-tmr-export.php:346
+#: classes/class-tmr-my-orders-panel.php:117
+#: classes/class-tmr-panel-shell.php:462
+#: classes/class-tmr-readymade-panel.php:183
+#: classes/class-tmr-readymade-panel.php:208
+#: classes/class-tmr-readymade-panel.php:324
+#: classes/class-tmr-readymade-panel.php:372
+#: classes/class-tmr-staff-pay.php:486
+#: templates/print-sale.php:39
 msgid "তারিখ"
 msgstr "Date"
 
-#: classes/class-tmr-accounts-report.php:85
-#: classes/class-tmr-my-orders-panel.php:148
-#: classes/class-tmr-my-orders-panel.php:162
+#: classes/class-tmr-accounts-report.php:399
+#: classes/class-tmr-accounts-report.php:414
+#: classes/class-tmr-export.php:161
+#: classes/class-tmr-my-orders-panel.php:160
+#: classes/class-tmr-my-orders-panel.php:174
 #: classes/class-tmr-order-post-type.php:21
-#: classes/class-tmr-orders-panel.php:353
-#: classes/class-tmr-orders-panel.php:1943
+#: classes/class-tmr-orders-panel.php:367
+#: classes/class-tmr-orders-panel.php:2225
 #: classes/class-tmr-panel-shell.php:54
+#: classes/class-tmr-panel-shell.php:456
 msgid "অর্ডার"
 msgstr "Order"
 
-#: classes/class-tmr-accounts-report.php:86
-#: classes/class-tmr-orders-panel.php:626
-#: classes/class-tmr-orders-panel.php:2005
+#: classes/class-tmr-accounts-report.php:400
+#: classes/class-tmr-accounts-report.php:415
+#: classes/class-tmr-export.php:164
+#: classes/class-tmr-orders-panel.php:700
+#: classes/class-tmr-orders-panel.php:2286
+#: classes/class-tmr-panel-shell.php:485
+#: classes/class-tmr-staff-pay.php:552
 #: templates/print-full.php:87
 #: templates/print-receipt.php:65
 msgid "মজুরি"
 msgstr "Wage"
 
-#: classes/class-tmr-accounts-report.php:87
-#: classes/class-tmr-orders-panel.php:630
-#: classes/class-tmr-orders-panel.php:2009
+#: classes/class-tmr-accounts-report.php:401
+#: classes/class-tmr-accounts-report.php:416
+#: classes/class-tmr-export.php:164
+#: classes/class-tmr-orders-panel.php:704
+#: classes/class-tmr-orders-panel.php:2290
 #: templates/print-full.php:88
 #: templates/print-receipt.php:66
 msgid "কাপড়ের দাম"
 msgstr "Cloth price"
 
-#: classes/class-tmr-accounts-report.php:88
-#: classes/class-tmr-orders-panel.php:376
-#: classes/class-tmr-orders-panel.php:634
-#: classes/class-tmr-orders-panel.php:644
-#: classes/class-tmr-orders-panel.php:2017
+#: classes/class-tmr-accounts-report.php:402
+#: classes/class-tmr-accounts-report.php:417
+#: classes/class-tmr-customers-panel.php:399
+#: classes/class-tmr-export.php:164
+#: classes/class-tmr-orders-panel.php:390
+#: classes/class-tmr-orders-panel.php:708
+#: classes/class-tmr-orders-panel.php:722
+#: classes/class-tmr-orders-panel.php:2298
+#: classes/class-tmr-panel-shell.php:432
 #: templates/print-full.php:90
 #: templates/print-receipt.php:67
 msgid "অগ্রিম"
 msgstr "Advance"
 
-#: classes/class-tmr-accounts-report.php:89
-#: classes/class-tmr-orders-panel.php:385
-#: classes/class-tmr-orders-panel.php:648
-#: classes/class-tmr-orders-panel.php:1849
-#: classes/class-tmr-orders-panel.php:2021
-#: templates/print-full.php:91
-#: templates/print-receipt.php:68
+#: classes/class-tmr-accounts-report.php:403
+#: classes/class-tmr-accounts-report.php:418
+#: classes/class-tmr-customers-panel.php:400
+#: classes/class-tmr-export.php:165
+#: classes/class-tmr-orders-panel.php:399
+#: classes/class-tmr-orders-panel.php:732
+#: classes/class-tmr-orders-panel.php:2128
+#: classes/class-tmr-orders-panel.php:2309
+#: classes/class-tmr-panel-shell.php:436
+#: classes/class-tmr-panel-shell.php:486
+#: classes/class-tmr-portpos.php:428
+#: classes/class-tmr-staff-pay.php:554
+#: templates/print-full.php:92
+#: templates/print-receipt.php:69
 msgid "বাকি"
 msgstr "Due"
 
-#: classes/class-tmr-accounts-report.php:90
-#: classes/class-tmr-accounts-report.php:109
-#: classes/class-tmr-orders-panel.php:367
-#: classes/class-tmr-orders-panel.php:640
-#: classes/class-tmr-orders-panel.php:2013
+#: classes/class-tmr-accounts-report.php:404
+#: classes/class-tmr-accounts-report.php:419
+#: classes/class-tmr-accounts-report.php:423
+#: classes/class-tmr-customers-panel.php:398
+#: classes/class-tmr-dashboard-panel.php:88
+#: classes/class-tmr-dashboard-panel.php:112
+#: classes/class-tmr-export.php:164
+#: classes/class-tmr-orders-panel.php:381
+#: classes/class-tmr-orders-panel.php:718
+#: classes/class-tmr-orders-panel.php:2294
+#: classes/class-tmr-readymade-panel.php:95
+#: classes/class-tmr-readymade-panel.php:122
+#: classes/class-tmr-readymade-panel.php:380
+#: classes/class-tmr-staff-pay.php:455
 #: templates/print-full.php:89
-#: templates/print-receipt.php:69
+#: templates/print-receipt.php:70
+#: templates/print-sale.php:51
+#: templates/print-sale.php:69
 msgid "মোট"
 msgstr "Total"
 
-#: classes/class-tmr-accounts-report.php:95
+#: classes/class-tmr-accounts-report.php:409
 msgid "এই সময়ে কোনো অর্ডার নেই।"
 msgstr "No orders in this period."
 
-#: classes/class-tmr-categories-panel.php:35
+#: classes/class-tmr-categories-panel.php:36
 msgid "+ পোশাক যোগ করুন"
 msgstr "+ Add Category"
 
 #: classes/class-tmr-dashboard-panel.php:44
 #: classes/class-tmr-dress-panel.php:47
-#: classes/class-tmr-orders-panel.php:2171
-#: classes/class-tmr-panel-shell.php:66
+#: classes/class-tmr-export.php:163
+#: classes/class-tmr-export.php:227
+#: classes/class-tmr-orders-panel.php:2318
+#: classes/class-tmr-panel-shell.php:68
+#: classes/class-tmr-panel-shell.php:482
 msgid "পোশাক"
 msgstr "Garments"
 
-#: classes/class-tmr-categories-panel.php:36
-#: classes/class-tmr-panel-shell.php:65
+#: classes/class-tmr-categories-panel.php:37
+#: classes/class-tmr-export.php:227
+#: classes/class-tmr-panel-shell.php:67
 msgid "পোশাক টাইপ"
 msgstr "Garment Type"
 
-#: classes/class-tmr-categories-panel.php:36
+#: classes/class-tmr-categories-panel.php:37
 msgid "আপনার সব পোশাক ক্যাটাগরি এখানে পরিচালনা করুন।"
 msgstr "Manage all your clothing categories here."
 
-#: classes/class-tmr-categories-panel.php:41
-#: classes/class-tmr-measurement-fields-panel.php:84
+#: classes/class-tmr-categories-panel.php:42
+#: classes/class-tmr-measurement-fields-panel.php:96
 msgid "এখনো কোনো পোশাক তৈরি হয়নি।"
 msgstr "No categories created yet."
 
-#: classes/class-tmr-categories-panel.php:54
-#: classes/class-tmr-design-type-panel.php:261
-#: classes/class-tmr-dress-panel.php:257
-#: classes/class-tmr-dress-part-panel.php:229
-#: classes/class-tmr-measurement-fields-panel.php:63
-#: classes/class-tmr-staff-panel.php:60
+#: classes/class-tmr-categories-panel.php:55
+#: classes/class-tmr-design-type-panel.php:268
+#: classes/class-tmr-dress-panel.php:276
+#: classes/class-tmr-dress-part-panel.php:235
+#: classes/class-tmr-measurement-fields-panel.php:64
+#: classes/class-tmr-staff-panel.php:73
 msgid "যোগ করুন"
 msgstr "Add"
 
-#: classes/class-tmr-categories-panel.php:62
-#: classes/class-tmr-categories-panel.php:153
+#: classes/class-tmr-categories-panel.php:63
+#: classes/class-tmr-categories-panel.php:169
 msgid "পোশাক যোগ করুন"
 msgstr "Add Category"
 
-#: classes/class-tmr-categories-panel.php:76
+#: classes/class-tmr-categories-panel.php:77
 #: classes/class-tmr-profile-panel.php:80
-#: classes/class-tmr-staff-panel.php:82
+#: classes/class-tmr-staff-panel.php:95
 msgid "ছবি নির্বাচন"
 msgstr "Select Image"
 
-#: classes/class-tmr-categories-panel.php:77
+#: classes/class-tmr-categories-panel.php:78
 #: classes/class-tmr-profile-panel.php:81
-#: classes/class-tmr-staff-panel.php:83
+#: classes/class-tmr-staff-panel.php:96
 msgid "ছবি সরান"
 msgstr "Remove Image"
 
-#: classes/class-tmr-categories-panel.php:82
+#: classes/class-tmr-categories-panel.php:83
 msgid "পোশাকের নাম"
 msgstr "Category Name"
 
-#: classes/class-tmr-categories-panel.php:86
+#: classes/class-tmr-categories-panel.php:87
 msgid "মাপের ফিল্ড — এই পোশাকে যেসব মাপ নেওয়া হবে"
 msgstr "Measurement fields — measurements taken for this category"
 
-#: classes/class-tmr-categories-panel.php:88
+#: classes/class-tmr-categories-panel.php:89
 msgid "এখনো কোনো সক্রিয় মাপের ফিল্ড তৈরি হয়নি।"
 msgstr "No active measurement fields created yet."
 
-#: classes/class-tmr-categories-panel.php:100
+#: classes/class-tmr-categories-panel.php:101
 #, php-format
 msgid "এগুলো সব পোশাকে স্বয়ংক্রিয়ভাবে যুক্ত থাকে (ডিফল্ট): %s"
 msgstr "These are automatically included in every category (default): %s"
 
 #. translators: %s: link to the Measurement Fields manager page
-#: classes/class-tmr-categories-panel.php:106
+#: classes/class-tmr-categories-panel.php:107
 #, php-format
 msgid "নতুন ফিল্ড তৈরি বা এডিট করতে %s পেজে যান।"
 msgstr "Go to the %s page to create or edit fields."
 
-#: classes/class-tmr-categories-panel.php:117
-#: classes/class-tmr-customers-panel.php:75
-#: classes/class-tmr-customers-panel.php:121
-#: classes/class-tmr-design-type-panel.php:110
-#: classes/class-tmr-dress-panel.php:106
+#: classes/class-tmr-categories-panel.php:131
+#: classes/class-tmr-customers-panel.php:203
+#: classes/class-tmr-customers-panel.php:347
+#: classes/class-tmr-design-type-panel.php:111
+#: classes/class-tmr-dress-panel.php:117
 #: classes/class-tmr-dress-part-panel.php:102
-#: classes/class-tmr-measurement-fields-panel.php:102
-#: classes/class-tmr-staff-panel.php:96
+#: classes/class-tmr-export.php:311
+#: classes/class-tmr-export.php:386
+#: classes/class-tmr-licensing.php:89
+#: classes/class-tmr-measurement-fields-panel.php:114
+#: classes/class-tmr-readymade-panel.php:295
+#: classes/class-tmr-staff-panel.php:121
 msgid "সক্রিয়"
 msgstr "Active"
 
-#: classes/class-tmr-categories-panel.php:119
-#: classes/class-tmr-measurement-fields-panel.php:104
+#: classes/class-tmr-accounts-report.php:504
+#: classes/class-tmr-accounts-report.php:543
+#: classes/class-tmr-categories-panel.php:133
+#: classes/class-tmr-measurement-fields-panel.php:116
+#: classes/class-tmr-panel-shell.php:465
+#: classes/class-tmr-portpos.php:656
 #: classes/class-tmr-profile-panel.php:88
-#: classes/class-tmr-settings-page.php:38
-#: classes/class-tmr-settings-page.php:53
-#: classes/class-tmr-staff-panel.php:98
+#: classes/class-tmr-readymade-panel.php:297
+#: classes/class-tmr-settings-page.php:50
+#: classes/class-tmr-settings-page.php:104
+#: classes/class-tmr-sms.php:790
+#: classes/class-tmr-staff-panel.php:123
+#: classes/class-tmr-staff-pay.php:500
 msgid "সেভ করুন"
 msgstr "Save"
 
-#: classes/class-tmr-categories-panel.php:174
+#: classes/class-tmr-categories-panel.php:181
 msgid "পোশাক এডিট করুন"
 msgstr "Edit Category"
 
-#: classes/class-tmr-categories-panel.php:181
-#: classes/class-tmr-design-type-panel.php:85
+#: classes/class-tmr-categories-panel.php:203
+#: classes/class-tmr-design-type-panel.php:86
 #: classes/class-tmr-dress-panel.php:80
-#: classes/class-tmr-orders-panel.php:610
+#: classes/class-tmr-measurement-fields-panel.php:84
+#: classes/class-tmr-orders-panel.php:684
 #: classes/class-tmr-profile-panel.php:121
-#: classes/class-tmr-staff-panel.php:196
+#: classes/class-tmr-staff-panel.php:237
 msgid "ছবি নির্বাচন করুন"
 msgstr "Select image"
 
-#: classes/class-tmr-categories-panel.php:207
+#: classes/class-tmr-categories-panel.php:229
 msgid "এই পোশাকটি মুছবেন?"
 msgstr "Delete this category?"
 
-#: classes/class-tmr-categories-panel.php:248
+#: classes/class-tmr-categories-panel.php:270
 #, php-format
 msgid "%1$d টি ড্রেস · %2$d টি পার্ট"
 msgstr "%1$d garments · %2$d parts"
 
-#: classes/class-tmr-categories-panel.php:250
-#: classes/class-tmr-design-type-panel.php:283
-#: classes/class-tmr-dress-panel.php:279
-#: classes/class-tmr-dress-part-panel.php:251
-#: classes/class-tmr-measurement-fields-panel.php:201
-#: classes/class-tmr-staff-panel.php:301
+#: classes/class-tmr-categories-panel.php:272
+#: classes/class-tmr-design-type-panel.php:290
+#: classes/class-tmr-dress-panel.php:298
+#: classes/class-tmr-dress-part-panel.php:257
+#: classes/class-tmr-measurement-fields-panel.php:261
+#: classes/class-tmr-staff-panel.php:342
 msgid "সক্রিয়/নিষ্ক্রিয়"
 msgstr "Active/Inactive"
 
-#: classes/class-tmr-categories-panel.php:255
-#: classes/class-tmr-customers-panel.php:82
-#: classes/class-tmr-design-type-panel.php:288
-#: classes/class-tmr-dress-panel.php:284
-#: classes/class-tmr-dress-part-panel.php:256
-#: classes/class-tmr-measurement-fields-panel.php:206
-#: classes/class-tmr-orders-panel.php:187
-#: classes/class-tmr-orders-panel.php:288
-#: classes/class-tmr-orders-panel.php:1938
-#: classes/class-tmr-staff-panel.php:311
+#: classes/class-tmr-categories-panel.php:278
+#: classes/class-tmr-customers-panel.php:531
+#: classes/class-tmr-customers-panel.php:627
+#: classes/class-tmr-design-type-panel.php:296
+#: classes/class-tmr-dress-panel.php:304
+#: classes/class-tmr-dress-part-panel.php:263
+#: classes/class-tmr-measurement-fields-panel.php:267
+#: classes/class-tmr-orders-panel.php:191
+#: classes/class-tmr-orders-panel.php:298
+#: classes/class-tmr-orders-panel.php:2220
+#: classes/class-tmr-readymade-panel.php:127
+#: classes/class-tmr-staff-panel.php:352
 msgid "এডিট"
 msgstr "Edit"
 
-#: classes/class-tmr-categories-panel.php:256
-#: classes/class-tmr-customers-panel.php:83
-#: classes/class-tmr-design-type-panel.php:289
-#: classes/class-tmr-dress-panel.php:285
-#: classes/class-tmr-dress-part-panel.php:257
-#: classes/class-tmr-measurement-fields-panel.php:207
-#: classes/class-tmr-orders-panel.php:188
-#: classes/class-tmr-orders-panel.php:304
-#: classes/class-tmr-orders-panel.php:1942
-#: classes/class-tmr-staff-panel.php:312
+#: classes/class-tmr-accounts-report.php:326
+#: classes/class-tmr-categories-panel.php:279
+#: classes/class-tmr-customers-panel.php:535
+#: classes/class-tmr-customers-panel.php:628
+#: classes/class-tmr-design-type-panel.php:297
+#: classes/class-tmr-dress-panel.php:305
+#: classes/class-tmr-dress-part-panel.php:264
+#: classes/class-tmr-measurement-fields-panel.php:268
+#: classes/class-tmr-orders-panel.php:192
+#: classes/class-tmr-orders-panel.php:314
+#: classes/class-tmr-orders-panel.php:2224
+#: classes/class-tmr-readymade-panel.php:128
+#: classes/class-tmr-readymade-panel.php:217
+#: classes/class-tmr-staff-panel.php:353
 msgid "ডিলিট"
 msgstr "Delete"
 
-#: classes/class-tmr-categories-panel.php:267
-#: classes/class-tmr-categories-panel.php:294
-#: classes/class-tmr-categories-panel.php:360
-#: classes/class-tmr-categories-panel.php:380
-#: classes/class-tmr-customers-panel.php:210
-#: classes/class-tmr-customers-panel.php:233
-#: classes/class-tmr-customers-panel.php:276
-#: classes/class-tmr-dashboard-panel.php:254
-#: classes/class-tmr-dashboard-panel.php:270
-#: classes/class-tmr-dashboard-panel.php:294
-#: classes/class-tmr-design-type-panel.php:304
-#: classes/class-tmr-design-type-panel.php:324
-#: classes/class-tmr-design-type-panel.php:350
-#: classes/class-tmr-design-type-panel.php:397
-#: classes/class-tmr-dress-panel.php:300
+#: classes/class-tmr-accounts-report.php:559
+#: classes/class-tmr-categories-panel.php:290
+#: classes/class-tmr-categories-panel.php:319
+#: classes/class-tmr-categories-panel.php:388
+#: classes/class-tmr-categories-panel.php:408
+#: classes/class-tmr-categories-panel.php:421
+#: classes/class-tmr-customers-panel.php:646
+#: classes/class-tmr-customers-panel.php:733
+#: classes/class-tmr-customers-panel.php:756
+#: classes/class-tmr-customers-panel.php:799
+#: classes/class-tmr-dashboard-panel.php:315
+#: classes/class-tmr-dashboard-panel.php:333
+#: classes/class-tmr-dashboard-panel.php:359
+#: classes/class-tmr-design-type-panel.php:312
+#: classes/class-tmr-design-type-panel.php:332
+#: classes/class-tmr-design-type-panel.php:345
+#: classes/class-tmr-design-type-panel.php:371
+#: classes/class-tmr-design-type-panel.php:418
 #: classes/class-tmr-dress-panel.php:320
-#: classes/class-tmr-dress-panel.php:347
-#: classes/class-tmr-dress-panel.php:394
-#: classes/class-tmr-dress-part-panel.php:272
-#: classes/class-tmr-dress-part-panel.php:292
-#: classes/class-tmr-dress-part-panel.php:318
-#: classes/class-tmr-dress-part-panel.php:362
-#: classes/class-tmr-measurement-fields-panel.php:218
-#: classes/class-tmr-measurement-fields-panel.php:245
-#: classes/class-tmr-measurement-fields-panel.php:293
-#: classes/class-tmr-measurement-fields-panel.php:313
-#: classes/class-tmr-my-orders-panel.php:363
-#: classes/class-tmr-orders-panel.php:2298
-#: classes/class-tmr-orders-panel.php:2318
-#: classes/class-tmr-orders-panel.php:2346
-#: classes/class-tmr-orders-panel.php:2378
-#: classes/class-tmr-orders-panel.php:2419
-#: classes/class-tmr-orders-panel.php:2450
+#: classes/class-tmr-dress-panel.php:340
+#: classes/class-tmr-dress-panel.php:353
+#: classes/class-tmr-dress-panel.php:382
+#: classes/class-tmr-dress-panel.php:432
+#: classes/class-tmr-dress-part-panel.php:279
+#: classes/class-tmr-dress-part-panel.php:299
+#: classes/class-tmr-dress-part-panel.php:312
+#: classes/class-tmr-dress-part-panel.php:338
+#: classes/class-tmr-dress-part-panel.php:382
+#: classes/class-tmr-licensing.php:236
+#: classes/class-tmr-measurement-fields-panel.php:279
+#: classes/class-tmr-measurement-fields-panel.php:299
+#: classes/class-tmr-measurement-fields-panel.php:330
+#: classes/class-tmr-measurement-fields-panel.php:381
+#: classes/class-tmr-measurement-fields-panel.php:401
+#: classes/class-tmr-my-orders-panel.php:379
+#: classes/class-tmr-order-payments.php:187
 #: classes/class-tmr-orders-panel.php:2597
+#: classes/class-tmr-orders-panel.php:2617
+#: classes/class-tmr-orders-panel.php:2645
+#: classes/class-tmr-orders-panel.php:2679
+#: classes/class-tmr-orders-panel.php:2720
+#: classes/class-tmr-orders-panel.php:2751
+#: classes/class-tmr-orders-panel.php:2928
+#: classes/class-tmr-portpos.php:554
 #: classes/class-tmr-profile-panel.php:161
-#: classes/class-tmr-settings-page.php:110
-#: classes/class-tmr-settings-page.php:124
-#: classes/class-tmr-staff-panel.php:323
-#: classes/class-tmr-staff-panel.php:343
-#: classes/class-tmr-staff-panel.php:368
-#: classes/class-tmr-staff-panel.php:419
-#: classes/class-tmr-staff-panel.php:470
-#: classes/class-tmr-staff-panel.php:491
+#: classes/class-tmr-readymade-panel.php:418
+#: classes/class-tmr-settings-page.php:289
+#: classes/class-tmr-settings-page.php:303
+#: classes/class-tmr-sms.php:624
+#: classes/class-tmr-staff-panel.php:364
+#: classes/class-tmr-staff-panel.php:384
+#: classes/class-tmr-staff-panel.php:411
+#: classes/class-tmr-staff-panel.php:465
+#: classes/class-tmr-staff-panel.php:516
+#: classes/class-tmr-staff-panel.php:537
+#: classes/class-tmr-staff-pay.php:567
 msgid "অনুমতি নেই।"
 msgstr "Permission denied."
 
-#: classes/class-tmr-categories-panel.php:274
-#: classes/class-tmr-categories-panel.php:367
-#: classes/class-tmr-categories-panel.php:387
+#: classes/class-tmr-categories-panel.php:297
+#: classes/class-tmr-categories-panel.php:395
+#: classes/class-tmr-categories-panel.php:428
 msgid "ক্যাটাগরি পাওয়া যায়নি।"
 msgstr "Category not found."
 
-#: classes/class-tmr-categories-panel.php:303
-#: classes/class-tmr-measurement-fields-panel.php:252
+#: classes/class-tmr-categories-panel.php:328
+#: classes/class-tmr-measurement-fields-panel.php:337
 #: classes/class-tmr-profile-panel.php:171
-#: classes/class-tmr-staff-panel.php:377
+#: classes/class-tmr-staff-panel.php:420
 msgid "নাম আবশ্যক।"
 msgstr "Name is required."
 
-#: classes/class-tmr-categories-panel.php:394
+#: classes/class-tmr-categories-panel.php:435
 msgid "এই ক্যাটাগরিতে ড্রেস বা পার্ট যুক্ত আছে, তাই মোছা যাবে না।"
 msgstr "This category has garments or parts attached, so it can't be deleted."
 
-#: classes/class-tmr-category-taxonomy.php:24
+#: classes/class-tmr-category-taxonomy.php:25
 msgid "ক্যাটাগরি"
 msgstr "Category"
 
 #: classes/class-tmr-customer-post-type.php:19
-#: classes/class-tmr-customers-panel.php:49
+#: classes/class-tmr-customers-panel.php:170
 #: classes/class-tmr-dashboard-panel.php:50
+#: classes/class-tmr-dashboard-panel.php:82
+#: classes/class-tmr-dashboard-panel.php:106
+#: classes/class-tmr-export.php:163
+#: classes/class-tmr-export.php:226
+#: classes/class-tmr-export.php:274
+#: classes/class-tmr-export.php:346
 #: classes/class-tmr-orders-panel.php:158
-#: classes/class-tmr-orders-panel.php:179
-#: classes/class-tmr-orders-panel.php:575
-#: classes/class-tmr-orders-panel.php:1987
+#: classes/class-tmr-orders-panel.php:182
+#: classes/class-tmr-orders-panel.php:649
+#: classes/class-tmr-orders-panel.php:2268
 #: classes/class-tmr-panel-shell.php:56
+#: classes/class-tmr-readymade-panel.php:184
+#: classes/class-tmr-readymade-panel.php:209
 msgid "কাস্টমার"
 msgstr "Customer"
 
-#: classes/class-tmr-customers-panel.php:44
+#: classes/class-tmr-customers-panel.php:154
 msgid "নাম বা ফোন খুঁজুন…"
 msgstr "Search by name or phone…"
 
-#: classes/class-tmr-customers-panel.php:47
+#: classes/class-tmr-customers-panel.php:142
 msgid "+ কাস্টমার যোগ করুন"
 msgstr "+ Add Customer"
 
-#: classes/class-tmr-customers-panel.php:49
+#: classes/class-tmr-customers-panel.php:170
 msgid "আপনার কাস্টমার তালিকা পরিচালনা করুন।"
 msgstr "Manage your customer list."
 
-#: classes/class-tmr-customers-panel.php:55
-#: classes/class-tmr-customers-panel.php:105
-#: classes/class-tmr-orders-panel.php:671
+#: classes/class-tmr-customers-panel.php:187
+#: classes/class-tmr-customers-panel.php:354
+#: classes/class-tmr-customers-panel.php:606
+#: classes/class-tmr-export.php:275
+#: classes/class-tmr-export.php:389
+#: classes/class-tmr-orders-panel.php:755
 #: classes/class-tmr-profile-panel.php:85
-#: classes/class-tmr-staff-panel.php:88
-#: classes/class-tmr-staff-panel.php:114
+#: classes/class-tmr-staff-panel.php:101
+#: classes/class-tmr-staff-panel.php:139
 #: templates/print-full.php:48
 #: templates/print-receipt.php:43
+#: templates/print-sale.php:40
 msgid "নাম"
 msgstr "Name"
 
-#: classes/class-tmr-customers-panel.php:56
-#: classes/class-tmr-customers-panel.php:109
-#: classes/class-tmr-orders-panel.php:672
+#: classes/class-tmr-customers-panel.php:191
+#: classes/class-tmr-customers-panel.php:358
+#: classes/class-tmr-customers-panel.php:607
+#: classes/class-tmr-orders-panel.php:756
 #: classes/class-tmr-profile-panel.php:87
-#: classes/class-tmr-settings-page.php:36
+#: classes/class-tmr-settings-page.php:48
 msgid "ফোন"
 msgstr "Phone"
 
-#: classes/class-tmr-customers-panel.php:57
-#: classes/class-tmr-customers-panel.php:113
-#: classes/class-tmr-orders-panel.php:673
-#: classes/class-tmr-settings-page.php:35
+#: classes/class-tmr-customers-panel.php:195
+#: classes/class-tmr-customers-panel.php:367
+#: classes/class-tmr-customers-panel.php:608
+#: classes/class-tmr-export.php:275
+#: classes/class-tmr-orders-panel.php:757
+#: classes/class-tmr-settings-page.php:47
 msgid "ঠিকানা"
 msgstr "Address"
 
-#: classes/class-tmr-customers-panel.php:58
+#: classes/class-tmr-customers-panel.php:362
+#: classes/class-tmr-customers-panel.php:609
 msgid "নিবন্ধনের তারিখ"
 msgstr "Registration Date"
 
-#: classes/class-tmr-customers-panel.php:59
-#: classes/class-tmr-customers-panel.php:117
-#: classes/class-tmr-my-orders-panel.php:151
-#: classes/class-tmr-my-orders-panel.php:165
+#: classes/class-tmr-customers-panel.php:199
+#: classes/class-tmr-customers-panel.php:397
+#: classes/class-tmr-export.php:166
+#: classes/class-tmr-my-orders-panel.php:163
+#: classes/class-tmr-my-orders-panel.php:177
 msgid "স্ট্যাটাস"
 msgstr "Status"
 
-#: classes/class-tmr-customers-panel.php:65
+#: classes/class-tmr-customers-panel.php:615
 msgid "কোনো কাস্টমার পাওয়া যায়নি।"
 msgstr "No customers found."
 
-#: classes/class-tmr-customers-panel.php:77
+#: classes/class-tmr-customers-panel.php:349
+#: classes/class-tmr-export.php:311
+#: classes/class-tmr-export.php:386
+#: classes/class-tmr-readymade-panel.php:112
+#: classes/class-tmr-staff-pay.php:431
 msgid "নিষ্ক্রিয়"
 msgstr "Inactive"
 
-#: classes/class-tmr-customers-panel.php:98
-#: classes/class-tmr-customers-panel.php:142
+#: classes/class-tmr-customers-panel.php:180
+#: classes/class-tmr-customers-panel.php:268
 msgid "কাস্টমার যোগ করুন"
 msgstr "Add Customer"
 
-#: classes/class-tmr-customers-panel.php:126
-#: classes/class-tmr-orders-panel.php:676
+#: classes/class-tmr-customers-panel.php:208
+#: classes/class-tmr-orders-panel.php:760
 msgid "কাস্টমার সেভ করুন"
 msgstr "Save Customer"
 
-#: classes/class-tmr-customers-panel.php:155
+#: classes/class-tmr-customers-panel.php:278
 msgid "কাস্টমার এডিট করুন"
 msgstr "Edit Customer"
 
-#: classes/class-tmr-customers-panel.php:161
+#: classes/class-tmr-customers-panel.php:295
 msgid "এই কাস্টমারকে ডিলিট করবেন?"
 msgstr "Delete this customer?"
 
-#: classes/class-tmr-customers-panel.php:217
-#: classes/class-tmr-customers-panel.php:283
+#: classes/class-tmr-customers-panel.php:327
+#: classes/class-tmr-customers-panel.php:740
+#: classes/class-tmr-customers-panel.php:806
 msgid "কাস্টমার পাওয়া যায়নি।"
 msgstr "Customer not found."
 
-#: classes/class-tmr-customers-panel.php:246
-#: classes/class-tmr-orders-panel.php:2427
+#: classes/class-tmr-customers-panel.php:769
+#: classes/class-tmr-orders-panel.php:2728
 msgid "নাম ও ফোন নম্বর আবশ্যক।"
 msgstr "Name and phone number are required."
 
@@ -471,7 +564,7 @@ msgid "দ্রুত খুঁজুন…"
 msgstr "Quick search…"
 
 #: classes/class-tmr-dashboard-panel.php:37
-#: classes/class-tmr-orders-panel.php:211
+#: classes/class-tmr-orders-panel.php:221
 msgid "+ অর্ডার নিন"
 msgstr "+ Take Order"
 
@@ -492,6 +585,7 @@ msgid "মোট রেকর্ড"
 msgstr "Total records"
 
 #: classes/class-tmr-dashboard-panel.php:56
+#: classes/class-tmr-export.php:275
 msgid "মোট অর্ডার"
 msgstr "Total orders"
 
@@ -499,125 +593,121 @@ msgstr "Total orders"
 msgid "আজকের ডেলিভারি"
 msgstr "Today's deliveries"
 
-#: classes/class-tmr-dashboard-panel.php:70
-msgid "কাটিং মাস্টার / সোয়িং অপারেটর সারি"
-msgstr "Cutting Master / Sewing Operator Queue"
-
-#: classes/class-tmr-dashboard-panel.php:71
+#: classes/class-tmr-dashboard-panel.php:73
 msgid "সব দেখুন"
 msgstr "View all"
 
-#: classes/class-tmr-dashboard-panel.php:75
-msgid "এই মুহূর্তে কোনো পেন্ডিং কাজ নেই।"
-msgstr "No pending work right now."
-
-#: classes/class-tmr-dashboard-panel.php:82
-#: classes/class-tmr-orders-panel.php:181
+#: classes/class-tmr-dashboard-panel.php:108
+#: classes/class-tmr-orders-panel.php:184
 msgid "অনির্ধারিত"
 msgstr "Unassigned"
 
-#: classes/class-tmr-dashboard-panel.php:90
-#: classes/class-tmr-my-orders-panel.php:56
-#: classes/class-tmr-my-orders-panel.php:158
-#: classes/class-tmr-orders-panel.php:173
-#: classes/class-tmr-orders-panel.php:1988
-#: classes/class-tmr-orders-panel.php:2361
-#: classes/class-tmr-print-slips.php:126
+#: classes/class-tmr-dashboard-panel.php:98
+#: classes/class-tmr-export.php:144
+#: classes/class-tmr-my-orders-panel.php:66
+#: classes/class-tmr-my-orders-panel.php:170
+#: classes/class-tmr-orders-panel.php:174
+#: classes/class-tmr-orders-panel.php:2269
+#: classes/class-tmr-orders-panel.php:2661
+#: classes/class-tmr-print-slips.php:127
 msgid "ওয়াক-ইন"
 msgstr "Walk-in"
 
-#: classes/class-tmr-dashboard-panel.php:298
+#: classes/class-tmr-dashboard-panel.php:363
 msgid "অজানা স্ট্যাটাস।"
 msgstr "Unknown status."
 
-#: classes/class-tmr-design-type-panel.php:53
-#: classes/class-tmr-design-type-panel.php:136
+#: classes/class-tmr-design-type-panel.php:54
+#: classes/class-tmr-design-type-panel.php:139
 #: classes/class-tmr-dress-panel.php:45
-#: classes/class-tmr-dress-panel.php:132
+#: classes/class-tmr-dress-panel.php:145
 #: classes/class-tmr-dress-part-panel.php:45
-#: classes/class-tmr-dress-part-panel.php:125
+#: classes/class-tmr-dress-part-panel.php:127
 msgid "সব বন্ধ করুন"
 msgstr "Collapse all"
 
-#: classes/class-tmr-design-type-panel.php:54
+#: classes/class-tmr-design-type-panel.php:55
 msgid "+ ডিজাইন টাইপ যোগ করুন"
 msgstr "+ Add Design Type"
 
-#: classes/class-tmr-design-type-panel.php:55
+#: classes/class-tmr-design-type-panel.php:56
 msgid "পোশাকের প্রতিটি অংশের জন্য নির্বাচনযোগ্য ডিজাইন অপশন।"
 msgstr "Selectable design options for each garment part."
 
-#: classes/class-tmr-design-type-panel.php:58
+#: classes/class-tmr-design-type-panel.php:59
 msgid "এখনো কোনো ড্রেস পার্ট তৈরি হয়নি।"
 msgstr "No garment parts created yet."
 
-#: classes/class-tmr-design-type-panel.php:66
+#: classes/class-tmr-design-type-panel.php:67
 msgid "পার্ট নির্ধারণ করা হয়নি"
 msgstr "No part assigned"
 
-#: classes/class-tmr-design-type-panel.php:73
-#: classes/class-tmr-design-type-panel.php:169
+#: classes/class-tmr-design-type-panel.php:74
+#: classes/class-tmr-design-type-panel.php:172
 msgid "ডিজাইন টাইপ যোগ করুন"
 msgstr "Add Design Type"
 
-#: classes/class-tmr-design-type-panel.php:81
+#: classes/class-tmr-design-type-panel.php:82
 msgid "ডিজাইনের ছবি"
 msgstr "Design Image"
 
-#: classes/class-tmr-design-type-panel.php:86
+#: classes/class-tmr-design-type-panel.php:87
 #: classes/class-tmr-dress-panel.php:81
+#: classes/class-tmr-measurement-fields-panel.php:85
+#: classes/class-tmr-panel-shell.php:442
+#: classes/class-tmr-settings-page.php:97
 msgid "মুছুন"
 msgstr "Remove"
 
-#: classes/class-tmr-design-type-panel.php:92
+#: classes/class-tmr-design-type-panel.php:93
 msgid "ডিজাইনের নাম"
 msgstr "Design Name"
 
-#: classes/class-tmr-design-type-panel.php:96
+#: classes/class-tmr-design-type-panel.php:97
 #: classes/class-tmr-dress-part-panel.php:73
 msgid "পার্টের নাম"
 msgstr "Part Name"
 
-#: classes/class-tmr-design-type-panel.php:98
+#: classes/class-tmr-design-type-panel.php:99
 msgid "ড্রেস পার্ট নির্বাচন করুন"
 msgstr "Select garment part"
 
-#: classes/class-tmr-design-type-panel.php:112
+#: classes/class-tmr-design-type-panel.php:113
 msgid "ডিজাইন টাইপ সেভ করুন"
 msgstr "Save Design Type"
 
-#: classes/class-tmr-design-type-panel.php:136
-#: classes/class-tmr-dress-panel.php:132
-#: classes/class-tmr-dress-part-panel.php:125
+#: classes/class-tmr-design-type-panel.php:139
+#: classes/class-tmr-dress-panel.php:145
+#: classes/class-tmr-dress-part-panel.php:127
 msgid "সব খুলুন"
 msgstr "Expand all"
 
-#: classes/class-tmr-design-type-panel.php:192
+#: classes/class-tmr-design-type-panel.php:187
 msgid "ডিজাইন টাইপ এডিট করুন"
 msgstr "Edit Design Type"
 
-#: classes/class-tmr-design-type-panel.php:198
+#: classes/class-tmr-design-type-panel.php:205
 msgid "এই ডিজাইন টাইপটি ডিলিট করবেন?"
 msgstr "Delete this design type?"
 
-#: classes/class-tmr-design-type-panel.php:213
+#: classes/class-tmr-design-type-panel.php:220
 msgid "ডিজাইনের ছবি নির্বাচন করুন"
 msgstr "Select design image"
 
-#: classes/class-tmr-design-type-panel.php:250
+#: classes/class-tmr-design-type-panel.php:257
 #, php-format
 msgid "%d টি ডিজাইন"
 msgid_plural "%d টি ডিজাইন"
 msgstr[0] "%d design"
 msgstr[1] "%d designs"
 
-#: classes/class-tmr-design-type-panel.php:311
-#: classes/class-tmr-design-type-panel.php:331
-#: classes/class-tmr-design-type-panel.php:404
+#: classes/class-tmr-design-type-panel.php:319
+#: classes/class-tmr-design-type-panel.php:352
+#: classes/class-tmr-design-type-panel.php:425
 msgid "ডিজাইন টাইপ পাওয়া যায়নি।"
 msgstr "Design type not found."
 
-#: classes/class-tmr-design-type-panel.php:362
+#: classes/class-tmr-design-type-panel.php:383
 msgid "ডিজাইনের নাম ও ড্রেস পার্ট আবশ্যক।"
 msgstr "Design name and garment part are required."
 
@@ -644,7 +734,7 @@ msgid "ক্যাটাগরি ছাড়া"
 msgstr "Uncategorized"
 
 #: classes/class-tmr-dress-panel.php:65
-#: classes/class-tmr-dress-panel.php:165
+#: classes/class-tmr-dress-panel.php:178
 msgid "ড্রেস যোগ করুন"
 msgstr "Add Garment"
 
@@ -658,8 +748,8 @@ msgstr "SVG uploads containing scripts/event handlers are automatically rejected
 
 #: classes/class-tmr-dress-panel.php:88
 #: classes/class-tmr-dress-post-type.php:20
-#: classes/class-tmr-my-orders-panel.php:149
-#: classes/class-tmr-my-orders-panel.php:163
+#: classes/class-tmr-my-orders-panel.php:161
+#: classes/class-tmr-my-orders-panel.php:175
 #: templates/print-full.php:57
 #: templates/print-receipt.php:52
 msgid "ড্রেস"
@@ -673,36 +763,36 @@ msgstr "Garment Category"
 msgid "ড্রেস ক্যাটাগরি নির্বাচন করুন"
 msgstr "Select garment category"
 
-#: classes/class-tmr-dress-panel.php:108
+#: classes/class-tmr-dress-panel.php:119
 msgid "ড্রেস সেভ করুন"
 msgstr "Save Garment"
 
-#: classes/class-tmr-dress-panel.php:188
+#: classes/class-tmr-dress-panel.php:193
 msgid "ড্রেস এডিট করুন"
 msgstr "Edit Garment"
 
-#: classes/class-tmr-dress-panel.php:199
+#: classes/class-tmr-dress-panel.php:218
 msgid "ড্রেসের আইকন/ছবি নির্বাচন করুন"
 msgstr "Select garment icon/image"
 
-#: classes/class-tmr-dress-panel.php:215
+#: classes/class-tmr-dress-panel.php:234
 msgid "এই ড্রেসটি ডিলিট করবেন?"
 msgstr "Delete this garment?"
 
-#: classes/class-tmr-dress-panel.php:246
+#: classes/class-tmr-dress-panel.php:265
 #, php-format
 msgid "%d টি ড্রেস"
 msgid_plural "%d টি ড্রেস"
 msgstr[0] "%d garment"
 msgstr[1] "%d garments"
 
-#: classes/class-tmr-dress-panel.php:307
 #: classes/class-tmr-dress-panel.php:327
-#: classes/class-tmr-dress-panel.php:401
+#: classes/class-tmr-dress-panel.php:360
+#: classes/class-tmr-dress-panel.php:439
 msgid "ড্রেস পাওয়া যায়নি।"
 msgstr "Garment not found."
 
-#: classes/class-tmr-dress-panel.php:359
+#: classes/class-tmr-dress-panel.php:394
 msgid "ড্রেসের নাম ও ক্যাটাগরি আবশ্যক।"
 msgstr "Garment name and category are required."
 
@@ -711,7 +801,7 @@ msgid "+ পার্ট যোগ করুন"
 msgstr "+ Add Part"
 
 #: classes/class-tmr-dress-part-panel.php:47
-#: classes/class-tmr-panel-shell.php:67
+#: classes/class-tmr-panel-shell.php:69
 msgid "পোশাকের অংশ"
 msgstr "Garment Parts"
 
@@ -720,7 +810,7 @@ msgid "প্রতিটি পোশাকের কাস্টমাইজ�
 msgstr "Customizable parts of each garment (collar, pocket, placket...)."
 
 #: classes/class-tmr-dress-part-panel.php:65
-#: classes/class-tmr-dress-part-panel.php:153
+#: classes/class-tmr-dress-part-panel.php:155
 msgid "পার্ট যোগ করুন"
 msgstr "Add Part"
 
@@ -748,32 +838,32 @@ msgstr "e.g. Length"
 msgid "পার্ট সেভ করুন"
 msgstr "Save Part"
 
-#: classes/class-tmr-dress-part-panel.php:177
+#: classes/class-tmr-dress-part-panel.php:170
 msgid "পার্ট এডিট করুন"
 msgstr "Edit Part"
 
-#: classes/class-tmr-dress-part-panel.php:183
+#: classes/class-tmr-dress-part-panel.php:189
 msgid "এই পার্টটি ডিলিট করবেন?"
 msgstr "Delete this part?"
 
-#: classes/class-tmr-dress-part-panel.php:218
+#: classes/class-tmr-dress-part-panel.php:224
 #, php-format
 msgid "%d টি পার্ট"
 msgid_plural "%d টি পার্ট"
 msgstr[0] "%d part"
 msgstr[1] "%d parts"
 
-#: classes/class-tmr-dress-part-panel.php:248
+#: classes/class-tmr-dress-part-panel.php:254
 msgid "পার্ট মাপ চালু"
 msgstr "Part measurements enabled"
 
-#: classes/class-tmr-dress-part-panel.php:279
-#: classes/class-tmr-dress-part-panel.php:299
-#: classes/class-tmr-dress-part-panel.php:369
+#: classes/class-tmr-dress-part-panel.php:286
+#: classes/class-tmr-dress-part-panel.php:319
+#: classes/class-tmr-dress-part-panel.php:389
 msgid "ড্রেস পার্ট পাওয়া যায়নি।"
 msgstr "Garment part not found."
 
-#: classes/class-tmr-dress-part-panel.php:331
+#: classes/class-tmr-dress-part-panel.php:351
 msgid "পার্টের নাম ও ক্যাটাগরি আবশ্যক।"
 msgstr "Part name and category are required."
 
@@ -789,308 +879,304 @@ msgstr "Measurement"
 msgid "ম্যানেজার"
 msgstr "Manager"
 
-#: classes/class-tmr-measurement-fields-panel.php:40
+#: classes/class-tmr-measurement-fields-panel.php:41
 msgid "+ ফিল্ড যোগ করুন"
 msgstr "+ Add Field"
 
-#: classes/class-tmr-measurement-fields-panel.php:41
-#: classes/class-tmr-panel-shell.php:69
+#: classes/class-tmr-measurement-fields-panel.php:42
+#: classes/class-tmr-panel-shell.php:71
 msgid "পরিমাপ"
 msgstr "Measurements"
 
-#: classes/class-tmr-measurement-fields-panel.php:41
+#: classes/class-tmr-measurement-fields-panel.php:42
 msgid "পরিমাপের ফিল্ড তৈরি করুন, তারপর কোন পোশাকে ব্যবহার হবে তা নির্বাচন করুন।"
 msgstr "Create measurement fields, then choose which categories use them."
 
-#: classes/class-tmr-measurement-fields-panel.php:46
+#: classes/class-tmr-measurement-fields-panel.php:47
 msgid "এখনো কোনো মাপের ফিল্ড তৈরি হয়নি।"
 msgstr "No measurement fields created yet."
 
-#: classes/class-tmr-measurement-fields-panel.php:71
-#: classes/class-tmr-measurement-fields-panel.php:120
+#: classes/class-tmr-measurement-fields-panel.php:72
+#: classes/class-tmr-measurement-fields-panel.php:149
 msgid "মাপের ফিল্ড যোগ করুন"
 msgstr "Add Measurement Field"
 
-#: classes/class-tmr-measurement-fields-panel.php:78
+#: classes/class-tmr-measurement-fields-panel.php:90
 msgid "ফিল্ডের নাম"
 msgstr "Field Name"
 
-#: classes/class-tmr-measurement-fields-panel.php:82
+#: classes/class-tmr-measurement-fields-panel.php:94
 msgid "কোন পোশাকে ব্যবহার হবে"
 msgstr "Which categories use this"
 
-#: classes/class-tmr-measurement-fields-panel.php:95
+#: classes/class-tmr-measurement-fields-panel.php:107
 msgid "কোনো পোশাক সিলেক্ট না করলে এই ফিল্ডটি স্বয়ংক্রিয়ভাবে সব পোশাকে (ডিফল্ট হিসেবে) যুক্ত থাকবে।"
 msgstr "If no category is selected, this field is automatically included in every category (as a default)."
 
-#: classes/class-tmr-measurement-fields-panel.php:139
+#: classes/class-tmr-measurement-fields-panel.php:160
 msgid "মাপের ফিল্ড এডিট করুন"
 msgstr "Edit Measurement Field"
 
-#: classes/class-tmr-measurement-fields-panel.php:145
+#: classes/class-tmr-measurement-fields-panel.php:201
 msgid "এই মাপের ফিল্ডটি ডিলিট করবেন? এটি সব পোশাক থেকে সরে যাবে।"
 msgstr "Delete this measurement field? It will be removed from every category."
 
-#: classes/class-tmr-measurement-fields-panel.php:190
+#: classes/class-tmr-measurement-fields-panel.php:250
 msgid "ডিফল্ট — সব পোশাকে"
 msgstr "Default — all categories"
 
-#: classes/class-tmr-measurement-fields-panel.php:192
+#: classes/class-tmr-measurement-fields-panel.php:252
 msgid "কোনো পোশাকে ব্যবহৃত হয়নি"
 msgstr "Not used in any category"
 
-#: classes/class-tmr-measurement-fields-panel.php:230
-#: classes/class-tmr-measurement-fields-panel.php:300
-#: classes/class-tmr-measurement-fields-panel.php:318
+#: classes/class-tmr-measurement-fields-panel.php:311
+#: classes/class-tmr-measurement-fields-panel.php:388
+#: classes/class-tmr-measurement-fields-panel.php:406
 msgid "ফিল্ড পাওয়া যায়নি।"
 msgstr "Field not found."
 
-#: classes/class-tmr-measurement-fields.php:367
-#: classes/class-tmr-measurement-fields.php:378
-msgid "লম্বা"
-msgstr "Length"
-
-#: classes/class-tmr-measurement-fields.php:368
-msgid "বডি"
-msgstr "Body"
-
-#: classes/class-tmr-measurement-fields.php:369
-msgid "পুট"
-msgstr "Chest"
-
-#: classes/class-tmr-measurement-fields.php:370
-msgid "হাতা"
-msgstr "Sleeve"
-
-#: classes/class-tmr-measurement-fields.php:371
-msgid "কলার/গলা"
-msgstr "Collar/Neck"
-
-#: classes/class-tmr-measurement-fields.php:372
-#: classes/class-tmr-measurement-fields.php:379
-msgid "মুহরী"
-msgstr "Bottom"
-
-#: classes/class-tmr-measurement-fields.php:373
-msgid "কফ"
-msgstr "Cuff"
-
-#: classes/class-tmr-measurement-fields.php:374
-msgid "প্লেট"
-msgstr "Placket"
-
-#: classes/class-tmr-measurement-fields.php:375
-msgid "ঘের"
-msgstr "Girth"
-
-#: classes/class-tmr-measurement-fields.php:380
-msgid "কোমড়"
-msgstr "Waist"
-
-#: classes/class-tmr-measurement-fields.php:381
-msgid "হাই"
-msgstr "Thigh"
-
-#: classes/class-tmr-measurement-fields.php:382
-msgid "লুজ"
-msgstr "Loose"
-
-#: classes/class-tmr-measurement-fields.php:383
-msgid "হিপ"
-msgstr "Hip"
-
-#: classes/class-tmr-my-orders-panel.php:76
-#: classes/class-tmr-my-orders-panel.php:165
-#: classes/class-tmr-orders-panel.php:223
-#: classes/class-tmr-orders-panel.php:276
-#: classes/class-tmr-orders-panel.php:886
-#: classes/class-tmr-orders-panel.php:1960
+#: classes/class-tmr-export.php:123
+#: classes/class-tmr-my-orders-panel.php:88
+#: classes/class-tmr-my-orders-panel.php:177
+#: classes/class-tmr-orders-panel.php:233
+#: classes/class-tmr-orders-panel.php:286
+#: classes/class-tmr-orders-panel.php:1112
+#: classes/class-tmr-orders-panel.php:2241
 msgid "পেন্ডিং"
 msgstr "Pending"
 
-#: classes/class-tmr-my-orders-panel.php:83
-#: classes/class-tmr-my-orders-panel.php:165
-#: classes/class-tmr-orders-panel.php:223
-#: classes/class-tmr-orders-panel.php:277
-#: classes/class-tmr-orders-panel.php:887
-#: classes/class-tmr-orders-panel.php:1961
+#: classes/class-tmr-export.php:124
+#: classes/class-tmr-my-orders-panel.php:95
+#: classes/class-tmr-my-orders-panel.php:177
+#: classes/class-tmr-orders-panel.php:233
+#: classes/class-tmr-orders-panel.php:287
+#: classes/class-tmr-orders-panel.php:1113
+#: classes/class-tmr-orders-panel.php:2242
 msgid "রেডি"
 msgstr "Ready"
 
-#: classes/class-tmr-my-orders-panel.php:90
+#: classes/class-tmr-my-orders-panel.php:102
 msgid "আজ ডেলিভার হয়েছে"
 msgstr "Delivered today"
 
-#: classes/class-tmr-my-orders-panel.php:101
+#: classes/class-tmr-my-orders-panel.php:113
 msgid "অর্ডার আইডি বা নাম"
 msgstr "Order ID or name"
 
-#: classes/class-tmr-my-orders-panel.php:111
-#: classes/class-tmr-my-orders-panel.php:113
+#: classes/class-tmr-my-orders-panel.php:123
+#: classes/class-tmr-my-orders-panel.php:125
 msgid "ফিল্টার করুন"
 msgstr "Filter"
 
-#: classes/class-tmr-my-orders-panel.php:116
+#: classes/class-tmr-my-orders-panel.php:128
 msgid "মুছে ফেলুন"
 msgstr "Clear"
 
-#: classes/class-tmr-my-orders-panel.php:127
+#: classes/class-tmr-my-orders-panel.php:139
 #, php-format
 msgid "স্বাগতম, %s"
 msgstr "Welcome, %s"
 
-#: classes/class-tmr-my-orders-panel.php:128
+#: classes/class-tmr-my-orders-panel.php:140
 msgid "আপনার নির্ধারিত অর্ডারসমূহ।"
 msgstr "Your assigned orders."
 
-#: classes/class-tmr-my-orders-panel.php:137
+#: classes/class-tmr-my-orders-panel.php:149
 #: classes/class-tmr-panel-shell.php:55
 msgid "আমার অর্ডার"
 msgstr "My Orders"
 
-#: classes/class-tmr-my-orders-panel.php:141
+#: classes/class-tmr-my-orders-panel.php:153
 msgid "আপনার নামে কোনো বাকি অর্ডার নেই।"
 msgstr "You have no outstanding orders."
 
-#: classes/class-tmr-my-orders-panel.php:141
+#: classes/class-tmr-my-orders-panel.php:153
 msgid "এই ফিল্টারে কোনো অর্ডার পাওয়া যায়নি।"
 msgstr "No orders found for this filter."
 
-#: classes/class-tmr-my-orders-panel.php:150
-#: classes/class-tmr-my-orders-panel.php:164
-#: classes/class-tmr-my-orders-panel.php:199
-#: classes/class-tmr-orders-panel.php:161
-#: classes/class-tmr-orders-panel.php:182
-#: classes/class-tmr-orders-panel.php:586
-#: classes/class-tmr-orders-panel.php:1995
+#: classes/class-tmr-customers-panel.php:396
+#: classes/class-tmr-dashboard-panel.php:86
+#: classes/class-tmr-dashboard-panel.php:110
+#: classes/class-tmr-export.php:162
+#: classes/class-tmr-my-orders-panel.php:162
+#: classes/class-tmr-my-orders-panel.php:176
+#: classes/class-tmr-my-orders-panel.php:211
+#: classes/class-tmr-orders-panel.php:162
+#: classes/class-tmr-orders-panel.php:186
+#: classes/class-tmr-orders-panel.php:660
+#: classes/class-tmr-orders-panel.php:2276
 #: templates/print-full.php:51
 msgid "ডেলিভারি তারিখ"
 msgstr "Delivery Date"
 
-#: classes/class-tmr-my-orders-panel.php:168
+#: classes/class-tmr-my-orders-panel.php:180
 msgid "মাপ দেখুন"
 msgstr "View Measurements"
 
-#: classes/class-tmr-my-orders-panel.php:169
+#: classes/class-tmr-my-orders-panel.php:181
 msgid "নট রেডি করুন"
 msgstr "Mark Not Ready"
 
-#: classes/class-tmr-my-orders-panel.php:169
+#: classes/class-tmr-my-orders-panel.php:181
 msgid "রেডি করুন"
 msgstr "Mark Ready"
 
-#: classes/class-tmr-my-orders-panel.php:170
+#: classes/class-tmr-my-orders-panel.php:182
 msgid "ডেলিভারড করুন"
 msgstr "Mark Delivered"
 
-#: classes/class-tmr-my-orders-panel.php:195
+#: classes/class-tmr-my-orders-panel.php:207
 msgid "অর্ডার তারিখ"
 msgstr "Order Date"
 
-#: classes/class-tmr-my-orders-panel.php:213
-#: classes/class-tmr-orders-panel.php:950
+#: classes/class-tmr-my-orders-panel.php:225
+#: classes/class-tmr-orders-panel.php:1180
+#: classes/class-tmr-settings-page.php:165
+#: classes/class-tmr-staff-pay.php:348
 msgid "জানুয়ারি"
 msgstr "January"
 
-#: classes/class-tmr-my-orders-panel.php:213
-#: classes/class-tmr-orders-panel.php:950
+#: classes/class-tmr-my-orders-panel.php:225
+#: classes/class-tmr-orders-panel.php:1180
+#: classes/class-tmr-settings-page.php:165
+#: classes/class-tmr-staff-pay.php:348
 msgid "ফেব্রুয়ারি"
 msgstr "February"
 
-#: classes/class-tmr-my-orders-panel.php:213
-#: classes/class-tmr-orders-panel.php:950
+#: classes/class-tmr-my-orders-panel.php:225
+#: classes/class-tmr-orders-panel.php:1180
+#: classes/class-tmr-settings-page.php:165
+#: classes/class-tmr-staff-pay.php:348
 msgid "মার্চ"
 msgstr "March"
 
-#: classes/class-tmr-my-orders-panel.php:213
-#: classes/class-tmr-orders-panel.php:950
+#: classes/class-tmr-my-orders-panel.php:225
+#: classes/class-tmr-orders-panel.php:1180
+#: classes/class-tmr-settings-page.php:165
+#: classes/class-tmr-staff-pay.php:348
 msgid "এপ্রিল"
 msgstr "April"
 
-#: classes/class-tmr-my-orders-panel.php:214
-#: classes/class-tmr-orders-panel.php:951
+#: classes/class-tmr-my-orders-panel.php:226
+#: classes/class-tmr-orders-panel.php:1181
+#: classes/class-tmr-settings-page.php:166
+#: classes/class-tmr-staff-pay.php:349
 msgid "মে"
 msgstr "May"
 
-#: classes/class-tmr-my-orders-panel.php:214
-#: classes/class-tmr-orders-panel.php:951
+#: classes/class-tmr-my-orders-panel.php:226
+#: classes/class-tmr-orders-panel.php:1181
+#: classes/class-tmr-settings-page.php:166
+#: classes/class-tmr-staff-pay.php:349
 msgid "জুন"
 msgstr "June"
 
-#: classes/class-tmr-my-orders-panel.php:214
-#: classes/class-tmr-orders-panel.php:951
+#: classes/class-tmr-my-orders-panel.php:226
+#: classes/class-tmr-orders-panel.php:1181
+#: classes/class-tmr-settings-page.php:166
+#: classes/class-tmr-staff-pay.php:349
 msgid "জুলাই"
 msgstr "July"
 
-#: classes/class-tmr-my-orders-panel.php:214
-#: classes/class-tmr-orders-panel.php:951
+#: classes/class-tmr-my-orders-panel.php:226
+#: classes/class-tmr-orders-panel.php:1181
+#: classes/class-tmr-settings-page.php:166
+#: classes/class-tmr-staff-pay.php:349
 msgid "আগস্ট"
 msgstr "August"
 
-#: classes/class-tmr-my-orders-panel.php:215
-#: classes/class-tmr-orders-panel.php:952
+#: classes/class-tmr-my-orders-panel.php:227
+#: classes/class-tmr-orders-panel.php:1182
+#: classes/class-tmr-settings-page.php:167
+#: classes/class-tmr-staff-pay.php:350
 msgid "সেপ্টেম্বর"
 msgstr "September"
 
-#: classes/class-tmr-my-orders-panel.php:215
-#: classes/class-tmr-orders-panel.php:952
+#: classes/class-tmr-my-orders-panel.php:227
+#: classes/class-tmr-orders-panel.php:1182
+#: classes/class-tmr-settings-page.php:167
+#: classes/class-tmr-staff-pay.php:350
 msgid "অক্টোবর"
 msgstr "October"
 
-#: classes/class-tmr-my-orders-panel.php:215
-#: classes/class-tmr-orders-panel.php:952
+#: classes/class-tmr-my-orders-panel.php:227
+#: classes/class-tmr-orders-panel.php:1182
+#: classes/class-tmr-settings-page.php:167
+#: classes/class-tmr-staff-pay.php:350
 msgid "নভেম্বর"
 msgstr "November"
 
-#: classes/class-tmr-my-orders-panel.php:215
-#: classes/class-tmr-orders-panel.php:952
+#: classes/class-tmr-my-orders-panel.php:227
+#: classes/class-tmr-orders-panel.php:1182
+#: classes/class-tmr-settings-page.php:167
+#: classes/class-tmr-staff-pay.php:350
 msgid "ডিসেম্বর"
 msgstr "December"
 
-#: classes/class-tmr-my-orders-panel.php:218
-#: classes/class-tmr-orders-panel.php:955
+#: classes/class-tmr-my-orders-panel.php:230
+#: classes/class-tmr-orders-panel.php:1185
+#: classes/class-tmr-panel-shell.php:407
+#: classes/class-tmr-settings-page.php:31
+#: classes/class-tmr-settings-page.php:170
 msgid "রবি"
 msgstr "Sun"
 
-#: classes/class-tmr-my-orders-panel.php:218
-#: classes/class-tmr-orders-panel.php:955
+#: classes/class-tmr-my-orders-panel.php:230
+#: classes/class-tmr-orders-panel.php:1185
+#: classes/class-tmr-panel-shell.php:407
+#: classes/class-tmr-settings-page.php:32
+#: classes/class-tmr-settings-page.php:170
 msgid "সোম"
 msgstr "Mon"
 
-#: classes/class-tmr-my-orders-panel.php:218
-#: classes/class-tmr-orders-panel.php:955
+#: classes/class-tmr-my-orders-panel.php:230
+#: classes/class-tmr-orders-panel.php:1185
+#: classes/class-tmr-panel-shell.php:407
+#: classes/class-tmr-settings-page.php:33
+#: classes/class-tmr-settings-page.php:170
 msgid "মঙ্গল"
 msgstr "Tue"
 
-#: classes/class-tmr-my-orders-panel.php:219
-#: classes/class-tmr-orders-panel.php:956
+#: classes/class-tmr-my-orders-panel.php:231
+#: classes/class-tmr-orders-panel.php:1186
+#: classes/class-tmr-panel-shell.php:408
+#: classes/class-tmr-settings-page.php:34
+#: classes/class-tmr-settings-page.php:171
 msgid "বুধ"
 msgstr "Wed"
 
-#: classes/class-tmr-my-orders-panel.php:219
-#: classes/class-tmr-orders-panel.php:956
+#: classes/class-tmr-my-orders-panel.php:231
+#: classes/class-tmr-orders-panel.php:1186
+#: classes/class-tmr-settings-page.php:35
+#: classes/class-tmr-settings-page.php:171
 msgid "বৃহ"
 msgstr "Thu"
 
-#: classes/class-tmr-my-orders-panel.php:219
-#: classes/class-tmr-orders-panel.php:956
+#: classes/class-tmr-my-orders-panel.php:231
+#: classes/class-tmr-orders-panel.php:1186
+#: classes/class-tmr-panel-shell.php:408
+#: classes/class-tmr-settings-page.php:36
+#: classes/class-tmr-settings-page.php:171
 msgid "শুক্র"
 msgstr "Fri"
 
-#: classes/class-tmr-my-orders-panel.php:219
-#: classes/class-tmr-orders-panel.php:956
+#: classes/class-tmr-my-orders-panel.php:231
+#: classes/class-tmr-orders-panel.php:1186
+#: classes/class-tmr-panel-shell.php:408
+#: classes/class-tmr-settings-page.php:37
+#: classes/class-tmr-settings-page.php:171
 msgid "শনি"
 msgstr "Sat"
 
-#: classes/class-tmr-my-orders-panel.php:316
+#: classes/class-tmr-my-orders-panel.php:329
 msgid "এই অর্ডারটি ডেলিভার হয়েছে বলে চিহ্নিত করবেন?"
 msgstr "Mark this order as delivered?"
 
-#: classes/class-tmr-my-orders-panel.php:343
+#: classes/class-tmr-my-orders-panel.php:360
 msgid "মাপ যোগ করা হয়নি।"
 msgstr "No measurements added."
 
-#: classes/class-tmr-my-orders-panel.php:373
+#: classes/class-tmr-my-orders-panel.php:389
 msgid "এই অর্ডারটি আপনার নয়।"
 msgstr "This order doesn't belong to you."
 
@@ -1098,330 +1184,378 @@ msgstr "This order doesn't belong to you."
 msgid "অর্ডার আইটেম"
 msgstr "Order Item"
 
+#: classes/class-tmr-customers-panel.php:394
+#: classes/class-tmr-dashboard-panel.php:81
+#: classes/class-tmr-dashboard-panel.php:105
 #: classes/class-tmr-orders-panel.php:157
-#: classes/class-tmr-orders-panel.php:178
+#: classes/class-tmr-orders-panel.php:181
 msgid "অর্ডার আইডি"
 msgstr "Order ID"
 
+#: classes/class-tmr-dashboard-panel.php:83
+#: classes/class-tmr-dashboard-panel.php:107
 #: classes/class-tmr-orders-panel.php:159
-#: classes/class-tmr-orders-panel.php:180
+#: classes/class-tmr-orders-panel.php:183
 msgid "ড্রেস ও পরিমাণ"
 msgstr "Garments & Quantity"
 
+#: classes/class-tmr-dashboard-panel.php:84
+#: classes/class-tmr-dashboard-panel.php:108
+#: classes/class-tmr-export.php:163
+#: classes/class-tmr-export.php:373
+#: classes/class-tmr-export.php:389
 #: classes/class-tmr-orders-panel.php:160
-#: classes/class-tmr-orders-panel.php:181
-#: classes/class-tmr-orders-panel.php:761
-#: classes/class-tmr-panel-shell.php:70
-#: classes/class-tmr-staff-panel.php:47
+#: classes/class-tmr-orders-panel.php:184
+#: classes/class-tmr-orders-panel.php:849
+#: classes/class-tmr-panel-shell.php:72
+#: classes/class-tmr-staff-panel.php:60
+#: classes/class-tmr-staff-pay.php:411
+#: classes/class-tmr-staff-pay.php:431
 #: classes/class-tmr-staff-post-type.php:23
 msgid "স্টাফ"
 msgstr "Staff"
 
-#: classes/class-tmr-orders-panel.php:162
-#: classes/class-tmr-orders-panel.php:183
+#: classes/class-tmr-dashboard-panel.php:87
+#: classes/class-tmr-dashboard-panel.php:111
+#: classes/class-tmr-orders-panel.php:163
+#: classes/class-tmr-orders-panel.php:187
 msgid "ডেলিভারি স্ট্যাটাস"
 msgstr "Delivery Status"
 
-#: classes/class-tmr-orders-panel.php:168
+#: classes/class-tmr-orders-panel.php:169
 msgid "কোনো অর্ডার পাওয়া যায়নি।"
 msgstr "No orders found."
 
-#: classes/class-tmr-orders-panel.php:186
+#: classes/class-tmr-accounts-report.php:73
+#: classes/class-tmr-customers-panel.php:425
+#: classes/class-tmr-customers-panel.php:626
+#: classes/class-tmr-dashboard-panel.php:120
+#: classes/class-tmr-orders-panel.php:190
+#: classes/class-tmr-sms.php:761
 msgid "দেখুন"
 msgstr "View"
 
-#: classes/class-tmr-orders-panel.php:223
+#: classes/class-tmr-accounts-report.php:259
+#: classes/class-tmr-orders-panel.php:233
 msgid "সব"
 msgstr "All"
 
-#: classes/class-tmr-orders-panel.php:223
-#: classes/class-tmr-orders-panel.php:278
-#: classes/class-tmr-orders-panel.php:888
-#: classes/class-tmr-orders-panel.php:1962
+#: classes/class-tmr-export.php:125
+#: classes/class-tmr-orders-panel.php:233
+#: classes/class-tmr-orders-panel.php:288
+#: classes/class-tmr-orders-panel.php:1114
+#: classes/class-tmr-orders-panel.php:2243
 msgid "ডেলিভারড"
 msgstr "Delivered"
 
-#: classes/class-tmr-orders-panel.php:223
+#: classes/class-tmr-licensing.php:91
+#: classes/class-tmr-orders-panel.php:233
 msgid "বাতিলকৃত"
 msgstr "Cancelled"
 
-#: classes/class-tmr-orders-panel.php:236
+#: classes/class-tmr-orders-panel.php:246
 msgid "কাস্টমারের নাম বা ফোন খুঁজুন…"
 msgstr "Search customer name or phone…"
 
-#: classes/class-tmr-orders-panel.php:243
+#: classes/class-tmr-orders-panel.php:253
 msgid "অর্ডার ম্যানেজার"
 msgstr "Order Manager"
 
-#: classes/class-tmr-orders-panel.php:243
+#: classes/class-tmr-orders-panel.php:253
 msgid "সকল কাস্টমার অর্ডার।"
 msgstr "All customer orders."
 
-#: classes/class-tmr-orders-panel.php:253
-#: classes/class-tmr-orders-panel.php:1080
+#: classes/class-tmr-orders-panel.php:263
+#: classes/class-tmr-orders-panel.php:1323
 msgid "অর্ডার নিন"
 msgstr "Take Order"
 
-#: classes/class-tmr-orders-panel.php:257
-#: classes/class-tmr-orders-panel.php:1082
+#: classes/class-tmr-orders-panel.php:267
+#: classes/class-tmr-panel-shell.php:489
 msgid "লোড হচ্ছে…"
 msgstr "Loading…"
 
-#: classes/class-tmr-orders-panel.php:263
-#: classes/class-tmr-orders-panel.php:1535
+#: classes/class-tmr-orders-panel.php:273
+#: classes/class-tmr-orders-panel.php:1798
 msgid "অর্ডার সম্পন্ন হয়েছে"
 msgstr "Order Completed"
 
-#: classes/class-tmr-orders-panel.php:279
-#: classes/class-tmr-orders-panel.php:659
-#: classes/class-tmr-orders-panel.php:889
-#: classes/class-tmr-orders-panel.php:1963
+#: classes/class-tmr-export.php:126
+#: classes/class-tmr-orders-panel.php:289
+#: classes/class-tmr-orders-panel.php:743
+#: classes/class-tmr-orders-panel.php:1115
+#: classes/class-tmr-orders-panel.php:2244
 msgid "বাতিল"
 msgstr "Cancel"
 
-#: classes/class-tmr-orders-panel.php:282
-#: classes/class-tmr-orders-panel.php:1978
+#: classes/class-tmr-orders-panel.php:292
+#: classes/class-tmr-orders-panel.php:2259
 msgid "স্ট্যাটাস পরিবর্তন করুন"
 msgstr "Change Status"
 
-#: classes/class-tmr-orders-panel.php:292
+#: classes/class-tmr-customers-panel.php:532
+#: classes/class-tmr-orders-panel.php:302
 #: templates/print-receipt.php:9
 msgid "রিসিট"
 msgstr "Receipt"
 
-#: classes/class-tmr-orders-panel.php:296
+#: classes/class-tmr-customers-panel.php:533
+#: classes/class-tmr-orders-panel.php:306
 msgid "ওয়ার্ক"
 msgstr "Work"
 
-#: classes/class-tmr-orders-panel.php:300
+#: classes/class-tmr-customers-panel.php:534
+#: classes/class-tmr-orders-panel.php:310
 msgid "ফুল"
 msgstr "Full"
 
-#: classes/class-tmr-orders-panel.php:307
+#: classes/class-tmr-orders-panel.php:317
 msgid "ফুল পেজ স্ক্রিন ক্যাপচার"
 msgstr "Full page screen capture"
 
-#: classes/class-tmr-orders-panel.php:310
+#: classes/class-tmr-orders-panel.php:320
 msgid "শুধু পোশাক স্ক্রিন ক্যাপচার"
 msgstr "Garment-only screen capture"
 
-#: classes/class-tmr-orders-panel.php:322
-#: classes/class-tmr-orders-panel.php:1956
+#: classes/class-tmr-customers-panel.php:463
+#: classes/class-tmr-export.php:166
+#: classes/class-tmr-orders-panel.php:332
+#: classes/class-tmr-orders-panel.php:2237
 msgid "জরুরি"
 msgstr "Urgent"
 
-#: classes/class-tmr-orders-panel.php:330
-#: classes/class-tmr-orders-panel.php:1462
+#: classes/class-tmr-orders-panel.php:341
+#: classes/class-tmr-orders-panel.php:1721
 msgid "প্রিন্ট"
 msgstr "Print"
 
-#: classes/class-tmr-orders-panel.php:333
+#: classes/class-tmr-orders-panel.php:344
 msgid "ছবি ক্যাপচার"
 msgstr "Capture Image"
 
-#: classes/class-tmr-orders-panel.php:336
+#: classes/class-tmr-orders-panel.php:350
 msgid "মেসেজ"
 msgstr "Message"
 
-#: classes/class-tmr-orders-panel.php:357
+#: classes/class-tmr-orders-panel.php:371
 #: templates/print-receipt.php:46
 #: templates/print-workslip.php:49
 msgid "ডেলিভারি"
 msgstr "Delivery"
 
-#: classes/class-tmr-orders-panel.php:394
+#: classes/class-tmr-orders-panel.php:409
 msgid "সম্পূর্ণ অর্ডার দেখুন"
 msgstr "View Full Order"
 
-#: classes/class-tmr-orders-panel.php:395
+#: classes/class-tmr-orders-panel.php:410
 msgid "বন্ধ করুন"
 msgstr "Close"
 
-#: classes/class-tmr-orders-panel.php:570
+#: classes/class-tmr-orders-panel.php:644
 msgid "কাস্টমার ও ডেলিভারি"
 msgstr "Customer & Delivery"
 
-#: classes/class-tmr-orders-panel.php:577
+#: classes/class-tmr-orders-panel.php:651
 msgid "নাম বা মোবাইল নাম্বার লিখুন…"
 msgstr "Enter name or mobile number…"
 
-#: classes/class-tmr-orders-panel.php:578
-#: classes/class-tmr-orders-panel.php:666
+#: classes/class-tmr-orders-panel.php:652
+#: classes/class-tmr-orders-panel.php:750
 msgid "নতুন কাস্টমার যোগ করুন"
 msgstr "Add New Customer"
 
-#: classes/class-tmr-orders-panel.php:587
+#: classes/class-tmr-orders-panel.php:661
+#: classes/class-tmr-settings-page.php:88
 msgid "তারিখ নির্বাচন করুন"
 msgstr "Select date"
 
-#: classes/class-tmr-orders-panel.php:598
+#: classes/class-tmr-orders-panel.php:672
 msgid "জরুরি ডেলিভারি"
 msgstr "Urgent Delivery"
 
-#: classes/class-tmr-orders-panel.php:604
+#: classes/class-tmr-orders-panel.php:678
 msgid "রেফারেন্স ছবি"
 msgstr "Reference Image"
 
-#: classes/class-tmr-orders-panel.php:621
+#: classes/class-tmr-orders-panel.php:695
 msgid "মূল্য"
 msgstr "Price"
 
-#: classes/class-tmr-orders-panel.php:658
+#: classes/class-tmr-orders-panel.php:742
 msgid "অর্ডার সেভ করুন"
 msgstr "Save Order"
 
-#: classes/class-tmr-orders-panel.php:724
+#: classes/class-tmr-orders-panel.php:812
 msgid "ড্রেস ও পরিমাণ (ক্লিক করে নির্বাচন করুন)"
 msgstr "Garments & Quantity (click to select)"
 
-#: classes/class-tmr-orders-panel.php:738
-#: classes/class-tmr-orders-panel.php:749
-#: classes/class-tmr-orders-panel.php:780
-#: classes/class-tmr-orders-panel.php:819
+#: classes/class-tmr-orders-panel.php:826
+#: classes/class-tmr-orders-panel.php:837
+#: classes/class-tmr-orders-panel.php:868
+#: classes/class-tmr-orders-panel.php:907
 msgid "কমান"
 msgstr "Decrease"
 
-#: classes/class-tmr-orders-panel.php:740
-#: classes/class-tmr-orders-panel.php:751
-#: classes/class-tmr-orders-panel.php:782
-#: classes/class-tmr-orders-panel.php:821
+#: classes/class-tmr-orders-panel.php:828
+#: classes/class-tmr-orders-panel.php:839
+#: classes/class-tmr-orders-panel.php:870
+#: classes/class-tmr-orders-panel.php:909
 msgid "বাড়ান"
 msgstr "Increase"
 
-#: classes/class-tmr-orders-panel.php:747
+#: classes/class-tmr-orders-panel.php:835
 msgid "এই পোশাকে এখনো আলাদা কোনো প্রোডাক্ট যোগ করা হয়নি — সরাসরি পরিমাণ দিন"
 msgstr "No separate products added to this category yet — enter quantity directly"
 
-#: classes/class-tmr-orders-panel.php:764
-#: classes/class-tmr-orders-panel.php:1451
-#: classes/class-tmr-orders-panel.php:1628
-#: classes/class-tmr-orders-panel.php:1645
-#: classes/class-tmr-orders-panel.php:2050
+#: classes/class-tmr-customers-panel.php:486
+#: classes/class-tmr-export.php:228
+#: classes/class-tmr-orders-panel.php:852
+#: classes/class-tmr-orders-panel.php:1710
+#: classes/class-tmr-orders-panel.php:1898
+#: classes/class-tmr-orders-panel.php:1915
+#: classes/class-tmr-orders-panel.php:2339
 #: templates/print-workslip.php:50
 msgid "কাটিং মাস্টার"
 msgstr "Cutting Master"
 
-#: classes/class-tmr-orders-panel.php:765
-#: classes/class-tmr-orders-panel.php:1454
-#: classes/class-tmr-orders-panel.php:1629
-#: classes/class-tmr-orders-panel.php:1646
-#: classes/class-tmr-orders-panel.php:2051
+#: classes/class-tmr-customers-panel.php:489
+#: classes/class-tmr-export.php:228
+#: classes/class-tmr-orders-panel.php:853
+#: classes/class-tmr-orders-panel.php:1713
+#: classes/class-tmr-orders-panel.php:1899
+#: classes/class-tmr-orders-panel.php:1916
+#: classes/class-tmr-orders-panel.php:2340
 #: templates/print-workslip.php:51
 msgid "সোয়িং অপারেটর"
 msgstr "Sewing Operator"
 
-#: classes/class-tmr-orders-panel.php:773
-#: classes/class-tmr-orders-panel.php:1485
-#: classes/class-tmr-orders-panel.php:2059
+#: classes/class-tmr-customers-panel.php:496
+#: classes/class-tmr-orders-panel.php:861
+#: classes/class-tmr-orders-panel.php:1744
+#: classes/class-tmr-orders-panel.php:2348
 msgid "মাপের বিবরণ"
 msgstr "Measurement Details"
 
-#: classes/class-tmr-orders-panel.php:847
+#: classes/class-tmr-orders-panel.php:935
 msgid "নাম লিখুন বা তালিকা থেকে বেছে নিন…"
 msgstr "Type a name or pick from the list…"
 
-#: classes/class-tmr-orders-panel.php:1080
+#: classes/class-tmr-orders-panel.php:1323
 msgid "অর্ডার আপডেট করুন"
 msgstr "Update Order"
 
-#: classes/class-tmr-orders-panel.php:1296
+#: classes/class-tmr-orders-panel.php:1544
 msgid "রেফারেন্স ছবি নির্বাচন করুন"
 msgstr "Select reference image"
 
-#: classes/class-tmr-orders-panel.php:1311
+#: classes/class-tmr-orders-panel.php:1559
 msgid "একজন কাস্টমার নির্বাচন করুন।"
 msgstr "Select a customer."
 
-#: classes/class-tmr-orders-panel.php:1371
+#: classes/class-tmr-orders-panel.php:1619
 msgid "কমপক্ষে একটি ড্রেস নির্বাচন করুন।"
 msgstr "Select at least one garment."
 
-#: classes/class-tmr-orders-panel.php:1466
+#: classes/class-tmr-orders-panel.php:1725
 msgid "ছবি ডাউনলোড"
 msgstr "Download Image"
 
-#: classes/class-tmr-orders-panel.php:1470
+#: classes/class-tmr-orders-panel.php:1729
 msgid "হোয়াটসঅ্যাপ"
 msgstr "WhatsApp"
 
-#: classes/class-tmr-orders-panel.php:1497
-#: classes/class-tmr-orders-panel.php:1634
-#: classes/class-tmr-orders-panel.php:2076
+#: classes/class-tmr-customers-panel.php:505
+#: classes/class-tmr-design-type-panel.php:56
+#: classes/class-tmr-export.php:227
+#: classes/class-tmr-orders-panel.php:1756
+#: classes/class-tmr-orders-panel.php:1904
+#: classes/class-tmr-orders-panel.php:2365
+#: classes/class-tmr-panel-shell.php:70
 msgid "ডিজাইন"
 msgstr "Design"
 
-#: classes/class-tmr-orders-panel.php:1544
+#: classes/class-tmr-orders-panel.php:1811
 msgid "অর্ডার সারাংশ"
 msgstr "Order Summary"
 
-#: classes/class-tmr-orders-panel.php:1589
-#: classes/class-tmr-orders-panel.php:2140
+#: classes/class-tmr-orders-panel.php:1858
+#: classes/class-tmr-orders-panel.php:2429
 msgid "এই অর্ডারটির ডেলিভারি স্ট্যাটাস পরিবর্তন করবেন?"
 msgstr "Change this order's delivery status?"
 
-#: classes/class-tmr-orders-panel.php:1598
-#: classes/class-tmr-orders-panel.php:1607
-#: classes/class-tmr-orders-panel.php:2149
+#: classes/class-tmr-orders-panel.php:1868
+#: classes/class-tmr-orders-panel.php:1877
+#: classes/class-tmr-orders-panel.php:2439
 msgid "এই অর্ডারটি ডিলিট করবেন?"
 msgstr "Delete this order?"
 
-#: classes/class-tmr-orders-panel.php:1631
+#: classes/class-tmr-export.php:227
+#: classes/class-tmr-orders-panel.php:1901
 msgid "মাপ"
 msgstr "Measurements"
 
-#: classes/class-tmr-orders-panel.php:1838
-#: classes/class-tmr-orders-panel.php:1871
-#: classes/class-tmr-orders-panel.php:1879
+#: classes/class-tmr-orders-panel.php:2108
+#: classes/class-tmr-orders-panel.php:2150
+#: classes/class-tmr-orders-panel.php:2158
 msgid "স্ক্রিনশট নেওয়া যায়নি।"
 msgstr "Couldn't capture screenshot."
 
-#: classes/class-tmr-orders-panel.php:1848
+#: classes/class-tmr-orders-panel.php:2127
 msgid "আপনার অর্ডার"
 msgstr "Your Order"
 
-#: classes/class-tmr-orders-panel.php:1933
-#: classes/class-tmr-orders-panel.php:2326
-#: classes/class-tmr-orders-panel.php:2353
-#: classes/class-tmr-orders-panel.php:2604
+#: classes/class-tmr-order-payments.php:195
+#: classes/class-tmr-orders-panel.php:2215
+#: classes/class-tmr-orders-panel.php:2625
+#: classes/class-tmr-orders-panel.php:2652
+#: classes/class-tmr-orders-panel.php:2935
 #: classes/class-tmr-print-slips.php:28
+#: classes/class-tmr-sms.php:695
 msgid "অর্ডার পাওয়া যায়নি।"
 msgstr "Order not found."
 
-#: classes/class-tmr-orders-panel.php:1939
+#: classes/class-tmr-orders-panel.php:2221
 msgid "রিসিট প্রিন্ট"
 msgstr "Print Receipt"
 
-#: classes/class-tmr-orders-panel.php:1940
+#: classes/class-tmr-orders-panel.php:2222
 msgid "ওয়ার্ক স্লিপ প্রিন্ট"
 msgstr "Print Work Slip"
 
-#: classes/class-tmr-orders-panel.php:1941
+#: classes/class-tmr-orders-panel.php:2223
 msgid "ফুল স্লিপ প্রিন্ট"
 msgstr "Print Full Slip"
 
-#: classes/class-tmr-orders-panel.php:1952
+#: classes/class-tmr-orders-panel.php:2234
 msgid "অর্ডার তথ্য"
 msgstr "Order Info"
 
-#: classes/class-tmr-orders-panel.php:1984
+#: classes/class-tmr-customers-panel.php:345
+#: classes/class-tmr-orders-panel.php:2265
 msgid "কাস্টমার তথ্য"
 msgstr "Customer Info"
 
-#: classes/class-tmr-orders-panel.php:1991
+#: classes/class-tmr-customers-panel.php:395
+#: classes/class-tmr-dashboard-panel.php:85
+#: classes/class-tmr-dashboard-panel.php:109
+#: classes/class-tmr-export.php:162
+#: classes/class-tmr-orders-panel.php:161
+#: classes/class-tmr-orders-panel.php:185
+#: classes/class-tmr-orders-panel.php:2272
 #: templates/print-full.php:50
 #: templates/print-receipt.php:45
 msgid "অর্ডারের তারিখ"
 msgstr "Order Date"
 
-#: classes/class-tmr-orders-panel.php:2002
+#: classes/class-tmr-orders-panel.php:2283
 msgid "পেমেন্ট সামারি"
 msgstr "Payment Summary"
 
-#: classes/class-tmr-orders-panel.php:2030
+#: classes/class-tmr-orders-panel.php:2319
 msgid "টি আইটেম"
 msgstr "items"
 
-#: classes/class-tmr-orders-panel.php:2468
+#: classes/class-tmr-orders-panel.php:2769
 msgid "কাস্টমার, তারিখ এবং কমপক্ষে একটি ড্রেস আবশ্যক।"
 msgstr "Customer, date, and at least one garment are required."
 
@@ -1429,60 +1563,61 @@ msgstr "Customer, date, and at least one garment are required."
 msgid "ড্যাশবোর্ড"
 msgstr "Dashboard"
 
-#: classes/class-tmr-panel-shell.php:71
+#: classes/class-tmr-accounts-report.php:105
+#: classes/class-tmr-panel-shell.php:73
 msgid "হিসাব"
 msgstr "Accounts"
 
-#: classes/class-tmr-panel-shell.php:72
-#: classes/class-tmr-settings-page.php:28
+#: classes/class-tmr-panel-shell.php:74
+#: classes/class-tmr-settings-page.php:40
 msgid "সেটিংস"
 msgstr "Settings"
 
-#: classes/class-tmr-panel-shell.php:73
+#: classes/class-tmr-panel-shell.php:75
 #: classes/class-tmr-profile-panel.php:69
 msgid "প্রোফাইল"
 msgstr "Profile"
 
-#: classes/class-tmr-panel-shell.php:74
+#: classes/class-tmr-panel-shell.php:76
 #: classes/class-tmr-profile-panel.php:203
 msgid "পাসওয়ার্ড পরিবর্তন"
 msgstr "Change Password"
 
-#: classes/class-tmr-panel-shell.php:219
-#: classes/class-tmr-panel-shell.php:220
+#: classes/class-tmr-panel-shell.php:221
+#: classes/class-tmr-panel-shell.php:222
 msgid "টেইলার প্যানেল"
 msgstr "Tailor Panel"
 
-#: classes/class-tmr-panel-shell.php:232
+#: classes/class-tmr-panel-shell.php:234
 msgid "প্রোডাক্ট ইনপুট: পোশাক"
 msgstr "Product Input: Garments"
 
-#: classes/class-tmr-panel-shell.php:233
+#: classes/class-tmr-panel-shell.php:235
 msgid "প্রোডাক্ট ইনপুট: পোশাকের অংশ"
 msgstr "Product Input: Garment Parts"
 
-#: classes/class-tmr-panel-shell.php:234
+#: classes/class-tmr-panel-shell.php:236
 msgid "প্রোডাক্ট ইনপুট: ডিজাইন"
 msgstr "Product Input: Design"
 
-#: classes/class-tmr-panel-shell.php:235
+#: classes/class-tmr-panel-shell.php:237
 msgid "প্রোডাক্ট ইনপুট: পরিমাপ"
 msgstr "Product Input: Measurements"
 
-#: classes/class-tmr-panel-shell.php:492
+#: classes/class-tmr-panel-shell.php:629
 msgid "মেনু"
 msgstr "Menu"
 
-#: classes/class-tmr-panel-shell.php:549
+#: classes/class-tmr-panel-shell.php:686
 msgid "অ্যাডমিন"
 msgstr "Admin"
 
-#: classes/class-tmr-panel-shell.php:549
+#: classes/class-tmr-panel-shell.php:686
 #: classes/class-tmr-staff-role.php:19
 msgid "টেইলার স্টাফ"
 msgstr "Tailor Staff"
 
-#: classes/class-tmr-panel-shell.php:554
+#: classes/class-tmr-panel-shell.php:691
 msgid "লগআউট"
 msgstr "Log Out"
 
@@ -1499,7 +1634,7 @@ msgid "আপনার অ্যাকাউন্টের তথ্য পর�
 msgstr "Manage your account information."
 
 #: classes/class-tmr-profile-panel.php:86
-#: classes/class-tmr-staff-panel.php:122
+#: classes/class-tmr-staff-panel.php:147
 msgid "ইমেইল"
 msgstr "Email"
 
@@ -1507,9 +1642,11 @@ msgstr "Email"
 msgid "প্যানেলের ভাষা"
 msgstr "Panel Language"
 
+#: classes/class-tmr-portpos.php:657
 #: classes/class-tmr-profile-panel.php:147
-#: classes/class-tmr-settings-page.php:39
-#: classes/class-tmr-settings-page.php:54
+#: classes/class-tmr-settings-page.php:51
+#: classes/class-tmr-settings-page.php:105
+#: classes/class-tmr-sms.php:791
 msgid "সেভ হয়েছে।"
 msgstr "Saved."
 
@@ -1530,7 +1667,7 @@ msgid "পাসওয়ার্ড সফলভাবে পরিবর্�
 msgstr "Password changed successfully."
 
 #: classes/class-tmr-profile-panel.php:209
-#: classes/class-tmr-staff-panel.php:445
+#: classes/class-tmr-staff-panel.php:491
 msgid "পাসওয়ার্ড কমপক্ষে ৮ অক্ষরের হতে হবে।"
 msgstr "Password must be at least 8 characters."
 
@@ -1548,7 +1685,7 @@ msgstr "New Password"
 
 #: classes/class-tmr-profile-panel.php:225
 #: classes/class-tmr-profile-panel.php:242
-#: classes/class-tmr-staff-panel.php:129
+#: classes/class-tmr-staff-panel.php:154
 msgid "দেখান/লুকান"
 msgstr "Show/Hide"
 
@@ -1600,126 +1737,128 @@ msgstr "Passwords don't match"
 msgid "আপনি লগইন করেননি।"
 msgstr "You are not logged in."
 
-#: classes/class-tmr-settings-page.php:28
+#: classes/class-tmr-settings-page.php:40
 msgid "দোকানের তথ্য পরিচালনা করুন।"
 msgstr "Manage your shop information."
 
-#: classes/class-tmr-settings-page.php:32
+#: classes/class-tmr-settings-page.php:44
 msgid "দোকানের তথ্য"
 msgstr "Shop Information"
 
-#: classes/class-tmr-settings-page.php:34
+#: classes/class-tmr-settings-page.php:46
 msgid "দোকানের নাম"
 msgstr "Shop Name"
 
-#: classes/class-tmr-settings-page.php:45
+#: classes/class-tmr-settings-page.php:57
 msgid "ডেলিভারি সেটিংস"
 msgstr "Delivery Settings"
 
-#: classes/class-tmr-settings-page.php:48
+#: classes/class-tmr-settings-page.php:60
 msgid "ডিফল্ট ডেলিভারি সময় (দিনে)"
 msgstr "Default Delivery Time (days)"
 
-#: classes/class-tmr-settings-page.php:50
+#: classes/class-tmr-settings-page.php:62
 msgid "নতুন অর্ডার নেওয়ার সময় ডেলিভারি তারিখ আজ থেকে এত দিন পরে স্বয়ংক্রিয়ভাবে নির্বাচিত থাকবে।"
 msgstr "When taking a new order, the delivery date will automatically be preselected this many days from today."
 
-#. translators: 1: link to the "পোশাক" (category) management page, 2: link to the "পোশাকের পরিমাপ" (measurement fields) management page
-#: classes/class-tmr-settings-page.php:64
+#. translators: 1: link to the "পোশাক টাইপ" (category) management page, 2: link to the "পরিমাপ" (measurement fields) management page
+#: classes/class-tmr-settings-page.php:123
 #, php-format
 msgid "পোশাক এখন %1$s পেজ থেকে এবং পরিমাপের ফিল্ড %2$s পেজ থেকে পরিচালনা করুন।"
 msgstr "Categories are now managed from the %1$s page, and measurement fields from the %2$s page."
 
-#: classes/class-tmr-staff-panel.php:46
+#: classes/class-tmr-staff-panel.php:59
 msgid "+ স্টাফ যোগ করুন"
 msgstr "+ Add Staff"
 
-#: classes/class-tmr-staff-panel.php:47
+#: classes/class-tmr-staff-panel.php:60
 msgid "কাটিং মাস্টার ও সোয়িং অপারেটরদের তালিকা — অর্ডার নেওয়ার সময় এখান থেকেই বেছে নেওয়া যাবে।"
 msgstr "List of cutting masters and sewing operators — selectable from here when taking orders."
 
-#: classes/class-tmr-staff-panel.php:52
+#: classes/class-tmr-staff-panel.php:65
+#: classes/class-tmr-staff-pay.php:422
 msgid "এখনো কোনো স্টাফ যোগ করা হয়নি।"
 msgstr "No staff added yet."
 
-#: classes/class-tmr-staff-panel.php:68
-#: classes/class-tmr-staff-panel.php:171
+#: classes/class-tmr-staff-panel.php:81
+#: classes/class-tmr-staff-panel.php:205
 msgid "স্টাফ যোগ করুন"
 msgstr "Add Staff"
 
-#: classes/class-tmr-staff-panel.php:107
-#: classes/class-tmr-staff-panel.php:309
+#: classes/class-tmr-staff-panel.php:132
+#: classes/class-tmr-staff-panel.php:350
 msgid "লগইন অ্যাক্সেস দিন"
 msgstr "Grant Login Access"
 
-#: classes/class-tmr-staff-panel.php:115
+#: classes/class-tmr-staff-panel.php:140
 msgid "এই নামেই লগইন অ্যাকাউন্টের ডিসপ্লে নাম সেট হবে, যাতে \"আমার অর্ডার\" পেজে সঠিক অর্ডার দেখায়।"
 msgstr "The login account's display name will be set to this exact name, so the correct orders show on the \"My Orders\" page."
 
-#: classes/class-tmr-staff-panel.php:118
+#: classes/class-tmr-staff-panel.php:143
 msgid "ইউজারনেম"
 msgstr "Username"
 
-#: classes/class-tmr-staff-panel.php:126
+#: classes/class-tmr-staff-panel.php:151
 msgid "পাসওয়ার্ড"
 msgstr "Password"
 
-#: classes/class-tmr-staff-panel.php:133
+#: classes/class-tmr-staff-panel.php:158
 msgid "কমপক্ষে ৮ অক্ষর।"
 msgstr "At least 8 characters."
 
-#: classes/class-tmr-staff-panel.php:137
+#: classes/class-tmr-staff-panel.php:162
 msgid "অ্যাকাউন্ট তৈরি করুন"
 msgstr "Create Account"
 
-#: classes/class-tmr-staff-panel.php:189
+#: classes/class-tmr-staff-panel.php:217
 msgid "স্টাফ এডিট করুন"
 msgstr "Edit Staff"
 
-#: classes/class-tmr-staff-panel.php:222
+#: classes/class-tmr-staff-panel.php:263
 msgid "এই স্টাফকে ডিলিট করবেন?"
 msgstr "Delete this staff member?"
 
-#: classes/class-tmr-staff-panel.php:267
+#: classes/class-tmr-staff-panel.php:308
 msgid "এই স্টাফের লগইন অ্যাক্সেস সরাবেন? অ্যাকাউন্টটি ডিলিট হয়ে যাবে।"
 msgstr "Remove this staff member's login access? The account will be deleted."
 
-#: classes/class-tmr-staff-panel.php:296
+#: classes/class-tmr-staff-panel.php:337
 msgid "লগইন সক্রিয়"
 msgstr "Login Active"
 
-#: classes/class-tmr-staff-panel.php:298
+#: classes/class-tmr-staff-panel.php:339
 msgid "লগইন নেই"
 msgstr "No Login"
 
-#: classes/class-tmr-staff-panel.php:307
+#: classes/class-tmr-staff-panel.php:348
 msgid "লগইন সরান"
 msgstr "Remove Login"
 
-#: classes/class-tmr-staff-panel.php:330
-#: classes/class-tmr-staff-panel.php:350
-#: classes/class-tmr-staff-panel.php:425
-#: classes/class-tmr-staff-panel.php:498
+#: classes/class-tmr-staff-panel.php:371
+#: classes/class-tmr-staff-panel.php:391
+#: classes/class-tmr-staff-panel.php:471
+#: classes/class-tmr-staff-panel.php:544
+#: classes/class-tmr-staff-pay.php:574
 msgid "স্টাফ পাওয়া যায়নি।"
 msgstr "Staff member not found."
 
-#: classes/class-tmr-staff-panel.php:428
+#: classes/class-tmr-staff-panel.php:474
 msgid "এই স্টাফের ইতিমধ্যে একটি লগইন অ্যাকাউন্ট আছে।"
 msgstr "This staff member already has a login account."
 
-#: classes/class-tmr-staff-panel.php:436
+#: classes/class-tmr-staff-panel.php:482
 msgid "সঠিক ইউজারনেম দিন (শুধু অক্ষর, সংখ্যা, ., -, _)।"
 msgstr "Enter a valid username (letters, numbers, ., -, _ only)."
 
-#: classes/class-tmr-staff-panel.php:439
+#: classes/class-tmr-staff-panel.php:485
 msgid "এই ইউজারনেম আগে থেকেই আছে।"
 msgstr "This username is already taken."
 
-#: classes/class-tmr-staff-panel.php:442
+#: classes/class-tmr-staff-panel.php:488
 msgid "সঠিক ও নতুন ইমেইল দিন — এই ইমেইল হয়তো আগে থেকেই ব্যবহৃত।"
 msgstr "Enter a valid, unused email — this one may already be in use."
 
-#: classes/class-tmr-staff-panel.php:477
+#: classes/class-tmr-staff-panel.php:523
 msgid "এই স্টাফের কোনো লগইন অ্যাকাউন্ট নেই।"
 msgstr "This staff member has no login account."
 
@@ -1731,14 +1870,22 @@ msgstr "This SVG file contains suspicious content (script/event handler), so the
 msgid "ফুল ডিজাইন স্লিপ"
 msgstr "Full Design Slip"
 
+#: classes/class-tmr-export.php:162
+#: classes/class-tmr-export.php:226
 #: templates/print-full.php:47
 #: templates/print-receipt.php:42
 #: templates/print-workslip.php:48
 msgid "অর্ডার নং"
 msgstr "Order No."
 
+#: classes/class-tmr-export.php:163
+#: classes/class-tmr-export.php:226
+#: classes/class-tmr-export.php:275
+#: classes/class-tmr-export.php:346
+#: classes/class-tmr-readymade-panel.php:362
 #: templates/print-full.php:49
 #: templates/print-receipt.php:44
+#: templates/print-sale.php:41
 msgid "মোবাইল"
 msgstr "Mobile"
 
@@ -1750,275 +1897,1747 @@ msgstr "Measurement & Design Details"
 msgid "ওয়ার্ক স্লিপ"
 msgstr "Work Slip"
 
+#: classes/class-tmr-licensing.php:38
 msgid "সপ্তাহে একবার"
 msgstr "Once weekly"
 
+#: classes/class-tmr-licensing.php:90
 msgid "মেয়াদ শেষ"
 msgstr "Expired"
 
+#: classes/class-tmr-licensing.php:92
 msgid "সঠিক নয়"
 msgstr "Invalid"
 
+#: classes/class-tmr-licensing.php:93
 msgid "সাইট সীমা পূর্ণ"
 msgstr "Site limit reached"
 
+#: classes/class-tmr-licensing.php:95
 msgid "যাচাই হয়নি"
 msgstr "Not checked yet"
 
+#: classes/class-tmr-licensing.php:120
+#: classes/class-tmr-licensing.php:266
 msgid "লাইসেন্স সার্ভারে পৌঁছানো যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।"
 msgstr "Could not reach the license server. Check the internet connection and try again."
 
+#: classes/class-tmr-licensing.php:125
 msgid "লাইসেন্স সার্ভার থেকে অপ্রত্যাশিত উত্তর এসেছে।"
 msgstr "Unexpected response from the license server."
 
+#: classes/class-tmr-licensing.php:134
 msgid "এই লাইসেন্স কী সঠিক নয়।"
 msgstr "This license key is not valid."
 
+#: classes/class-tmr-licensing.php:135
 msgid "এই লাইসেন্স কী বাতিল করা হয়েছে।"
 msgstr "This license key has been revoked."
 
+#: classes/class-tmr-licensing.php:136
 msgid "এই লাইসেন্স কী ইতিমধ্যে সর্বোচ্চ সংখ্যক সাইটে চালু আছে।"
 msgstr "This license key is already active on the maximum number of sites."
 
+#: classes/class-tmr-licensing.php:137
 msgid "এই লাইসেন্স কী-র মেয়াদ শেষ হয়ে গেছে।"
 msgstr "This license key has expired."
 
+#: classes/class-tmr-licensing.php:139
 msgid "লাইসেন্স কী অ্যাক্টিভেট করা যায়নি।"
 msgstr "Could not activate this license key."
 
+#: classes/class-tmr-licensing.php:146
 msgid "অনুগ্রহ করে একটি লাইসেন্স কী দিন।"
 msgstr "Please enter a license key."
 
+#. translators: %s: license status message
+#: classes/class-tmr-licensing.php:216
+#, php-format
 msgid "টেইলর ম্যানেজার লাইসেন্স: %s আপডেট আর সাপোর্ট পেতে রিনিউ করুন।"
 msgstr "Tailor Manager license: %s Renew to keep getting updates and support."
 
+#: classes/class-tmr-licensing.php:219
 msgid "টেইলর ম্যানেজার: অনেক দিন লাইসেন্স যাচাই করা যায়নি। সাইটটি কিছুক্ষণের জন্য ইন্টারনেটে যুক্ত করুন, যাতে লাইসেন্স যাচাই হতে পারে।"
 msgstr "Tailor Manager: the license has not been checked for a long time. Connect this site to the internet for a while so it can check in."
 
+#: classes/class-tmr-licensing.php:227
 msgid "লাইসেন্স রিনিউ করুন"
 msgstr "Renew license"
 
+#: classes/class-tmr-licensing.php:250
 msgid "লাইসেন্স অ্যাক্টিভেট হয়েছে।"
 msgstr "License activated."
 
+#: classes/class-tmr-licensing.php:257
 msgid "লাইসেন্স ডিঅ্যাক্টিভেট হয়েছে।"
 msgstr "License deactivated."
 
+#: classes/class-tmr-licensing.php:268
 msgid "লাইসেন্স স্ট্যাটাস হালনাগাদ হয়েছে।"
 msgstr "License status updated."
 
+#: classes/class-tmr-licensing.php:279
 msgid "লাইসেন্স"
 msgstr "License"
 
+#: classes/class-tmr-licensing.php:282
+#: classes/class-tmr-licensing.php:305
 msgid "লাইসেন্স কী"
 msgstr "License key"
 
+#: classes/class-tmr-licensing.php:290
 msgid "আজীবন লাইসেন্স"
 msgstr "Lifetime license"
 
+#. translators: %s: expiry date, Y-m-d
+#: classes/class-tmr-licensing.php:293
+#, php-format
 msgid "মেয়াদ: %s পর্যন্ত"
 msgstr "Valid until %s"
 
+#: classes/class-tmr-licensing.php:299
 msgid "স্ট্যাটাস রিফ্রেশ"
 msgstr "Refresh status"
 
+#: classes/class-tmr-licensing.php:300
 msgid "ডিঅ্যাক্টিভেট"
 msgstr "Deactivate"
 
+#: classes/class-tmr-licensing.php:306
 msgid "যেমন: A1B2C3D4-E5F6A7B8-C9D0E1F2-A3B4C5D6"
 msgstr "e.g. A1B2C3D4-E5F6A7B8-C9D0E1F2-A3B4C5D6"
 
+#: classes/class-tmr-licensing.php:307
 msgid "lieusoft.com থেকে কেনার পর ইমেইলে যে লাইসেন্স কী পেয়েছেন, সেটি দিন। লাইসেন্স চালু থাকলে আপডেট আর সাপোর্ট পাবেন।"
 msgstr "Enter the license key you received by email after buying from lieusoft.com. An active license keeps updates and support coming."
 
+#: classes/class-tmr-licensing.php:310
 msgid "অ্যাক্টিভেট করুন"
 msgstr "Activate"
 
+#: classes/class-tmr-licensing.php:336
 msgid "এই সাইট থেকে লাইসেন্স সরিয়ে দেবেন? পরে আবার একই কী দিয়ে চালু করা যাবে।"
 msgstr "Remove the license from this site? You can activate it again later with the same key."
 
+#: classes/class-tmr-sms.php:67
 msgid "অর্ডার নেওয়া হলে"
 msgstr "When an order is taken"
 
+#: classes/class-tmr-sms.php:68
 msgid "নতুন অর্ডার সেভ করার সাথে সাথে কাস্টমারকে যায়।"
 msgstr "Sent to the customer as soon as a new order is saved."
 
+#: classes/class-tmr-sms.php:71
 msgid "{customer_name}, আপনার অর্ডার #{order_no} নেওয়া হয়েছে। ডেলিভারি: {delivery_date}। মোট ৳{total}, অগ্রিম ৳{advance}, বাকি ৳{due}। - {shop_name}"
 msgstr "{customer_name}, your order #{order_no} is confirmed. Delivery: {delivery_date}. Total Tk {total}, advance Tk {advance}, due Tk {due}. - {shop_name}"
 
+#: classes/class-tmr-sms.php:74
 msgid "অর্ডার রেডি হলে"
 msgstr "When an order is ready"
 
+#: classes/class-tmr-sms.php:75
 msgid "অর্ডারের স্ট্যাটাস \"রেডি\" করলে কাস্টমারকে যায়।"
 msgstr "Sent to the customer when the order status is set to \"Ready\"."
 
+#: classes/class-tmr-sms.php:78
 msgid "{customer_name}, আপনার অর্ডার #{order_no} রেডি। বাকি ৳{due}। দোকানে এসে নিয়ে যান। - {shop_name}"
 msgstr "{customer_name}, your order #{order_no} is ready. Due Tk {due}. Please collect it from the shop. - {shop_name}"
 
+#: classes/class-tmr-sms.php:81
 msgid "ডেলিভারির পর ধন্যবাদ"
 msgstr "Thank-you after delivery"
 
+#: classes/class-tmr-sms.php:82
 msgid "অর্ডার \"ডেলিভারি হয়েছে\" করলে কাস্টমারকে যায়।"
 msgstr "Sent to the customer when the order is marked \"Delivered\"."
 
+#: classes/class-tmr-sms.php:85
 msgid "ধন্যবাদ {customer_name}! আপনার অর্ডার #{order_no} বুঝে পেয়েছেন। আবার আসবেন। - {shop_name}"
 msgstr "Thank you {customer_name}! You have received order #{order_no}. Please visit again. - {shop_name}"
 
+#: classes/class-tmr-sms.php:88
 msgid "আজকের ডেলিভারির খবর (দোকানে)"
 msgstr "Today's deliveries (to the shop)"
 
+#: classes/class-tmr-sms.php:89
 msgid "প্রতিদিন নির্দিষ্ট সময়ে দোকানের নম্বরে আজকের ডেলিভারির সংখ্যা যায়। দোকানের ফোন নম্বর \"দোকানের তথ্য\"-তে দিতে হবে।"
 msgstr "Every day at the set time, the number of today's deliveries is sent to the shop's phone. Add the shop phone number under \"Shop information\"."
 
+#: classes/class-tmr-sms.php:92
 msgid "আজ ডেলিভারি {count}টি অর্ডার, এখনও রেডি হয়নি {not_ready}টি। - {shop_name}"
 msgstr "Today: {count} orders due for delivery, {not_ready} not ready yet. - {shop_name}"
 
+#: classes/class-tmr-sms.php:289
 msgid "রিকোয়েস্টে কোনো তথ্য নেই বা ভুল আছে।"
 msgstr "The request is missing information or has a wrong value."
 
+#: classes/class-tmr-sms.php:290
 msgid "এই রিকোয়েস্টের অনুমতি নেই।"
 msgstr "This request is not allowed."
 
+#: classes/class-tmr-sms.php:291
 msgid "API key ঠিক নেই।"
 msgstr "The API key is not valid."
 
+#: classes/class-tmr-sms.php:292
 msgid "SMS গেটওয়েতে অজানা সমস্যা।"
 msgstr "Unknown problem at the SMS gateway."
 
+#: classes/class-tmr-sms.php:293
 msgid "SMS অ্যাকাউন্টের মেয়াদ শেষ।"
 msgstr "The SMS account has expired."
 
+#: classes/class-tmr-sms.php:294
 msgid "Sender ID ঠিক নেই — গেটওয়ে থেকে আগে অনুমোদন নিতে হয়।"
 msgstr "Invalid Sender ID — it must be approved by the gateway first."
 
+#: classes/class-tmr-sms.php:295
 msgid "মেসেজ খালি।"
 msgstr "The message is empty."
 
+#: classes/class-tmr-sms.php:296
 msgid "মেসেজ অনেক বড়।"
 msgstr "The message is too long."
 
+#: classes/class-tmr-sms.php:297
 msgid "মোবাইল নম্বর ঠিক নেই।"
 msgstr "The mobile number is not valid."
 
+#: classes/class-tmr-sms.php:298
 msgid "SMS ব্যালেন্স নেই।"
 msgstr "Not enough SMS balance."
 
+#: classes/class-tmr-sms.php:299
 msgid "গেটওয়ে এই লেখা আটকে দিয়েছে।"
 msgstr "The gateway blocked this text."
 
+#. translators: 1: gateway error code, 2: the gateway's own error text
+#: classes/class-tmr-sms.php:307
+#, php-format
 msgid "গেটওয়ে সমস্যা %1$d: %2$s"
 msgstr "Gateway error %1$d: %2$s"
 
+#. translators: 1: gateway error code, 2: the gateway's own error text
+#: classes/class-tmr-sms.php:307
+#, php-format
 msgid "গেটওয়ে সমস্যা %d।"
 msgstr "Gateway error %d."
 
+#: classes/class-tmr-sms.php:325
 msgid "SMS গেটওয়ের উত্তর বোঝা যায়নি।"
 msgstr "Could not read the SMS gateway's reply."
 
+#: classes/class-tmr-sms.php:345
 msgid "SMS বন্ধ আছে, বা API key দেওয়া হয়নি।"
 msgstr "SMS is turned off, or no API key is set."
 
+#: classes/class-tmr-sms.php:372
 msgid "API key দেওয়া হয়নি।"
 msgstr "No API key set."
 
+#: classes/class-tmr-sms.php:677
 msgid "মোবাইল নম্বর ঠিক নেই। যেমন: 01700000000"
 msgstr "The mobile number is not valid. Example: 01700000000"
 
+#: classes/class-tmr-sms.php:680
 msgid "মেসেজ লিখুন।"
 msgstr "Write a message."
 
+#: classes/class-tmr-sms.php:686
 msgid "SMS পাঠানো হয়েছে।"
 msgstr "SMS sent."
 
+#: classes/class-tmr-sms.php:698
 msgid "SMS বন্ধ আছে। সেটিংস থেকে চালু করুন।"
 msgstr "SMS is turned off. Turn it on in Settings."
 
+#: classes/class-tmr-sms.php:702
 msgid "কাস্টমারের মোবাইল নম্বর ঠিক নেই।"
 msgstr "The customer's mobile number is not valid."
 
+#: classes/class-tmr-sms.php:711
 msgid "SMS পাঠানো যায়নি।"
 msgstr "The SMS could not be sent."
 
+#: classes/class-tmr-my-orders-panel.php:324
+#: classes/class-tmr-orders-panel.php:1862
+#: classes/class-tmr-orders-panel.php:2433
+#: classes/class-tmr-sms.php:713
 msgid "কাস্টমারকে SMS পাঠানো হয়েছে।"
 msgstr "SMS sent to the customer."
 
+#: classes/class-tmr-sms.php:731
 msgid "হাতে পাঠানো"
 msgstr "Sent by hand"
 
+#: classes/class-tmr-sms.php:732
 msgid "টেস্ট"
 msgstr "Test"
 
+#: classes/class-tmr-sms.php:736
 msgid "SMS"
 msgstr "SMS"
 
+#: classes/class-tmr-panel-shell.php:490
+#: classes/class-tmr-portpos.php:595
+#: classes/class-tmr-sms.php:737
+#: classes/class-tmr-sms.php:865
 msgid "চালু"
 msgstr "On"
 
+#: classes/class-tmr-panel-shell.php:491
+#: classes/class-tmr-portpos.php:595
+#: classes/class-tmr-sms.php:737
+#: classes/class-tmr-sms.php:865
 msgid "বন্ধ"
 msgstr "Off"
 
+#: classes/class-tmr-sms.php:739
 msgid "অর্ডার নেওয়া হলে আর জামা রেডি হলে কাস্টমারের মোবাইলে নিজে থেকেই SMS যাবে। Alpha SMS (sms.net.bd)-এর অ্যাকাউন্ট থেকে API key নিয়ে এখানে দিন।"
 msgstr "Customers get an SMS automatically when their order is taken and when it's ready. Get an API key from your Alpha SMS (sms.net.bd) account and enter it here."
 
+#: classes/class-tmr-sms.php:746
 msgid "SMS চালু"
 msgstr "SMS on"
 
+#: classes/class-tmr-sms.php:751
 msgid "API key"
 msgstr "API key"
 
+#: classes/class-tmr-sms.php:752
 msgid "sms.net.bd থেকে পাওয়া key"
 msgstr "Key from sms.net.bd"
 
+#: classes/class-tmr-sms.php:755
 msgid "Sender ID (ঐচ্ছিক)"
 msgstr "Sender ID (optional)"
 
+#: classes/class-tmr-sms.php:760
 msgid "ব্যালেন্স:"
 msgstr "Balance:"
 
+#: classes/class-tmr-sms.php:762
 msgid "রিচার্জ"
 msgstr "Recharge"
 
+#: classes/class-tmr-sms.php:779
 msgid "আজকের ডেলিভারির খবর পাঠানোর সময়"
 msgstr "Time to send today's deliveries"
 
+#: classes/class-tmr-sms.php:786
 msgid "লেখায় এগুলো বসালে আসল তথ্য দিয়ে বদলে যাবে:"
 msgstr "These words are replaced with the real details:"
 
+#: classes/class-tmr-sms.php:796
 msgid "টেস্ট SMS"
 msgstr "Test SMS"
 
+#: classes/class-tmr-sms.php:799
 msgid "টেস্ট SMS - {shop_name}"
 msgstr "Test SMS - {shop_name}"
 
+#: classes/class-tmr-sms.php:800
 msgid "পাঠান"
 msgstr "Send"
 
+#: classes/class-tmr-sms.php:807
 msgid "সাম্প্রতিক SMS"
 msgstr "Recent SMS"
 
+#. translators: %d: number of SMS parts billed
+#: classes/class-tmr-sms.php:814
+#, php-format
 msgid "গেছে · %dটি SMS"
 msgstr "Sent · %d SMS"
 
+#: classes/class-tmr-sms.php:816
 msgid "যায়নি"
 msgstr "Failed"
 
+#: classes/class-tmr-sms.php:829
+#, php-format
 msgid "প্রায় %1$d অক্ষর · %2$dটি SMS"
 msgstr "About %1$d characters · %2$d SMS"
 
+#: classes/class-tmr-sms.php:830
 msgid "বাংলা লেখায় ৭০ অক্ষরে ১টি SMS"
 msgstr "Bangla text: 70 characters per SMS"
 
+#: classes/class-tmr-orders-panel.php:347
 msgid "SMS পাঠান"
 msgstr "Send SMS"
 
+#: classes/class-tmr-orders-panel.php:1654
 msgid "কাস্টমারকে SMS পাঠানো হয়েছে"
 msgstr "SMS sent to the customer"
 
+#: classes/class-tmr-orders-panel.php:1656
 msgid "SMS যায়নি — সেটিংসে SMS লগ দেখুন"
 msgstr "SMS failed — see the SMS log in Settings"
 
+#: classes/class-tmr-dashboard-panel.php:72
 msgid "আসন্ন ডেলিভারি"
 msgstr "Upcoming deliveries"
 
+#: classes/class-tmr-dashboard-panel.php:94
 msgid "আসন্ন কোনো ডেলিভারি নেই।"
 msgstr "No upcoming deliveries."
+
+#: classes/class-tmr-accounts-report.php:54
+#: classes/class-tmr-panel-shell.php:460
+msgid "আজ"
+msgstr "Today"
+
+#: classes/class-tmr-accounts-report.php:57
+msgid "এই বছর"
+msgstr "This year"
+
+#: classes/class-tmr-accounts-report.php:91
+msgid "সারসংক্ষেপ"
+msgstr "Summary"
+
+#: classes/class-tmr-accounts-report.php:92
+msgid "খাতা (সব লেনদেন)"
+msgstr "Cash book (all entries)"
+
+#: classes/class-tmr-accounts-report.php:93
+msgid "অর্ডার রিপোর্ট"
+msgstr "Order report"
+
+#: classes/class-tmr-accounts-report.php:101
+msgid "+ আয়"
+msgstr "+ Income"
+
+#: classes/class-tmr-accounts-report.php:102
+msgid "টাকা সরান"
+msgstr "Move money"
+
+#: classes/class-tmr-accounts-report.php:103
+msgid "+ খরচ লিখুন"
+msgstr "+ Add expense"
+
+#: classes/class-tmr-accounts-report.php:105
+msgid "আয়, খরচ, লাভ-লোকসান আর কোন মাধ্যমে কত টাকা আছে।"
+msgstr "Income, expenses, profit and loss, and how much money is in each account."
+
+#: classes/class-tmr-accounts-report.php:136
+#: classes/class-tmr-accounts-report.php:157
+#: classes/class-tmr-txn-post-type.php:199
+msgid "আয়"
+msgstr "Income"
+
+#: classes/class-tmr-accounts-report.php:140
+#: classes/class-tmr-accounts-report.php:163
+#: classes/class-tmr-txn-post-type.php:200
+msgid "খরচ"
+msgstr "Expenses"
+
+#: classes/class-tmr-accounts-report.php:144
+#: classes/class-tmr-readymade-panel.php:167
+msgid "লাভ"
+msgstr "Profit"
+
+#: classes/class-tmr-accounts-report.php:144
+msgid "লোকসান"
+msgstr "Loss"
+
+#: classes/class-tmr-accounts-report.php:148
+msgid "হাতে মোট টাকা"
+msgstr "Total money on hand"
+
+#: classes/class-tmr-accounts-report.php:155
+msgid "লাভ-লোকসান"
+msgstr "Profit & loss"
+
+#: classes/class-tmr-accounts-report.php:158
+msgid "সেলাই (অগ্রিম + পরে জমা)"
+msgstr "Tailoring (advance + later payments)"
+
+#: classes/class-tmr-accounts-report.php:159
+#: classes/class-tmr-export.php:345
+#: classes/class-tmr-readymade-panel.php:348
+#: classes/class-tmr-txn-post-type.php:198
+msgid "রেডিমেড বিক্রি"
+msgstr "Readymade sales"
+
+#: classes/class-tmr-accounts-report.php:160
+#: classes/class-tmr-txn-post-type.php:151
+msgid "অন্যান্য আয়"
+msgstr "Other income"
+
+#: classes/class-tmr-accounts-report.php:161
+msgid "মোট আয়"
+msgstr "Total income"
+
+#: classes/class-tmr-accounts-report.php:165
+msgid "বিক্রি হওয়া রেডিমেডের কেনা দাম"
+msgstr "Cost of readymade items sold"
+
+#: classes/class-tmr-accounts-report.php:168
+msgid "এই সময়ে কোনো খরচ লেখা হয়নি।"
+msgstr "No expenses recorded in this period."
+
+#: classes/class-tmr-accounts-report.php:173
+#: classes/class-tmr-readymade-panel.php:336
+msgid "মোট খরচ"
+msgstr "Total expenses"
+
+#: classes/class-tmr-accounts-report.php:176
+msgid "নিট লাভ"
+msgstr "Net profit"
+
+#: classes/class-tmr-accounts-report.php:176
+msgid "নিট লোকসান"
+msgstr "Net loss"
+
+#. translators: %s: amount
+#: classes/class-tmr-accounts-report.php:186
+#, php-format
+msgid "রেডিমেড মাল কেনা %s (স্টকে আছে, তাই খরচে ধরা হয়নি)"
+msgstr "Readymade stock bought %s (still in stock, so not counted as an expense)"
+
+#. translators: %s: amount
+#: classes/class-tmr-accounts-report.php:190
+#, php-format
+msgid "মালিক দিয়েছেন %s"
+msgstr "Owner put in %s"
+
+#. translators: %s: amount
+#: classes/class-tmr-accounts-report.php:194
+#, php-format
+msgid "মালিক নিয়েছেন %s"
+msgstr "Owner took out %s"
+
+#: classes/class-tmr-accounts-report.php:204
+msgid "কোথায় কত টাকা আছে"
+msgstr "Money in each account"
+
+#: classes/class-tmr-accounts-report.php:205
+#: classes/class-tmr-accounts-report.php:519
+msgid "শুরুর ব্যালেন্স"
+msgstr "Opening balance"
+
+#. translators: %s: date
+#: classes/class-tmr-accounts-report.php:230
+#, php-format
+msgid "খাতা শুরু %s থেকে — আজ পর্যন্ত। ডান পাশের +/− এই সময়ের আসা-যাওয়া।"
+msgstr "Cash book from %s up to today. The +/− on the right is money in and out during this period."
+
+#: classes/class-tmr-accounts-report.php:234
+msgid "আজ ক্যাশে, বিকাশে, ব্যাংকে কত টাকা আছে তা \"শুরুর ব্যালেন্স\"-এ একবার লিখে দিন — তারপর থেকে হিসাব নিজে থেকেই মিলবে।"
+msgstr "Enter once under \"Opening balance\" how much is in cash, bKash and the bank today — after that the balances keep themselves up to date."
+
+#: classes/class-tmr-accounts-report.php:259
+#: classes/class-tmr-accounts-report.php:278
+#: classes/class-tmr-accounts-report.php:293
+#: classes/class-tmr-accounts-report.php:322
+#: classes/class-tmr-dashboard-panel.php:151
+#: classes/class-tmr-export.php:299
+msgid "আসা"
+msgstr "In"
+
+#: classes/class-tmr-accounts-report.php:259
+#: classes/class-tmr-accounts-report.php:279
+#: classes/class-tmr-accounts-report.php:294
+#: classes/class-tmr-accounts-report.php:323
+#: classes/class-tmr-dashboard-panel.php:152
+#: classes/class-tmr-export.php:299
+msgid "যাওয়া"
+msgstr "Out"
+
+#: classes/class-tmr-accounts-report.php:259
+#: classes/class-tmr-export.php:300
+msgid "সরানো"
+msgstr "Moved"
+
+#: classes/class-tmr-accounts-report.php:268
+msgid "সব মাধ্যম"
+msgstr "All accounts"
+
+#: classes/class-tmr-accounts-report.php:290
+#: classes/class-tmr-accounts-report.php:309
+#: classes/class-tmr-export.php:298
+msgid "বিবরণ"
+msgstr "Description"
+
+#: classes/class-tmr-accounts-report.php:291
+#: classes/class-tmr-accounts-report.php:317
+#: classes/class-tmr-accounts-report.php:471
+#: classes/class-tmr-accounts-report.php:482
+#: classes/class-tmr-export.php:298
+msgid "খাত"
+msgstr "Category"
+
+#: classes/class-tmr-accounts-report.php:292
+#: classes/class-tmr-accounts-report.php:318
+#: classes/class-tmr-export.php:299
+#: classes/class-tmr-export.php:348
+#: classes/class-tmr-readymade-panel.php:186
+#: classes/class-tmr-readymade-panel.php:211
+msgid "মাধ্যম"
+msgstr "Account"
+
+#: classes/class-tmr-accounts-report.php:300
+msgid "এই সময়ে কোনো লেনদেন নেই।"
+msgstr "No entries in this period."
+
+#: classes/class-tmr-accounts-report.php:328
+msgid "অগ্রিম বদলাতে অর্ডারটি এডিট করুন"
+msgstr "Edit the order to change its advance"
+
+#: classes/class-tmr-accounts-report.php:390
+msgid "অর্ডারের তারিখ ধরে মজুরি, কাপড়ের দাম, অগ্রিম আর এখনকার বাকি।"
+msgstr "Making charge, fabric price, advance and current due, by order date."
+
+#: classes/class-tmr-accounts-report.php:461
+#: classes/class-tmr-panel-shell.php:461
+#: classes/class-tmr-readymade-panel.php:187
+#: classes/class-tmr-readymade-panel.php:212
+#: classes/class-tmr-staff-pay.php:482
+msgid "টাকা"
+msgstr "Amount"
+
+#: classes/class-tmr-accounts-report.php:476
+msgid "+ নতুন খাত"
+msgstr "+ New category"
+
+#: classes/class-tmr-accounts-report.php:478
+msgid "নতুন খাতের নাম"
+msgstr "New category name"
+
+#: classes/class-tmr-accounts-report.php:491
+#: classes/class-tmr-staff-pay.php:491
+msgid "কোথা থেকে দিলেন"
+msgstr "Paid from"
+
+#: classes/class-tmr-accounts-report.php:491
+msgid "কোথায় রাখলেন"
+msgstr "Received in"
+
+#: classes/class-tmr-accounts-report.php:491
+msgid "কোথা থেকে"
+msgstr "From"
+
+#: classes/class-tmr-accounts-report.php:495
+msgid "কোথায়"
+msgstr "To"
+
+#: classes/class-tmr-accounts-report.php:499
+msgid "বিবরণ / নোট"
+msgstr "Description / note"
+
+#: classes/class-tmr-accounts-report.php:524
+msgid "যেদিন থেকে খাতা ধরবেন, সেদিন সকালে কোথায় কত টাকা ছিল লিখুন। এর আগের তারিখের লেনদেন ব্যালেন্সে ধরা হবে না।"
+msgstr "Enter how much money was in each account on the morning the cash book starts. Entries dated before that day are not counted in the balances."
+
+#: classes/class-tmr-accounts-report.php:526
+msgid "খাতা শুরুর তারিখ"
+msgstr "Cash book start date"
+
+#: classes/class-tmr-accounts-report.php:569
+msgid "অজানা ধরন।"
+msgstr "Unknown type."
+
+#: classes/class-tmr-accounts-report.php:588
+msgid "নতুন খাতের নাম লিখুন।"
+msgstr "Enter a name for the new category."
+
+#: classes/class-tmr-accounts-report.php:602
+msgid "একই জায়গায় টাকা সরানো যায় না — আলাদা মাধ্যম বেছে নিন।"
+msgstr "Money can't be moved to the same account — choose a different one."
+
+#. translators: 1: from method, 2: to method
+#: classes/class-tmr-accounts-report.php:607
+#, php-format
+msgid "%1$s থেকে %2$s"
+msgstr "%1$s to %2$s"
+
+#: classes/class-tmr-accounts-report.php:627
+#: classes/class-tmr-readymade-panel.php:659
+#: classes/class-tmr-staff-pay.php:618
+msgid "এন্ট্রিটি পাওয়া যায়নি।"
+msgstr "Entry not found."
+
+#: classes/class-tmr-accounts-report.php:630
+msgid "অগ্রিম বদলাতে বা মুছতে অর্ডারটি এডিট করুন।"
+msgstr "Edit the order to change or remove its advance."
+
+#: classes/class-tmr-categories-panel.php:116
+#: classes/class-tmr-dress-panel.php:103
+msgid "সেলাইয়ের মজুরি (প্রতি পিস)"
+msgstr "Sewing wage (per piece)"
+
+#: classes/class-tmr-categories-panel.php:120
+#: classes/class-tmr-dress-panel.php:107
+msgid "কাটিংয়ের মজুরি (প্রতি পিস)"
+msgstr "Cutting wage (per piece)"
+
+#: classes/class-tmr-categories-panel.php:124
+msgid "শুধু সেই অর্ডারে কাজে লাগে যেখানে এই টাইপের নিচে আলাদা কোনো পোশাক নেই — পোশাক থাকলে সেই পোশাকের রেট ধরা হয়।"
+msgstr "Only used for order lines with no garment chosen under this type — when a garment is chosen, that garment's rate is used."
+
+#: classes/class-tmr-categories-panel.php:277
+#: classes/class-tmr-design-type-panel.php:295
+#: classes/class-tmr-dress-panel.php:303
+#: classes/class-tmr-dress-part-panel.php:262
+#: classes/class-tmr-measurement-fields-panel.php:266
+msgid "টেনে সাজান"
+msgstr "Drag to reorder"
+
+#. translators: %d: total matching customer count
+#: classes/class-tmr-customers-panel.php:120
+#, php-format
+msgid "মোট %d জন কাস্টমার পাওয়া গেছে"
+msgstr "%d customers found"
+
+#: classes/class-tmr-customers-panel.php:158
+msgid "প্রতি পেজে"
+msgstr "Per page"
+
+#: classes/class-tmr-customers-panel.php:330
+msgid "তালিকায় ফিরুন"
+msgstr "Back to list"
+
+#: classes/class-tmr-customers-panel.php:386
+msgid "অর্ডার হিস্টরি"
+msgstr "Order history"
+
+#: classes/class-tmr-customers-panel.php:387
+msgid "টি অর্ডার"
+msgstr " orders"
+
+#: classes/class-tmr-customers-panel.php:406
+msgid "এই কাস্টমারের কোনো অর্ডার নেই।"
+msgstr "This customer has no orders."
+
+#: classes/class-tmr-customers-panel.php:700
+msgid "প্রথম পেজ"
+msgstr "First page"
+
+#: classes/class-tmr-customers-panel.php:701
+msgid "আগের পেজ"
+msgstr "Previous page"
+
+#: classes/class-tmr-customers-panel.php:715
+msgid "পরের পেজ"
+msgstr "Next page"
+
+#: classes/class-tmr-customers-panel.php:716
+msgid "শেষ পেজ"
+msgstr "Last page"
+
+#: classes/class-tmr-customers-panel.php:721
+msgid "পেজ নং"
+msgstr "Page"
+
+#: classes/class-tmr-dashboard-panel.php:150
+msgid "আজকের টাকা"
+msgstr "Today's money"
+
+#: classes/class-tmr-dashboard-panel.php:153
+#: classes/class-tmr-export.php:297
+msgid "খাতা"
+msgstr "Cash book"
+
+#. translators: %d: number of product sizes running low
+#: classes/class-tmr-dashboard-panel.php:159
+#, php-format
+msgid "রেডিমেডের %d সাইজের স্টক কম"
+msgid_plural "রেডিমেডের %d সাইজের স্টক কম"
+msgstr[0] "%d readymade size is running low"
+msgstr[1] "%d readymade sizes are running low"
+
+#: classes/class-tmr-dashboard-panel.php:167
+#: classes/class-tmr-readymade-panel.php:43
+msgid "স্টক"
+msgstr "Stock"
+
+#: classes/class-tmr-dress-panel.php:111
+msgid "অর্ডার রেডি হলে পিস রেটের কারিগর ও কাটিং মাস্টারের নামে এই হারে মজুরি জমা হবে। খালি রাখলে মজুরি জমা হবে না।"
+msgstr "When an order is ready, piece-rate tailors and cutters are credited at these rates. Leave empty for no wage."
+
+#: classes/class-tmr-export.php:28
+#: classes/class-tmr-orders-panel.php:220
+msgid "Excel"
+msgstr "Excel"
+
+#: classes/class-tmr-export.php:41
+#: classes/class-tmr-export.php:404
+msgid "এই সার্ভারে Excel ফাইল বানানো যাচ্ছে না (PHP ZipArchive নেই)। হোস্টিংয়ে PHP zip এক্সটেনশন চালু করতে বলুন।"
+msgstr "This server can't create Excel files (PHP ZipArchive is missing). Ask your hosting to enable the PHP zip extension."
+
+#: classes/class-tmr-export.php:91
+msgid "অজানা এক্সপোর্ট।"
+msgstr "Unknown export."
+
+#: classes/class-tmr-export.php:156
+msgid "হ্যাঁ"
+msgstr "Yes"
+
+#: classes/class-tmr-export.php:165
+msgid "অগ্রিমের মাধ্যম"
+msgstr "Advance account"
+
+#: classes/class-tmr-export.php:165
+#: classes/class-tmr-orders-panel.php:727
+#: classes/class-tmr-orders-panel.php:2304
+#: templates/print-full.php:91
+#: templates/print-receipt.php:68
+msgid "পরে জমা"
+msgstr "Paid later"
+
+#: classes/class-tmr-export.php:225
+msgid "মাপ ও ডিজাইন"
+msgstr "Measurements & designs"
+
+#: classes/class-tmr-export.php:275
+#: classes/class-tmr-export.php:374
+#: classes/class-tmr-staff-pay.php:416
+#: classes/class-tmr-staff-pay.php:446
+msgid "মোট বাকি"
+msgstr "Total due"
+
+#: classes/class-tmr-export.php:298
+#: classes/class-tmr-export.php:316
+#: classes/class-tmr-export.php:373
+#: classes/class-tmr-readymade-panel.php:255
+#: classes/class-tmr-staff-pay.php:412
+#: classes/class-tmr-staff-pay.php:432
+msgid "ধরন"
+msgstr "Type"
+
+#: classes/class-tmr-export.php:299
+msgid "যেখানে সরানো"
+msgstr "Moved to"
+
+#: classes/class-tmr-export.php:300
+#: classes/class-tmr-panel-shell.php:464
+#: classes/class-tmr-readymade-panel.php:184
+#: classes/class-tmr-readymade-panel.php:209
+#: classes/class-tmr-staff-pay.php:495
+msgid "নোট"
+msgstr "Note"
+
+#: classes/class-tmr-export.php:315
+msgid "রেডিমেড স্টক"
+msgstr "Readymade stock"
+
+#: classes/class-tmr-export.php:316
+#: classes/class-tmr-readymade-panel.php:82
+#: classes/class-tmr-readymade-panel.php:93
+#: classes/class-tmr-readymade-panel.php:109
+msgid "প্রোডাক্ট"
+msgstr "Product"
+
+#: classes/class-tmr-export.php:316
+#: classes/class-tmr-export.php:347
+#: classes/class-tmr-panel-shell.php:443
+#: templates/print-sale.php:48
+msgid "সাইজ"
+msgstr "Size"
+
+#: classes/class-tmr-export.php:316
+#: classes/class-tmr-export.php:347
+#: classes/class-tmr-panel-shell.php:444
+#: templates/print-sale.php:49
+msgid "সংখ্যা"
+msgstr "Qty"
+
+#: classes/class-tmr-export.php:317
+#: classes/class-tmr-readymade-panel.php:96
+#: classes/class-tmr-readymade-panel.php:123
+msgid "কেনা দাম"
+msgstr "Buying price"
+
+#: classes/class-tmr-export.php:317
+#: classes/class-tmr-readymade-panel.php:97
+#: classes/class-tmr-readymade-panel.php:124
+msgid "বিক্রি দাম"
+msgstr "Selling price"
+
+#: classes/class-tmr-export.php:317
+msgid "স্টকের দাম"
+msgstr "Stock value"
+
+#: classes/class-tmr-export.php:317
+#: classes/class-tmr-export.php:389
+msgid "অবস্থা"
+msgstr "Status"
+
+#: classes/class-tmr-export.php:346
+#: classes/class-tmr-readymade-panel.php:182
+#: classes/class-tmr-readymade-panel.php:207
+#: templates/print-sale.php:38
+msgid "বিক্রি নং"
+msgstr "Sale no."
+
+#: classes/class-tmr-export.php:347
+#: classes/class-tmr-readymade-panel.php:185
+#: classes/class-tmr-readymade-panel.php:210
+#: templates/print-sale.php:47
+msgid "আইটেম"
+msgstr "Item"
+
+#: classes/class-tmr-export.php:347
+#: classes/class-tmr-panel-shell.php:445
+#: templates/print-sale.php:50
+msgid "দাম"
+msgstr "Price"
+
+#: classes/class-tmr-export.php:348
+msgid "লাইন মোট"
+msgstr "Line total"
+
+#: classes/class-tmr-export.php:348
+#: classes/class-tmr-readymade-panel.php:368
+#: templates/print-sale.php:70
+msgid "ছাড়"
+msgstr "Discount"
+
+#: classes/class-tmr-export.php:348
+msgid "বিক্রি মোট"
+msgstr "Sale total"
+
+#: classes/class-tmr-export.php:359
+#: classes/class-tmr-export.php:373
+#: classes/class-tmr-export.php:384
+#: classes/class-tmr-export.php:389
+#: classes/class-tmr-staff-panel.php:108
+#: classes/class-tmr-staff-panel.php:111
+msgid "মাসিক বেতন"
+msgstr "Monthly salary"
+
+#: classes/class-tmr-export.php:359
+#: classes/class-tmr-export.php:384
+#: classes/class-tmr-staff-pay.php:440
+msgid "পিস রেট"
+msgstr "Piece rate"
+
+#. translators: %s: month and year
+#: classes/class-tmr-export.php:370
+#, php-format
+msgid "বেতন-মজুরি %s"
+msgstr "Pay %s"
+
+#: classes/class-tmr-export.php:373
+#: classes/class-tmr-staff-pay.php:413
+#: classes/class-tmr-staff-pay.php:443
+msgid "এই মাসের পাওনা"
+msgstr "Earned this month"
+
+#: classes/class-tmr-export.php:374
+#: classes/class-tmr-panel-shell.php:452
+#: classes/class-tmr-staff-pay.php:414
+#: classes/class-tmr-staff-pay.php:444
+msgid "দেওয়া হয়েছে"
+msgstr "Paid"
+
+#: classes/class-tmr-export.php:374
+#: classes/class-tmr-staff-pay.php:415
+#: classes/class-tmr-staff-pay.php:445
+msgid "এই মাসের বাকি"
+msgstr "Due this month"
+
+#: classes/class-tmr-export.php:389
+#: classes/class-tmr-staff-panel.php:105
+msgid "পারিশ্রমিক"
+msgstr "Pay type"
+
+#: classes/class-tmr-export.php:399
+msgid "ডেটা ব্যাকআপ (Excel)"
+msgstr "Data backup (Excel)"
+
+#: classes/class-tmr-export.php:400
+msgid "এক ক্লিকে সব অর্ডার, প্রতিটি অর্ডারের মাপ ও ডিজাইন, কাস্টমার, টাকার খাতা, রেডিমেড স্টক ও বিক্রি আর স্টাফের হিসাব — আলাদা আলাদা শিটে একটি Excel ফাইলে নেমে যাবে। মাসে অন্তত একবার নামিয়ে নিরাপদ জায়গায় রাখুন।"
+msgstr "One click downloads every order, each order's measurements and designs, customers, the cash book, readymade stock and sales, and staff pay — each on its own sheet in one Excel file. Download it at least once a month and keep it somewhere safe."
+
+#: classes/class-tmr-export.php:402
+msgid "সব ডেটা Excel-এ নামান"
+msgstr "Download all data to Excel"
+
+#: classes/class-tmr-measurement-fields-panel.php:80
+msgid "মাপের ছবি"
+msgstr "Measurement photo"
+
+#: classes/class-tmr-measurement-fields-panel.php:185
+msgid "মাপের ছবি নির্বাচন করুন"
+msgstr "Choose a measurement photo"
+
+#. translators: %s: order number
+#: classes/class-tmr-order-payments.php:62
+#, php-format
+msgid "অর্ডার #%s — অগ্রিম"
+msgstr "Order #%s — advance"
+
+#: classes/class-tmr-order-payments.php:223
+#: classes/class-tmr-staff-pay.php:587
+msgid "টাকার পরিমাণ লিখুন।"
+msgstr "Enter an amount."
+
+#. translators: %s: due amount
+#: classes/class-tmr-order-payments.php:228
+#, php-format
+msgid "বাকি আছে %s — এর বেশি জমা নেওয়া যাবে না।"
+msgstr "Only %s is due — you can't take more than that."
+
+#. translators: %s: order number
+#: classes/class-tmr-order-payments.php:256
+#, php-format
+msgid "অর্ডার #%s — টাকা জমা"
+msgstr "Order #%s — payment"
+
+#: classes/class-tmr-order-payments.php:277
+msgid "জমাটি পাওয়া যায়নি।"
+msgstr "Payment not found."
+
+#: classes/class-tmr-orders-panel.php:712
+msgid "অগ্রিম কোথায় নিলেন"
+msgstr "Advance received in"
+
+#: classes/class-tmr-panel-shell.php:58
+#: classes/class-tmr-product-post-type.php:28
+#: classes/class-tmr-readymade-panel.php:56
+msgid "রেডিমেড"
+msgstr "Readymade"
+
+#: classes/class-tmr-panel-shell.php:408
+msgid "বৃহঃ"
+msgstr "Thu"
+
+#: classes/class-tmr-panel-shell.php:426
+msgid "সংরক্ষণ হয়েছে"
+msgstr "Saved"
+
+#: classes/class-tmr-panel-shell.php:427
+msgid "মুছে ফেলা হয়েছে"
+msgstr "Deleted"
+
+#: classes/class-tmr-panel-shell.php:428
+msgid "কিছু একটা ভুল হয়েছে, আবার চেষ্টা করুন"
+msgstr "Something went wrong, please try again"
+
+#: classes/class-tmr-panel-shell.php:429
+msgid "এই লেনদেনটি মুছে ফেলবেন?"
+msgstr "Delete this entry?"
+
+#: classes/class-tmr-panel-shell.php:430
+msgid "এই প্রোডাক্টটি মুছে ফেলবেন?"
+msgstr "Delete this product?"
+
+#: classes/class-tmr-panel-shell.php:431
+msgid "টাকা জমার হিসাব"
+msgstr "Payments"
+
+#: classes/class-tmr-panel-shell.php:433
+msgid "টাকা জমা নিন"
+msgstr "Take payment"
+
+#: classes/class-tmr-panel-shell.php:434
+msgid "অগ্রিমের পরে এখনো কোনো টাকা জমা হয়নি"
+msgstr "No payments yet after the advance"
+
+#: classes/class-tmr-panel-shell.php:435
+msgid "সম্পূর্ণ পরিশোধিত"
+msgstr "Fully paid"
+
+#: classes/class-tmr-panel-shell.php:437
+msgid "অনলাইন পেমেন্ট লিংক"
+msgstr "Online payment link"
+
+#: classes/class-tmr-panel-shell.php:438
+msgid "কপি"
+msgstr "Copy"
+
+#: classes/class-tmr-panel-shell.php:439
+msgid "লিংক কপি হয়েছে"
+msgstr "Link copied"
+
+#: classes/class-tmr-panel-shell.php:440
+msgid "WhatsApp-এ পাঠান"
+msgstr "Send on WhatsApp"
+
+#: classes/class-tmr-panel-shell.php:441
+msgid "আপনার অর্ডারের বাকি টাকা অনলাইনে পরিশোধ করতে এই লিংকে যান:"
+msgstr "Pay the balance of your order online at this link:"
+
+#: classes/class-tmr-panel-shell.php:446
+msgid "স্টকে"
+msgstr "In stock"
+
+#: classes/class-tmr-panel-shell.php:447
+msgid "প্রোডাক্ট বাছুন"
+msgstr "Choose a product"
+
+#: classes/class-tmr-panel-shell.php:448
+msgid "খুঁজুন…"
+msgstr "Search…"
+
+#: classes/class-tmr-panel-shell.php:449
+msgid "কোনো প্রোডাক্ট পাওয়া যায়নি"
+msgstr "No products found"
+
+#: classes/class-tmr-panel-shell.php:450
+msgid "স্টক নেই"
+msgstr "Out of stock"
+
+#: classes/class-tmr-panel-shell.php:451
+msgid "যেমন 40"
+msgstr "e.g. 40"
+
+#: classes/class-tmr-panel-shell.php:453
+msgid "পাওনা"
+msgstr "Earned"
+
+#: classes/class-tmr-panel-shell.php:454
+msgid "এই মাসে কোনো কাজ নেই"
+msgstr "No work this month"
+
+#: classes/class-tmr-panel-shell.php:455
+msgid "এই মাসে কোনো টাকা দেওয়া হয়নি"
+msgstr "Nothing paid this month"
+
+#: classes/class-tmr-panel-shell.php:457
+msgid "পিস"
+msgstr "pcs"
+
+#: classes/class-tmr-panel-shell.php:458
+#: classes/class-tmr-staff-pay.php:327
+msgid "সেলাই"
+msgstr "Sewing"
+
+#: classes/class-tmr-panel-shell.php:459
+#: classes/class-tmr-staff-pay.php:327
+msgid "কাটিং"
+msgstr "Cutting"
+
+#: classes/class-tmr-panel-shell.php:463
+#: classes/class-tmr-readymade-panel.php:377
+msgid "টাকা কোথায় নিলেন"
+msgstr "Received in"
+
+#: classes/class-tmr-panel-shell.php:466
+msgid "টাকা জমা হয়েছে"
+msgstr "Payment recorded"
+
+#: classes/class-tmr-panel-shell.php:467
+#, php-format
+msgid "অর্ডার #%s — টাকা জমা নিন"
+msgstr "Order #%s — take payment"
+
+#: classes/class-tmr-panel-shell.php:468
+#: classes/class-tmr-portpos.php:469
+msgid "এখন বাকি"
+msgstr "Due now"
+
+#: classes/class-tmr-panel-shell.php:469
+msgid "খরচ লিখুন"
+msgstr "Add expense"
+
+#: classes/class-tmr-panel-shell.php:470
+msgid "অন্য আয় লিখুন"
+msgstr "Add other income"
+
+#: classes/class-tmr-panel-shell.php:471
+msgid "এক মাধ্যম থেকে আরেক মাধ্যমে টাকা সরান"
+msgstr "Move money between accounts"
+
+#: classes/class-tmr-panel-shell.php:472
+#: classes/class-tmr-readymade-panel.php:243
+msgid "নতুন প্রোডাক্ট"
+msgstr "New product"
+
+#: classes/class-tmr-panel-shell.php:473
+msgid "প্রোডাক্ট এডিট"
+msgstr "Edit product"
+
+#: classes/class-tmr-panel-shell.php:474
+#, php-format
+msgid "বিক্রি #%s সেভ হয়েছে"
+msgstr "Sale #%s saved"
+
+#: classes/class-tmr-panel-shell.php:475
+msgid "রসিদ প্রিন্ট করুন"
+msgstr "Print receipt"
+
+#: classes/class-tmr-panel-shell.php:476
+msgid "আরেকটি বিক্রি"
+msgstr "Another sale"
+
+#: classes/class-tmr-panel-shell.php:478
+msgid "প্রতিটি আইটেমে প্রোডাক্ট আর সাইজ বাছুন।"
+msgstr "Choose a product and size for every item."
+
+#: classes/class-tmr-panel-shell.php:479
+msgid "টাকা দেওয়া লেখা হয়েছে"
+msgstr "Payment recorded"
+
+#: classes/class-tmr-panel-shell.php:480
+msgid "যে কাজের মজুরি"
+msgstr "Work credited"
+
+#: classes/class-tmr-panel-shell.php:481
+msgid "রেট"
+msgstr "Rate"
+
+#: classes/class-tmr-panel-shell.php:483
+msgid "কাজ"
+msgstr "Work"
+
+#: classes/class-tmr-panel-shell.php:484
+#: classes/class-tmr-staff-pay.php:552
+msgid "বেতন"
+msgstr "Salary"
+
+#: classes/class-tmr-panel-shell.php:487
+msgid "সব মাস মিলিয়ে বাকি"
+msgstr "Due across all months"
+
+#: classes/class-tmr-panel-shell.php:488
+msgid "যে টাকা দেওয়া হয়েছে"
+msgstr "Payments made"
+
+#: classes/class-tmr-portpos.php:407
+#: classes/class-tmr-portpos.php:454
+msgid "লিংকটি সঠিক নয়"
+msgstr "Invalid link"
+
+#: classes/class-tmr-portpos.php:407
+#: classes/class-tmr-portpos.php:454
+msgid "এই পেমেন্ট লিংকটি খুঁজে পাওয়া যায়নি। দোকানে যোগাযোগ করুন।"
+msgstr "This payment link wasn't found. Please contact the shop."
+
+#: classes/class-tmr-portpos.php:414
+msgid "পরিশোধিত"
+msgstr "Paid"
+
+#: classes/class-tmr-portpos.php:414
+msgid "এই অর্ডারের কোনো টাকা বাকি নেই। ধন্যবাদ!"
+msgstr "Nothing is due on this order. Thank you!"
+
+#: classes/class-tmr-portpos.php:417
+msgid "অনলাইন পেমেন্ট বন্ধ"
+msgstr "Online payment is off"
+
+#: classes/class-tmr-portpos.php:417
+msgid "এই মুহূর্তে অনলাইনে টাকা নেওয়া হচ্ছে না। দোকানে যোগাযোগ করুন।"
+msgstr "Online payments aren't being taken right now. Please contact the shop."
+
+#. translators: %s: amount
+#: classes/class-tmr-portpos.php:424
+#, php-format
+msgid "%s পরিশোধ করুন"
+msgstr "Pay %s"
+
+#: classes/class-tmr-portpos.php:427
+msgid "অনলাইনে পেমেন্ট"
+msgstr "Online payment"
+
+#: classes/class-tmr-portpos.php:430
+msgid "PortPOS-এর নিরাপদ পেমেন্ট পেজে যাবেন — সেখানে আপনার সুবিধামতো মাধ্যমে টাকা দিতে পারবেন।"
+msgstr "You'll go to PortPOS's secure payment page, where you can pay the way that suits you."
+
+#: classes/class-tmr-portpos.php:443
+msgid "পেমেন্ট শুরু করা যায়নি"
+msgstr "Couldn't start the payment"
+
+#: classes/class-tmr-portpos.php:443
+msgid "এই মুহূর্তে পেমেন্ট পেজ খোলা যাচ্ছে না। একটু পরে আবার চেষ্টা করুন, অথবা দোকানে যোগাযোগ করুন।"
+msgstr "The payment page can't be opened right now. Please try again shortly, or contact the shop."
+
+#: classes/class-tmr-portpos.php:468
+msgid "ধন্যবাদ! আপনার পেমেন্ট পাওয়া গেছে।"
+msgstr "Thank you! Your payment has been received."
+
+#: classes/class-tmr-portpos.php:470
+msgid "পেমেন্ট সফল"
+msgstr "Payment successful"
+
+#: classes/class-tmr-portpos.php:473
+msgid "পেমেন্ট নিশ্চিত হয়নি"
+msgstr "Payment not confirmed"
+
+#: classes/class-tmr-portpos.php:474
+msgid "আপনার পেমেন্ট এখনো নিশ্চিত হয়নি। টাকা কেটে থাকলে কয়েক মিনিটের মধ্যে নিজে থেকেই জমা হয়ে যাবে — না হলে দোকানে যোগাযোগ করুন।"
+msgstr "Your payment isn't confirmed yet. If money was taken, it will be recorded automatically within a few minutes — otherwise please contact the shop."
+
+#: classes/class-tmr-portpos.php:475
+msgid "আবার চেষ্টা করুন"
+msgstr "Try again"
+
+#. translators: %s: order number
+#: classes/class-tmr-portpos.php:484
+#, php-format
+msgid "অর্ডার #%s"
+msgstr "Order #%s"
+
+#: classes/class-tmr-portpos.php:575
+msgid "চালু করতে App Key আর Secret Key দুটোই লাগবে।"
+msgstr "Both the App Key and the Secret Key are needed to turn this on."
+
+#: classes/class-tmr-portpos.php:594
+msgid "অনলাইন পেমেন্ট (PortPOS)"
+msgstr "Online payment (PortPOS)"
+
+#: classes/class-tmr-portpos.php:597
+msgid "চালু থাকলে প্রতিটি অর্ডারের একটি পেমেন্ট লিংক থাকবে — কাস্টমারকে WhatsApp বা SMS-এ পাঠালে তিনি অনলাইনে বাকি টাকা দিতে পারবেন, আর টাকাটা নিজে থেকেই অর্ডারে জমা হবে। টাকা যাবে আপনার নিজের PortPOS অ্যাকাউন্টে।"
+msgstr "When on, every order gets a payment link — send it to the customer on WhatsApp or SMS and they can pay the balance online, and the payment is recorded on the order automatically. The money goes to your own PortPOS account."
+
+#: classes/class-tmr-portpos.php:603
+msgid "অনলাইন পেমেন্ট চালু"
+msgstr "Online payment on"
+
+#: classes/class-tmr-portpos.php:607
+msgid "মোড"
+msgstr "Mode"
+
+#: classes/class-tmr-portpos.php:609
+msgid "Sandbox (পরীক্ষা)"
+msgstr "Sandbox (testing)"
+
+#: classes/class-tmr-portpos.php:610
+msgid "Live (আসল টাকা)"
+msgstr "Live (real money)"
+
+#: classes/class-tmr-portpos.php:615
+msgid "App Key"
+msgstr "App Key"
+
+#: classes/class-tmr-portpos.php:619
+msgid "Secret Key"
+msgstr "Secret Key"
+
+#. translators: 1: sandbox merchant panel URL, 2: live merchant panel URL
+#: classes/class-tmr-portpos.php:626
+#, php-format
+msgid "Key পাবেন PortPOS মার্চেন্ট প্যানেলে: পরীক্ষার জন্য %1$s, আসলের জন্য %2$s।"
+msgstr "Get your keys from the PortPOS merchant panel: %1$s for testing, %2$s for live."
+
+#: classes/class-tmr-portpos.php:633
+msgid "শহর"
+msgstr "City"
+
+#: classes/class-tmr-portpos.php:637
+msgid "পোস্ট কোড"
+msgstr "Post code"
+
+#: classes/class-tmr-portpos.php:642
+msgid "রসিদের ইমেইল"
+msgstr "Receipt email"
+
+#: classes/class-tmr-portpos.php:644
+msgid "PortPOS প্রতিটি পেমেন্টে একটি ইমেইল ঠিকানা চায়। কাস্টমারের ইমেইল রাখা হয় না, তাই দোকানের এই ঠিকানা আর দোকানের ঠিকানা ব্যবহার হবে।"
+msgstr "PortPOS needs an email address for every payment. Customer emails aren't kept, so this shop email and the shop address are used."
+
+#. translators: 1: date and time, 2: error text from PortPOS
+#: classes/class-tmr-portpos.php:650
+#, php-format
+msgid "শেষ সমস্যা (%1$s): %2$s — App Key, Secret Key আর মোড ঠিক আছে কিনা দেখুন।"
+msgstr "Last problem (%1$s): %2$s — check the App Key, Secret Key and mode."
+
+#: classes/class-tmr-readymade-panel.php:44
+msgid "বিক্রি"
+msgstr "Sales"
+
+#: classes/class-tmr-readymade-panel.php:45
+msgid "মাল কেনা"
+msgstr "Purchases"
+
+#: classes/class-tmr-readymade-panel.php:53
+msgid "+ নতুন প্রোডাক্ট"
+msgstr "+ New product"
+
+#: classes/class-tmr-readymade-panel.php:54
+msgid "+ বিক্রি করুন"
+msgstr "+ New sale"
+
+#: classes/class-tmr-readymade-panel.php:56
+msgid "রেডিমেড জুব্বা-পাঞ্জাবির স্টক, কেনা আর বিক্রি — সাইজ অনুযায়ী।"
+msgstr "Readymade jubba and panjabi stock, purchases and sales — by size."
+
+#: classes/class-tmr-readymade-panel.php:83
+msgid "স্টকে মোট পিস"
+msgstr "Pieces in stock"
+
+#: classes/class-tmr-readymade-panel.php:84
+msgid "স্টকের দাম (কেনা দামে)"
+msgstr "Stock value (at cost)"
+
+#: classes/class-tmr-readymade-panel.php:94
+#: classes/class-tmr-readymade-panel.php:114
+msgid "সাইজ অনুযায়ী স্টক"
+msgstr "Stock by size"
+
+#: classes/class-tmr-readymade-panel.php:103
+msgid "এখনো কোনো রেডিমেড প্রোডাক্ট নেই। \"+ নতুন প্রোডাক্ট\" চাপুন।"
+msgstr "No readymade products yet. Press \"+ New product\"."
+
+#: classes/class-tmr-readymade-panel.php:126
+msgid "+ স্টক"
+msgstr "+ Stock"
+
+#: classes/class-tmr-readymade-panel.php:166
+msgid "মোট বিক্রি"
+msgstr "Total sales"
+
+#: classes/class-tmr-readymade-panel.php:169
+msgid "মোট কেনা"
+msgstr "Total bought"
+
+#: classes/class-tmr-readymade-panel.php:193
+msgid "এই মাসে কোনো বিক্রি নেই।"
+msgstr "No sales this month."
+
+#: classes/class-tmr-readymade-panel.php:193
+msgid "এই মাসে কোনো মাল কেনা হয়নি।"
+msgstr "No purchases this month."
+
+#: classes/class-tmr-readymade-panel.php:215
+msgid "রসিদ প্রিন্ট"
+msgstr "Print receipt"
+
+#: classes/class-tmr-readymade-panel.php:237
+msgid "পাঞ্জাবি"
+msgstr "Panjabi"
+
+#: classes/class-tmr-readymade-panel.php:237
+msgid "জুব্বা"
+msgstr "Jubba"
+
+#: classes/class-tmr-readymade-panel.php:237
+msgid "পায়জামা"
+msgstr "Pyjama"
+
+#: classes/class-tmr-readymade-panel.php:237
+msgid "টুপি"
+msgstr "Cap"
+
+#: classes/class-tmr-readymade-panel.php:251
+msgid "প্রোডাক্টের নাম"
+msgstr "Product name"
+
+#: classes/class-tmr-readymade-panel.php:252
+msgid "যেমন: সাদা সুতি পাঞ্জাবি"
+msgstr "e.g. White cotton panjabi"
+
+#: classes/class-tmr-readymade-panel.php:266
+#: classes/class-tmr-readymade-panel.php:320
+msgid "কেনা দাম (প্রতি পিস)"
+msgstr "Buying price (per piece)"
+
+#: classes/class-tmr-readymade-panel.php:270
+msgid "বিক্রি দাম (প্রতি পিস)"
+msgstr "Selling price (per piece)"
+
+#: classes/class-tmr-readymade-panel.php:276
+msgid "সাইজ ও স্টক"
+msgstr "Sizes & stock"
+
+#: classes/class-tmr-readymade-panel.php:278
+msgid "৩৬–৪৬"
+msgstr "36–46"
+
+#: classes/class-tmr-readymade-panel.php:279
+msgid "S–XXL"
+msgstr "S–XXL"
+
+#: classes/class-tmr-readymade-panel.php:283
+msgid "+ সাইজ যোগ করুন"
+msgstr "+ Add size"
+
+#: classes/class-tmr-readymade-panel.php:284
+msgid "এখানে লেখা সংখ্যাই এখনকার স্টক — নতুন মাল কিনলে \"+ স্টক\" দিয়ে যোগ করুন, তাহলে খরচও খাতায় উঠবে।"
+msgstr "These numbers are the current stock — when you buy new pieces, add them with \"+ Stock\" so the cost goes into the cash book too."
+
+#: classes/class-tmr-readymade-panel.php:287
+msgid "কম স্টকের সতর্কতা (পিস)"
+msgstr "Low-stock alert (pieces)"
+
+#: classes/class-tmr-readymade-panel.php:306
+msgid "স্টক যোগ করুন (মাল কেনা)"
+msgstr "Add stock (purchase)"
+
+#: classes/class-tmr-readymade-panel.php:314
+msgid "কোন সাইজ কয়টা এল"
+msgstr "Pieces received per size"
+
+#: classes/class-tmr-readymade-panel.php:316
+msgid "+ নতুন সাইজ"
+msgstr "+ New size"
+
+#: classes/class-tmr-readymade-panel.php:329
+msgid "টাকা কোথা থেকে দিলেন"
+msgstr "Paid from"
+
+#: classes/class-tmr-readymade-panel.php:333
+msgid "কার কাছ থেকে / নোট"
+msgstr "Supplier / note"
+
+#: classes/class-tmr-readymade-panel.php:339
+msgid "স্টক যোগ করুন"
+msgstr "Add stock"
+
+#: classes/class-tmr-readymade-panel.php:354
+msgid "+ আরেকটি আইটেম"
+msgstr "+ Another item"
+
+#: classes/class-tmr-readymade-panel.php:358
+msgid "কাস্টমারের নাম"
+msgstr "Customer name"
+
+#: classes/class-tmr-readymade-panel.php:383
+msgid "বিক্রি সেভ করুন"
+msgstr "Save sale"
+
+#: classes/class-tmr-readymade-panel.php:446
+#: classes/class-tmr-readymade-panel.php:461
+#: classes/class-tmr-readymade-panel.php:493
+#: classes/class-tmr-readymade-panel.php:507
+msgid "প্রোডাক্ট পাওয়া যায়নি।"
+msgstr "Product not found."
+
+#: classes/class-tmr-readymade-panel.php:458
+msgid "প্রোডাক্টের নাম আবশ্যক।"
+msgstr "Product name is required."
+
+#: classes/class-tmr-readymade-panel.php:515
+msgid "কমপক্ষে একটি সাইজের সংখ্যা লিখুন।"
+msgstr "Enter a quantity for at least one size."
+
+#: classes/class-tmr-readymade-panel.php:518
+msgid "কেনা দাম লিখুন।"
+msgstr "Enter the buying price."
+
+#. translators: 1: product name, 2: number of pieces
+#: classes/class-tmr-readymade-panel.php:534
+#, php-format
+msgid "%1$s — %2$d পিস কেনা"
+msgstr "%1$s — %2$d pieces bought"
+
+#: classes/class-tmr-readymade-panel.php:558
+msgid "কমপক্ষে একটি আইটেম যোগ করুন।"
+msgstr "Add at least one item."
+
+#: classes/class-tmr-readymade-panel.php:571
+msgid "প্রতিটি আইটেমে প্রোডাক্ট, সাইজ আর সংখ্যা দিন।"
+msgstr "Give a product, size and quantity for every item."
+
+#. translators: 1: product name, 2: size, 3: pieces in stock
+#: classes/class-tmr-readymade-panel.php:581
+#, php-format
+msgid "%1$s (সাইজ %2$s) স্টকে আছে মাত্র %3$d পিস।"
+msgstr "Only %3$d pieces of %1$s (size %2$s) in stock."
+
+#: classes/class-tmr-readymade-panel.php:608
+msgid "মোট টাকা শূন্যের বেশি হতে হবে।"
+msgstr "The total must be more than zero."
+
+#. translators: %d: sale number
+#: classes/class-tmr-readymade-panel.php:621
+#, php-format
+msgid "রেডিমেড বিক্রি #%d"
+msgstr "Readymade sale #%d"
+
+#: classes/class-tmr-readymade-panel.php:693
+msgid "বিক্রিটি পাওয়া যায়নি।"
+msgstr "Sale not found."
+
+#: classes/class-tmr-settings-page.php:68
+msgid "অর্ডার খসড়া সংরক্ষণ"
+msgstr "Save order drafts"
+
+#: classes/class-tmr-settings-page.php:70
+msgid "চালু থাকলে, নতুন অর্ডার ফর্মে যা লেখা হচ্ছে তা এই ডিভাইসেই সাথে সাথে সংরক্ষিত হয় — অন্য পেজে গিয়ে ফিরে এলেও ফর্মের ডেটা থেকে যায়। বন্ধ থাকলে প্রতিবার ফাঁকা ফর্ম দেখাবে।"
+msgstr "When on, whatever is typed in the new order form is saved on this device as you go — leaving the page and coming back keeps it. When off, the form starts empty every time."
+
+#: classes/class-tmr-settings-page.php:73
+msgid "সাপ্তাহিক বন্ধের দিন"
+msgstr "Weekly closed days"
+
+#: classes/class-tmr-settings-page.php:82
+msgid "এই দিন(গুলো)-এ দোকান বন্ধ থাকে — ডেলিভারি তারিখ হিসেবে বাছাই করা যাবে না, আর স্বয়ংক্রিয়ভাবে বসানো ডেলিভারি তারিখও এই দিন এড়িয়ে পরের দিনে বসবে।"
+msgstr "The shop is closed on these days — they can't be picked as a delivery date, and an automatic delivery date skips to the next open day."
+
+#: classes/class-tmr-settings-page.php:85
+msgid "বিশেষ ছুটির দিন"
+msgstr "Special holidays"
+
+#: classes/class-tmr-settings-page.php:93
+msgid "+ যোগ করুন"
+msgstr "+ Add"
+
+#: classes/class-tmr-settings-page.php:101
+msgid "নির্দিষ্ট কোনো তারিখে দোকান বন্ধ থাকলে (ঈদ বা অন্য কোনো ছুটি) এখানে যোগ করুন — সাপ্তাহিক বন্ধের দিনের মতোই এই তারিখগুলোও ডেলিভারির জন্য বাছাই করা যাবে না।"
+msgstr "Add dates when the shop is closed (Eid or other holidays) — like the weekly closed days, they can't be picked for delivery."
+
+#: classes/class-tmr-sms.php:786
+msgid "({payment_link} শুধু অনলাইন পেমেন্ট চালু থাকলে কাজ করে)"
+msgstr "({payment_link} only works when online payment is on)"
+
+#: classes/class-tmr-staff-panel.php:48
+msgid "স্টাফ তালিকা"
+msgstr "Staff list"
+
+#: classes/class-tmr-staff-panel.php:49
+#: classes/class-tmr-staff-panel.php:53
+msgid "বেতন ও মজুরি"
+msgstr "Salary & wages"
+
+#: classes/class-tmr-staff-panel.php:53
+msgid "কার কত পাওনা, কত দেওয়া হয়েছে আর কত বাকি — মাস ধরে।"
+msgstr "What each person earned, was paid and is still owed — by month."
+
+#: classes/class-tmr-staff-panel.php:107
+msgid "পিস প্রতি মজুরি"
+msgstr "Paid per piece"
+
+#: classes/class-tmr-staff-panel.php:114
+msgid "পিস রেট বসান \"পোশাক\" পাতায় — প্রতিটি পোশাকে সেলাই ও কাটিংয়ের রেট আলাদা।"
+msgstr "Set piece rates on the \"Garments\" page — each garment has its own sewing and cutting rate."
+
+#: classes/class-tmr-staff-pay.php:398
+msgid "আগের মাস"
+msgstr "Previous month"
+
+#: classes/class-tmr-staff-pay.php:400
+msgid "পরের মাস"
+msgstr "Next month"
+
+#: classes/class-tmr-staff-pay.php:402
+msgid "পিস রেটের স্টাফের মজুরি অর্ডার রেডি হলে নিজে থেকেই জমা হয়। রেট বসাতে হয় \"পোশাক\" পাতায়, প্রতিটি পোশাকে।"
+msgstr "Piece-rate wages are credited automatically when an order is ready. Rates are set on the \"Garments\" page, for each garment."
+
+#. translators: %s: monthly salary
+#: classes/class-tmr-staff-pay.php:436
+#, php-format
+msgid "মাসিক বেতন %s"
+msgstr "Monthly salary %s"
+
+#: classes/class-tmr-staff-pay.php:448
+msgid "বিস্তারিত"
+msgstr "Details"
+
+#: classes/class-tmr-staff-pay.php:449
+msgid "টাকা দিন"
+msgstr "Pay"
+
+#: classes/class-tmr-staff-pay.php:472
+msgid "স্টাফকে টাকা দিন"
+msgstr "Pay staff"
+
+#. translators: %s: month name and year
+#: classes/class-tmr-staff-pay.php:549
+#, php-format
+msgid "আপনার %s মাসের হিসাব"
+msgstr "Your account for %s"
+
+#: classes/class-tmr-staff-pay.php:553
+msgid "পেয়েছেন"
+msgstr "Received"
+
+#: classes/class-tmr-txn-post-type.php:45
+msgid "লেনদেন"
+msgstr "Entries"
+
+#: classes/class-tmr-txn-post-type.php:61
+msgid "ক্যাশ"
+msgstr "Cash"
+
+#: classes/class-tmr-txn-post-type.php:62
+msgid "বিকাশ"
+msgstr "bKash"
+
+#: classes/class-tmr-txn-post-type.php:63
+msgid "নগদ"
+msgstr "Nagad"
+
+#: classes/class-tmr-txn-post-type.php:64
+msgid "ব্যাংক"
+msgstr "Bank"
+
+#: classes/class-tmr-txn-post-type.php:65
+msgid "PortPOS (অনলাইন)"
+msgstr "PortPOS (online)"
+
+#: classes/class-tmr-txn-post-type.php:93
+msgid "জানা নেই"
+msgstr "Unknown"
+
+#: classes/class-tmr-txn-post-type.php:109
+msgid "দোকান ভাড়া"
+msgstr "Shop rent"
+
+#: classes/class-tmr-txn-post-type.php:110
+msgid "বিদ্যুৎ, গ্যাস ও পানি বিল"
+msgstr "Electricity, gas & water"
+
+#: classes/class-tmr-txn-post-type.php:111
+msgid "স্টাফের বেতন"
+msgstr "Staff salary"
+
+#: classes/class-tmr-txn-post-type.php:112
+msgid "কারিগরের মজুরি"
+msgstr "Tailor wages"
+
+#: classes/class-tmr-txn-post-type.php:113
+msgid "কাপড় ও মাল কেনা"
+msgstr "Fabric & materials"
+
+#: classes/class-tmr-txn-post-type.php:114
+msgid "রেডিমেড মাল কেনা"
+msgstr "Readymade stock purchase"
+
+#: classes/class-tmr-txn-post-type.php:115
+msgid "চা-নাস্তা"
+msgstr "Tea & snacks"
+
+#: classes/class-tmr-txn-post-type.php:116
+msgid "যাতায়াত ও ডেলিভারি"
+msgstr "Transport & delivery"
+
+#: classes/class-tmr-txn-post-type.php:117
+msgid "মেশিন ও মেরামত"
+msgstr "Machines & repairs"
+
+#: classes/class-tmr-txn-post-type.php:118
+msgid "মালিকের নেওয়া টাকা"
+msgstr "Owner withdrawal"
+
+#: classes/class-tmr-txn-post-type.php:119
+msgid "অন্যান্য খরচ"
+msgstr "Other expenses"
+
+#: classes/class-tmr-txn-post-type.php:152
+msgid "মালিকের দেওয়া টাকা"
+msgstr "Owner investment"
+
+#: classes/class-tmr-txn-post-type.php:196
+msgid "অর্ডারের অগ্রিম"
+msgstr "Order advance"
+
+#: classes/class-tmr-txn-post-type.php:197
+msgid "অর্ডারের টাকা জমা"
+msgstr "Order payment"
+
+#: classes/class-tmr-txn-post-type.php:201
+msgid "বেতন / মজুরি"
+msgstr "Salary / wage"
+
+#: classes/class-tmr-txn-post-type.php:202
+msgid "স্টক কেনা"
+msgstr "Stock purchase"
+
+#: classes/class-tmr-txn-post-type.php:203
+msgid "টাকা সরানো"
+msgstr "Money moved"
+
+#: classes/class-tmr-txn-post-type.php:230
+msgid "টাকার পরিমাণ শূন্যের বেশি হতে হবে।"
+msgstr "The amount must be more than zero."
+
+#: templates/print-sale.php:9
+msgid "বিক্রির রসিদ"
+msgstr "Sale receipt"
+
+#: templates/print-sale.php:72
+msgid "পরিশোধ"
+msgstr "Paid"

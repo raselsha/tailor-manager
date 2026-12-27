@@ -78,6 +78,8 @@ class TMR_My_Orders_Panel
         // order list/cards inside .tmr-scroll-wrap scroll, the stats + filter bar
         // (and the rest of the page) never do.
         ob_start();
+        // The karigor's own wage/salary for this month — only their own numbers.
+        TMR_Staff_Pay::render_my_wage_strip();
         ?>
         <div class="tmr-stats-grid tmr-stats-grid-compact">
             <div class="tmr-stat-card tmr-stat-card-amber">

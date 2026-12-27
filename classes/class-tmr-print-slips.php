@@ -132,6 +132,7 @@ class TMR_Print_Slips
             'cloth_price'   => get_post_meta($order_id, '_tmr_cloth_price', true),
             'total'         => get_post_meta($order_id, '_tmr_total', true),
             'advance'       => get_post_meta($order_id, '_tmr_advance', true),
+            'paid'          => (float) get_post_meta($order_id, '_tmr_paid', true),
             'due'           => get_post_meta($order_id, '_tmr_due', true),
             'items'         => $items,
         );

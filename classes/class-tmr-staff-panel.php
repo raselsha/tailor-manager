@@ -43,8 +43,21 @@ class TMR_Staff_Panel
             'order'          => 'ASC',
         ));
 
+        $tab = isset($_GET['tab']) && 'pay' === $_GET['tab'] ? 'pay' : 'list';
+        $tabs_html = '<div class="tmr-filters-bar"><div class="tmr-tabs-scroll"><div class="tmr-tabs">'
+            . '<a href="' . esc_url(admin_url('admin.php?page=tmr-staff')) . '" class="' . ('list' === $tab ? 'is-active' : '') . '">' . esc_html__('স্টাফ তালিকা', 'tailor-manager') . '</a>'
+            . '<a href="' . esc_url(admin_url('admin.php?page=tmr-staff&tab=pay')) . '" class="' . ('pay' === $tab ? 'is-active' : '') . '">' . esc_html__('বেতন ও মজুরি', 'tailor-manager') . '</a>'
+            . '</div></div></div>';
+
+        if ('pay' === $tab) {
+            TMR_Panel_Shell::header('staff', __('বেতন ও মজুরি', 'tailor-manager'), __('কার কত পাওনা, কত দেওয়া হয়েছে আর কত বাকি — মাস ধরে।', 'tailor-manager'), '', true, $tabs_html);
+            TMR_Staff_Pay::render_tab();
+            TMR_Panel_Shell::footer();
+            return;
+        }
+
         $header_right = '<a href="#" class="tmr-btn-add" id="tmr-add-staff">' . esc_html__('+ স্টাফ যোগ করুন', 'tailor-manager') . '</a>';
-        TMR_Panel_Shell::header('staff', __('স্টাফ', 'tailor-manager'), __('কাটিং মাস্টার ও সোয়িং অপারেটরদের তালিকা — অর্ডার নেওয়ার সময় এখান থেকেই বেছে নেওয়া যাবে।', 'tailor-manager'), $header_right, true);
+        TMR_Panel_Shell::header('staff', __('স্টাফ', 'tailor-manager'), __('কাটিং মাস্টার ও সোয়িং অপারেটরদের তালিকা — অর্ডার নেওয়ার সময় এখান থেকেই বেছে নেওয়া যাবে।', 'tailor-manager'), $header_right, true, $tabs_html);
         ?>
         <div class="tmr-card">
             <div class="tmr-dress-grid">
@@ -87,6 +100,18 @@ class TMR_Staff_Panel
                         <div class="tmr-modal-section">
                             <label class="tmr-form-label" for="tmr-staff-name"><?php esc_html_e('নাম', 'tailor-manager'); ?> *</label>
                             <input type="text" name="name" id="tmr-staff-name" required />
+                        </div>
+                        <div class="tmr-modal-section">
+                            <span class="tmr-form-label"><?php esc_html_e('পারিশ্রমিক', 'tailor-manager'); ?></span>
+                            <div class="tmr-fin-chips" role="radiogroup">
+                                <label class="tmr-fin-chip" for="tmr-staff-pay-piece"><input type="radio" id="tmr-staff-pay-piece" name="pay_type" value="piece" checked /><span><?php esc_html_e('পিস প্রতি মজুরি', 'tailor-manager'); ?></span></label>
+                                <label class="tmr-fin-chip" for="tmr-staff-pay-salary"><input type="radio" id="tmr-staff-pay-salary" name="pay_type" value="salary" /><span><?php esc_html_e('মাসিক বেতন', 'tailor-manager'); ?></span></label>
+                            </div>
+                            <div class="tmr-form-row tmr-staff-salary-row" style="margin-top:12px;display:none;">
+                                <label class="tmr-form-label" for="tmr-staff-salary"><?php esc_html_e('মাসিক বেতন', 'tailor-manager'); ?></label>
+                                <div class="tmr-money-field"><input type="number" step="0.01" min="0" name="salary" id="tmr-staff-salary" /></div>
+                            </div>
+                            <p class="tmr-form-hint tmr-staff-piece-hint"><?php esc_html_e('পিস রেট বসান "পোশাক" পাতায় — প্রতিটি পোশাকে সেলাই ও কাটিংয়ের রেট আলাদা।', 'tailor-manager'); ?></p>
                         </div>
                     </div>
                     <div class="tmr-modal-foot" style="justify-content:space-between;">
@@ -158,10 +183,19 @@ class TMR_Staff_Panel
                 }
             }
 
+            function syncPayType() {
+                var isSalary = 'salary' === $form.find('[name="pay_type"]:checked').val();
+                $form.find('.tmr-staff-salary-row').toggle(isSalary);
+                $form.find('.tmr-staff-piece-hint').toggle(!isSalary);
+            }
+
+            $form.on('change', '[name="pay_type"]', syncPayType);
+
             function resetModal() {
                 $form[0].reset();
                 $form.find('[name="id"]').val(0);
                 setImage(0, '');
+                syncPayType();
                 $form.find('[name="status"]').prop('checked', true);
                 TMRPanel.syncStatusToggle($form.find('[name="status"]'));
             }
@@ -188,6 +222,9 @@ class TMR_Staff_Panel
                     setImage(data.image_id, data.image_url);
                     $form.find('[name="status"]').prop('checked', data.status === 'publish');
                     TMRPanel.syncStatusToggle($form.find('[name="status"]'));
+                    $form.find('[name="pay_type"][value="' + (data.pay_type || 'piece') + '"]').prop('checked', true);
+                    $form.find('[name="salary"]').val(data.salary || '');
+                    syncPayType();
                     TMRPanel.hideSkeletonModal($modal);
                 }, function (message) {
                     TMRPanel.closeModal($modal);
@@ -362,6 +399,8 @@ class TMR_Staff_Panel
             'image_id'  => $image_id ? $image_id : 0,
             'image_url' => $image_id ? wp_get_attachment_image_url($image_id, 'thumbnail') : '',
             'status'    => $post->post_status,
+            'pay_type'  => TMR_Staff_Pay::pay_type($post->ID),
+            'salary'    => TMR_Staff_Pay::salary($post->ID),
         ));
     }
 
@@ -403,6 +442,9 @@ class TMR_Staff_Panel
         } else {
             delete_post_thumbnail($result);
         }
+
+        update_post_meta($result, '_tmr_pay_type', isset($_POST['pay_type']) && 'salary' === $_POST['pay_type'] ? 'salary' : 'piece');
+        update_post_meta($result, '_tmr_salary', isset($_POST['salary']) ? max(0, round((float) $_POST['salary'], 2)) : 0);
 
         // Keep a linked login account's display_name matched to this record's own
         // name — TMR_My_Orders_Panel finds a staff member's orders by comparing

@@ -109,6 +109,10 @@ class TMR_Settings_Page
 
             <?php TMR_SMS::render_card(); ?>
 
+            <?php TMR_PortPOS::render_card(); ?>
+
+            <?php TMR_Export::render_card(); ?>
+
             <?php TMR_Licensing::render_card(); ?>
         </div>
 

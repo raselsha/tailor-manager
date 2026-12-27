@@ -175,6 +175,8 @@ class TMR_SMS
             '{total}'         => self::money(get_post_meta($order_id, '_tmr_total', true)),
             '{advance}'       => self::money(get_post_meta($order_id, '_tmr_advance', true)),
             '{due}'           => self::money(get_post_meta($order_id, '_tmr_due', true)),
+            // Online payment link (PortPOS) — empty while online payment is off.
+            '{payment_link}'  => TMR_PortPOS::is_enabled() ? TMR_PortPOS::pay_url($order_id) : '',
         ), self::shop_tokens());
     }
 
@@ -189,6 +191,7 @@ class TMR_SMS
             '{total}'         => '2,500',
             '{advance}'       => '1,000',
             '{due}'           => '1,500',
+            '{payment_link}'  => add_query_arg('tmr_pay', 'a1b2c3d4e5f6g7h8i9j0k1l2', home_url('/')),
             '{count}'         => '6',
             '{not_ready}'     => '2',
         ), self::shop_tokens());
@@ -780,7 +783,7 @@ class TMR_SMS
                             <?php endfor; ?>
                         </select>
                     </div>
-                    <p class="tmr-form-hint"><?php esc_html_e('লেখায় এগুলো বসালে আসল তথ্য দিয়ে বদলে যাবে:', 'tailor-manager'); ?> <code>{customer_name}</code> <code>{order_no}</code> <code>{delivery_date}</code> <code>{total}</code> <code>{advance}</code> <code>{due}</code> <code>{shop_name}</code> <code>{shop_phone}</code></p>
+                    <p class="tmr-form-hint"><?php esc_html_e('লেখায় এগুলো বসালে আসল তথ্য দিয়ে বদলে যাবে:', 'tailor-manager'); ?> <code>{customer_name}</code> <code>{order_no}</code> <code>{delivery_date}</code> <code>{total}</code> <code>{advance}</code> <code>{due}</code> <code>{shop_name}</code> <code>{shop_phone}</code> <code>{payment_link}</code> <span><?php esc_html_e('({payment_link} শুধু অনলাইন পেমেন্ট চালু থাকলে কাজ করে)', 'tailor-manager'); ?></span></p>
                 </div>
 
                 <div class="tmr-form-save-row">
